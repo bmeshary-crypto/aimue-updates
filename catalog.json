@@ -1,10 +1,10 @@
 {
   "feed": 1,
-  "published": "2026-11-12 13:38 UTC",
+  "published": "2026-12-10 13:47 UTC",
   "portal": {
-    "version": "1.3.0",
-    "file": "files/AI_MuE_Portal_Setup_v1.3.0.exe",
-    "sha256": "326b825fbd8dbbad0a6544bf16b60cd28854aec129f55cfea936d1488a189edb"
+    "version": "2.0.0",
+    "file": "files/AI_MuE_Portal_Setup_v2.0.0.exe",
+    "sha256": "075e455f835d32aafcc7548b3c434e981404d7f937f93dba818ad9de4534a749"
   },
   "tools": [
     {
@@ -22,8 +22,11 @@
         "Revit"
       ],
       "hostName": "Revit",
+      "category": "eng",
+      "nameEn": "Revit",
+      "descriptionEn": "Connects Revit to AI: walls, doors and windows, families, views, sheets, schedules and PDF export.",
       "file": "files/revit_2.4.1.bin",
-      "sha256": "c92c5a93923f332176651d368038e679881f9feb667b54c44edff03b36cd186c",
+      "sha256": "c1b5887c2fbd50d58c3a8545f616dca340c9716091196391cacb3c3f04f091f1",
       "size": 6653120
     },
     {
@@ -41,8 +44,11 @@
         "acad"
       ],
       "hostName": "AutoCAD / Civil 3D",
+      "category": "eng",
+      "nameEn": "AutoCAD & Civil 3D",
+      "descriptionEn": "Draw and edit in AutoCAD and Civil 3D: surfaces, alignments, profiles and points.",
       "file": "files/civil3d_1.2.1.bin",
-      "sha256": "8f321e531ff890e3d6c21d2522563490e214fab280e84dab2dc064f0d8999d80",
+      "sha256": "c9e312206e49624bf7a9ea79a71f823c5ea512adbb6eb3ca63bd84a35efdb712",
       "size": 276512
     },
     {
@@ -60,8 +66,11 @@
         "3dsmax"
       ],
       "hostName": "3ds Max",
+      "category": "viz",
+      "nameEn": "3ds Max",
+      "descriptionEn": "Create and edit objects, modifiers, materials and renders from chat.",
       "file": "files/max_1.3.1.bin",
-      "sha256": "09696fd9b27e3b67423fef7469ea335414df9520f49174591bf426357fa4532f",
+      "sha256": "434ae7d8acfa4cc7d76fcecedaaac678097b1d1a2ddb49cdfdc8c27425c795ec",
       "size": 217536
     },
     {
@@ -77,8 +86,11 @@
       "serverExe": "AIMuE.CSI.exe",
       "hosts": [],
       "hostName": "ETABS / SAP2000",
+      "category": "eng",
+      "nameEn": "ETABS & SAP2000",
+      "descriptionEn": "Read and edit the structural model: members, loads, sections, analysis and results.",
       "file": "files/csi_1.1.1.bin",
-      "sha256": "bd249fa661b9383195ed82ee8934a8044e9285db4e0a652b62574e47d9ab0cda",
+      "sha256": "a921dac53453b8742301da264604785eba9ecce7b0cbc4064f7b7e112c8801f3",
       "size": 216224
     },
     {
@@ -96,8 +108,11 @@
         "SketchUp"
       ],
       "hostName": "SketchUp",
+      "category": "viz",
+      "nameEn": "SketchUp",
+      "descriptionEn": "Model in SketchUp: groups, components, materials and V-Ray renders from chat.",
       "file": "files/sketchup_1.3.1.bin",
-      "sha256": "79b2342a00b0cc083a9c34f52c446de3b82263fd1ad1412b769033d56af0a7e8",
+      "sha256": "a658e1b0590e15d25c2b15746ad07eccc2e00d5d986edef188376b963d66efe1",
       "size": 223712
     },
     {
@@ -115,8 +130,11 @@
         "UnrealEditor"
       ],
       "hostName": "Unreal Engine",
+      "category": "viz",
+      "nameEn": "Unreal Engine",
+      "descriptionEn": "Build Unreal scenes: actors, materials, lighting, Blueprints and Python.",
       "file": "files/unreal_1.0.2.bin",
-      "sha256": "05316fc9335f506c440adae1df4c76729d6e95e20cca58dd4e2a98daf0bd3613",
+      "sha256": "e71ba9e4e6b5f22d9466f14e90c0af0e93da97e3e777636f1ab314951ea3e6d0",
       "size": 232576
     },
     {
@@ -134,9 +152,285 @@
         "PM"
       ],
       "hostName": "Primavera P6",
+      "category": "mgmt",
+      "nameEn": "Primavera P6",
+      "descriptionEn": "Read and edit P6 schedules: activities, WBS, relationships, resources and baselines.",
       "file": "files/primavera_1.0.0.bin",
-      "sha256": "d3e710b00c303f44540a40265f58feef766b4d1e89174f720af0f03327f4b1a1",
+      "sha256": "bb9d4b86eaaeb838e04c5afc7b785ceb63956efd4a16bd3775543f1803c6d915",
       "size": 4222176
+    },
+    {
+      "id": "boq",
+      "bit": 7,
+      "version": "1.0.0",
+      "name": "مسعّر البنود الذكي",
+      "platform": "برنامج مستقل + داخل Revit 2023 – 2027 + Claude",
+      "tag": "BOQ",
+      "color": "#B45309",
+      "description": "يسعّر جداول الكميات من Excel أو PDF بتحليل مواد وعمالة ومعدات، ويحصر الكميات من Revit، ويخرج Excel مسعّراً وعرض سعر جاهزاً.",
+      "uninstallKey": "AIMuE_BOQ_MostafaAwad",
+      "serverExe": "AIMuE.BOQ.McpServer.exe",
+      "hosts": [
+        "AIMuE.BOQ",
+        "Revit"
+      ],
+      "hostName": "مسعّر البنود أو Revit",
+      "category": "office",
+      "nameEn": "BOQ Pricer",
+      "descriptionEn": "Prices bills of quantities automatically with rate analysis, inside Revit or standalone.",
+      "file": "files/boq_1.0.0.bin",
+      "sha256": "10a8ceb22175a3525547326a259791edba753a9ce298622ac1199c73182d8374",
+      "size": 313232
     }
-  ]
+  ],
+  "announcement": {
+    "title": "تحديثات كبيرة قادمة إلى AI MuE",
+    "text": "نعمل الآن على أكثر من 15 أداة هندسية جديدة بالذكاء الاصطناعي: التسعير والعقود والمستخلصات وفحص الكود والتصميم الإنشائي والمزيد. تصلك تلقائياً هنا فور صدورها.",
+    "button": "أبلغني بالجديد",
+    "titleEn": "Big updates are coming to AI MuE",
+    "textEn": "We are building 15+ new AI engineering tools: pricing, contracts, payment certificates, code checking, structural design and more. They arrive here automatically as soon as they are released.",
+    "buttonEn": "Notify me"
+  },
+  "comingSoon": [
+    {
+      "id": "qto",
+      "name": "حصر الكميات الآلي",
+      "category": "التسعير والتكاليف",
+      "tag": "QTO",
+      "color": "#0E7490",
+      "description": "يستخرج الكميات من AutoCAD ومخططات PDF مباشرة ويربطها بمسعّر البنود.",
+      "eta": "قريباً",
+      "cat": "office",
+      "nameEn": "Automatic quantity take-off"
+    },
+    {
+      "id": "bids",
+      "name": "مقارنة عروض المقاولين والموردين",
+      "category": "التسعير والتكاليف",
+      "tag": "CMP",
+      "color": "#0369A1",
+      "description": "يقارن العروض بنداً ببند ويحلل الفروقات ويقترح الأفضل.",
+      "eta": "قريباً",
+      "cat": "office",
+      "nameEn": "Bid comparison"
+    },
+    {
+      "id": "ipc",
+      "name": "المستخلصات والفواتير",
+      "category": "إدارة المشاريع والعقود",
+      "tag": "IPC",
+      "color": "#15803D",
+      "description": "نسب الإنجاز والدفعات والاستقطاعات وتقارير جاهزة للمالك.",
+      "eta": "قريباً",
+      "cat": "office",
+      "nameEn": "Interim payment certificates"
+    },
+    {
+      "id": "fidic",
+      "name": "محلل العقود FIDIC",
+      "category": "إدارة المشاريع والعقود",
+      "tag": "FID",
+      "color": "#7C3AED",
+      "description": "يستخرج المخاطر والغرامات والمدد ويجهز خطابات المطالبات.",
+      "eta": "قريباً",
+      "cat": "mgmt",
+      "nameEn": "FIDIC contract analyzer"
+    },
+    {
+      "id": "claims",
+      "name": "أوامر التغيير والمطالبات",
+      "category": "إدارة المشاريع والعقود",
+      "tag": "VO",
+      "color": "#BE185D",
+      "description": "يحسب أثر التغيير على التكلفة والجدول الزمني ويتكامل مع Primavera.",
+      "eta": "قريباً",
+      "cat": "mgmt",
+      "nameEn": "Variations & claims"
+    },
+    {
+      "id": "site",
+      "name": "تقارير الموقع اليومية والأسبوعية",
+      "category": "إدارة المشاريع والعقود",
+      "tag": "DR",
+      "color": "#4D7C0F",
+      "description": "تقارير جاهزة من صور الموقع والملاحظات الصوتية.",
+      "eta": "قريباً",
+      "cat": "mgmt",
+      "nameEn": "Daily site reports"
+    },
+    {
+      "id": "code",
+      "name": "مدقق كود البناء السعودي",
+      "category": "التصميم والفحص",
+      "tag": "SBC",
+      "color": "#B91C1C",
+      "description": "يراجع النموذج على اشتراطات كود البناء والدفاع المدني: المخارج والمساحات والارتفاعات.",
+      "eta": "قريباً",
+      "cat": "eng",
+      "nameEn": "Building code checker"
+    },
+    {
+      "id": "clash",
+      "name": "كشف التعارضات Clash",
+      "category": "التصميم والفحص",
+      "tag": "CLH",
+      "color": "#C2410C",
+      "description": "يكشف التعارض بين الإنشائي والمعماري والـ MEP مع تقرير مختصر.",
+      "eta": "قريباً",
+      "cat": "eng",
+      "nameEn": "Clash detection"
+    },
+    {
+      "id": "sheets",
+      "name": "مولّد المخططات التنفيذية",
+      "category": "التصميم والفحص",
+      "tag": "SHT",
+      "color": "#1D4ED8",
+      "description": "يولد اللوحات والمساقط والقطاعات التنفيذية تلقائياً من النموذج.",
+      "eta": "قريباً",
+      "cat": "office",
+      "nameEn": "Sheet generator"
+    },
+    {
+      "id": "mep",
+      "name": "حسابات MEP",
+      "category": "التصميم والفحص",
+      "tag": "MEP",
+      "color": "#0F766E",
+      "description": "أحمال التكييف والإنارة والصرف وتحجيم المواسير والكابلات.",
+      "eta": "قريباً",
+      "cat": "eng",
+      "nameEn": "MEP calculations"
+    },
+    {
+      "id": "rc",
+      "name": "تصميم وتسليح العناصر و BBS",
+      "category": "الإنشائي",
+      "tag": "RC",
+      "color": "#475569",
+      "description": "مذكرة حسابية ولوحات تسليح وجدول حديد جاهز للمصنع.",
+      "eta": "قريباً",
+      "cat": "eng",
+      "nameEn": "RC design & BBS"
+    },
+    {
+      "id": "submittals",
+      "name": "إدارة الاعتمادات RFI / NCR",
+      "category": "المكتب الفني والجودة",
+      "tag": "RFI",
+      "color": "#6D28D9",
+      "description": "تتبع الاعتمادات وطلبات الاستيضاح وعدم المطابقة مع المهل.",
+      "eta": "قريباً",
+      "cat": "office",
+      "nameEn": "Submittals, RFI & NCR"
+    },
+    {
+      "id": "qc",
+      "name": "فحص الجودة بالصور",
+      "category": "المكتب الفني والجودة",
+      "tag": "QC",
+      "color": "#A16207",
+      "description": "يكتشف عيوب التنفيذ من صور الموقع.",
+      "eta": "قريباً",
+      "cat": "mgmt",
+      "nameEn": "QC photo inspection"
+    },
+    {
+      "id": "feasibility",
+      "name": "دراسة جدوى عقارية سريعة",
+      "category": "أفكار عليها طلب متزايد",
+      "tag": "ROI",
+      "color": "#047857",
+      "description": "الأرض والاشتراطات والمساحات البيعية والتكلفة والعائد.",
+      "eta": "قريباً",
+      "cat": "ai",
+      "nameEn": "Feasibility studies"
+    },
+    {
+      "id": "concept",
+      "name": "التصميم المبدئي بالذكاء الاصطناعي",
+      "category": "أفكار عليها طلب متزايد",
+      "tag": "AI",
+      "color": "#9333EA",
+      "description": "مخطط فيلا أو شقق من المتطلبات ثم نقله إلى Revit.",
+      "eta": "قريباً",
+      "cat": "ai",
+      "nameEn": "AI concept design"
+    },
+    {
+      "id": "carbon",
+      "name": "حساب الكربون والاستدامة",
+      "category": "أفكار عليها طلب متزايد",
+      "tag": "CO2",
+      "color": "#16A34A",
+      "description": "البصمة الكربونية ومتطلبات الاستدامة لمشاريع رؤية 2030.",
+      "eta": "قريباً",
+      "cat": "ai",
+      "nameEn": "Carbon footprint"
+    },
+    {
+      "id": "fm",
+      "name": "الصيانة وإدارة المرافق FM",
+      "category": "أفكار عليها طلب متزايد",
+      "tag": "FM",
+      "color": "#334155",
+      "description": "إدارة الأصول والصيانة من النموذج بعد التسليم.",
+      "eta": "قريباً",
+      "cat": "ai",
+      "nameEn": "Facility management"
+    }
+  ],
+  "categories": [
+    {
+      "id": "eng",
+      "name": "الربط بالبرامج الهندسية",
+      "nameEn": "Engineering software",
+      "description": "اربط برامج التصميم والتحليل الهندسي بالذكاء الاصطناعي ونفّذ أوامرك بالمحادثة.",
+      "descriptionEn": "Connect your design and analysis software to AI and drive it by chat.",
+      "icon": "eng",
+      "color": "#2563EB",
+      "image": ""
+    },
+    {
+      "id": "viz",
+      "name": "الإظهار والريندر",
+      "nameEn": "Visualization & rendering",
+      "description": "نمذجة وخامات وإضاءة ورندر ومشاهد تفاعلية بأوامر بسيطة.",
+      "descriptionEn": "Modeling, materials, lighting, renders and real-time scenes from simple prompts.",
+      "icon": "viz",
+      "color": "#7C3AED",
+      "image": ""
+    },
+    {
+      "id": "office",
+      "name": "برامج المكتب الفني",
+      "nameEn": "Technical office",
+      "description": "تسعير البنود وحصر الكميات والمستخلصات والمخططات والتقديمات.",
+      "descriptionEn": "BOQ pricing, quantity take-off, invoices, drawings and submittals.",
+      "icon": "office",
+      "color": "#B45309",
+      "image": ""
+    },
+    {
+      "id": "mgmt",
+      "name": "البرامج الإدارية وإدارة المشاريع",
+      "nameEn": "Project management",
+      "description": "الجداول الزمنية والعقود والمطالبات وتقارير الموقع والجودة.",
+      "descriptionEn": "Schedules, contracts, claims, site reports and quality.",
+      "icon": "mgmt",
+      "color": "#059669",
+      "image": ""
+    },
+    {
+      "id": "ai",
+      "name": "التصميم والتحليل بالذكاء الاصطناعي",
+      "nameEn": "AI design & analysis",
+      "description": "تصميم مبدئي ودراسات جدوى وبصمة كربونية وإدارة مرافق.",
+      "descriptionEn": "Concept design, feasibility, carbon and facility management.",
+      "icon": "ai",
+      "color": "#DB2777",
+      "image": ""
+    }
+  ],
+  "licenseServer": "https://aimue-license.aimue-license-server.workers.dev"
 }
