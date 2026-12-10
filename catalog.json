@@ -1,10 +1,10 @@
 {
   "feed": 1,
-  "published": "2026-12-10 13:47 UTC",
+  "published": "2026-12-10 13:58 UTC",
   "portal": {
-    "version": "2.0.0",
-    "file": "files/AI_MuE_Portal_Setup_v2.0.0.exe",
-    "sha256": "075e455f835d32aafcc7548b3c434e981404d7f937f93dba818ad9de4534a749"
+    "version": "2.0.1",
+    "file": "files/AI_MuE_Portal_Setup_v2.0.1.exe",
+    "sha256": "78516451240445f8984e1bed93ab7654cf97d1ca2519b4b102501bc793614fa4"
   },
   "tools": [
     {
@@ -26,7 +26,7 @@
       "nameEn": "Revit",
       "descriptionEn": "Connects Revit to AI: walls, doors and windows, families, views, sheets, schedules and PDF export.",
       "file": "files/revit_2.4.1.bin",
-      "sha256": "c1b5887c2fbd50d58c3a8545f616dca340c9716091196391cacb3c3f04f091f1",
+      "sha256": "c539455cc0a6d18e99cabf294f267283049f4b9387c76e9c627a0570094ad05b",
       "size": 6653120
     },
     {
@@ -48,7 +48,7 @@
       "nameEn": "AutoCAD & Civil 3D",
       "descriptionEn": "Draw and edit in AutoCAD and Civil 3D: surfaces, alignments, profiles and points.",
       "file": "files/civil3d_1.2.1.bin",
-      "sha256": "c9e312206e49624bf7a9ea79a71f823c5ea512adbb6eb3ca63bd84a35efdb712",
+      "sha256": "073a36811513effe50c61aa9a963ed405584e37c5edff0ecef6097c9e746781f",
       "size": 276512
     },
     {
@@ -70,7 +70,7 @@
       "nameEn": "3ds Max",
       "descriptionEn": "Create and edit objects, modifiers, materials and renders from chat.",
       "file": "files/max_1.3.1.bin",
-      "sha256": "434ae7d8acfa4cc7d76fcecedaaac678097b1d1a2ddb49cdfdc8c27425c795ec",
+      "sha256": "4f1c1fdd7dd2ff78ba663eb23b8d7e1c903b6bdfbd34eb403c7fc0a89d79be1e",
       "size": 217536
     },
     {
@@ -90,7 +90,7 @@
       "nameEn": "ETABS & SAP2000",
       "descriptionEn": "Read and edit the structural model: members, loads, sections, analysis and results.",
       "file": "files/csi_1.1.1.bin",
-      "sha256": "a921dac53453b8742301da264604785eba9ecce7b0cbc4064f7b7e112c8801f3",
+      "sha256": "eff8ecedbf98efaceadaedbe12b1c6e80cd4cb692af468eebb8618a435c2ddd3",
       "size": 216224
     },
     {
@@ -112,7 +112,7 @@
       "nameEn": "SketchUp",
       "descriptionEn": "Model in SketchUp: groups, components, materials and V-Ray renders from chat.",
       "file": "files/sketchup_1.3.1.bin",
-      "sha256": "a658e1b0590e15d25c2b15746ad07eccc2e00d5d986edef188376b963d66efe1",
+      "sha256": "cecbc48d398906d9ebb47bf04f49a1adbd3a68e0fc034d3d6e5a5d1ce123f43f",
       "size": 223712
     },
     {
@@ -134,7 +134,7 @@
       "nameEn": "Unreal Engine",
       "descriptionEn": "Build Unreal scenes: actors, materials, lighting, Blueprints and Python.",
       "file": "files/unreal_1.0.2.bin",
-      "sha256": "e71ba9e4e6b5f22d9466f14e90c0af0e93da97e3e777636f1ab314951ea3e6d0",
+      "sha256": "694fb3187a3ce58c07ebe90562314d61fdd7c5741377e6cfc3537d4645331842",
       "size": 232576
     },
     {
@@ -156,7 +156,7 @@
       "nameEn": "Primavera P6",
       "descriptionEn": "Read and edit P6 schedules: activities, WBS, relationships, resources and baselines.",
       "file": "files/primavera_1.0.0.bin",
-      "sha256": "bb9d4b86eaaeb838e04c5afc7b785ceb63956efd4a16bd3775543f1803c6d915",
+      "sha256": "e147fd580279f744a07f00c171408e1245511fe1f3abef8d237d04e3cffa0cfc",
       "size": 4222176
     },
     {
@@ -179,7 +179,7 @@
       "nameEn": "BOQ Pricer",
       "descriptionEn": "Prices bills of quantities automatically with rate analysis, inside Revit or standalone.",
       "file": "files/boq_1.0.0.bin",
-      "sha256": "10a8ceb22175a3525547326a259791edba753a9ce298622ac1199c73182d8374",
+      "sha256": "6ccc4c42f093912d11ee34a05cbad8c7eece1b4f4273dfe6311f87bc65d0f9b9",
       "size": 313232
     }
   ],
