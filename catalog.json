@@ -1,6 +1,6 @@
 {
   "feed": 1,
-  "published": "2026-12-10 13:58 UTC",
+  "published": "2026-12-10 15:17 UTC",
   "portal": {
     "version": "2.0.1",
     "file": "files/AI_MuE_Portal_Setup_v2.0.1.exe",
@@ -26,7 +26,7 @@
       "nameEn": "Revit",
       "descriptionEn": "Connects Revit to AI: walls, doors and windows, families, views, sheets, schedules and PDF export.",
       "file": "files/revit_2.4.1.bin",
-      "sha256": "c539455cc0a6d18e99cabf294f267283049f4b9387c76e9c627a0570094ad05b",
+      "sha256": "6a411483b6ac307d4004a41dc7b5babf0f9b1c2f8d28ed85f75464b1a3152d44",
       "size": 6653120
     },
     {
@@ -48,7 +48,7 @@
       "nameEn": "AutoCAD & Civil 3D",
       "descriptionEn": "Draw and edit in AutoCAD and Civil 3D: surfaces, alignments, profiles and points.",
       "file": "files/civil3d_1.2.1.bin",
-      "sha256": "073a36811513effe50c61aa9a963ed405584e37c5edff0ecef6097c9e746781f",
+      "sha256": "baa35eec70303ca01382a794f538f75a5bdfa8e50575de9d999b44a0a634715b",
       "size": 276512
     },
     {
@@ -70,7 +70,7 @@
       "nameEn": "3ds Max",
       "descriptionEn": "Create and edit objects, modifiers, materials and renders from chat.",
       "file": "files/max_1.3.1.bin",
-      "sha256": "4f1c1fdd7dd2ff78ba663eb23b8d7e1c903b6bdfbd34eb403c7fc0a89d79be1e",
+      "sha256": "721d8bb4daf16cabfd5074416004fcee0a8118af43cb3ea2d45c5c40bfb162a7",
       "size": 217536
     },
     {
@@ -90,7 +90,7 @@
       "nameEn": "ETABS & SAP2000",
       "descriptionEn": "Read and edit the structural model: members, loads, sections, analysis and results.",
       "file": "files/csi_1.1.1.bin",
-      "sha256": "eff8ecedbf98efaceadaedbe12b1c6e80cd4cb692af468eebb8618a435c2ddd3",
+      "sha256": "0082053b88bdc8bb07f83cc9906fc3fd49f1eaf8d833f58f2f427829dd03930f",
       "size": 216224
     },
     {
@@ -112,7 +112,7 @@
       "nameEn": "SketchUp",
       "descriptionEn": "Model in SketchUp: groups, components, materials and V-Ray renders from chat.",
       "file": "files/sketchup_1.3.1.bin",
-      "sha256": "cecbc48d398906d9ebb47bf04f49a1adbd3a68e0fc034d3d6e5a5d1ce123f43f",
+      "sha256": "e29d7a30f3a151d0f7e2db39f8dba9afdaad000cf7c1e825e56e890f883f3251",
       "size": 223712
     },
     {
@@ -134,7 +134,7 @@
       "nameEn": "Unreal Engine",
       "descriptionEn": "Build Unreal scenes: actors, materials, lighting, Blueprints and Python.",
       "file": "files/unreal_1.0.2.bin",
-      "sha256": "694fb3187a3ce58c07ebe90562314d61fdd7c5741377e6cfc3537d4645331842",
+      "sha256": "ae6876eedf3962dc587a43ea3f1f0a9c8643b1ae57d175819eb6c70161cd0182",
       "size": 232576
     },
     {
@@ -156,7 +156,7 @@
       "nameEn": "Primavera P6",
       "descriptionEn": "Read and edit P6 schedules: activities, WBS, relationships, resources and baselines.",
       "file": "files/primavera_1.0.0.bin",
-      "sha256": "e147fd580279f744a07f00c171408e1245511fe1f3abef8d237d04e3cffa0cfc",
+      "sha256": "4888c3a84572d2a64a77e1aad336f2cad56bd29c57ee9743d392d24c9a3bbac0",
       "size": 4222176
     },
     {
@@ -179,8 +179,52 @@
       "nameEn": "BOQ Pricer",
       "descriptionEn": "Prices bills of quantities automatically with rate analysis, inside Revit or standalone.",
       "file": "files/boq_1.0.0.bin",
-      "sha256": "6ccc4c42f093912d11ee34a05cbad8c7eece1b4f4273dfe6311f87bc65d0f9b9",
+      "sha256": "47f7a98382d23edd04ce1d744ceb530d48340356cac2e65960ad08cd966efc28",
       "size": 313232
+    },
+    {
+      "id": "qto",
+      "bit": 8,
+      "version": "1.0.0",
+      "name": "حصر الكميات الآلي",
+      "platform": "برنامج مستقل + AutoCAD DXF + Claude",
+      "tag": "QTO",
+      "color": "#0E7490",
+      "description": "يقيس طبقات وبلوكات رسومات AutoCAD (DXF) ومخططات الصور وPDF، ويحوّلها لكشف حصر وجدول كميات، مع حاسبات القواعد والبلوك والتسليح، ويرسلها لمسعّر البنود.",
+      "uninstallKey": "AIMuE_QTO_MostafaAwad",
+      "serverExe": "AIMuE.QTO.McpServer.exe",
+      "hosts": [
+        "AIMuE.QTO"
+      ],
+      "hostName": "برنامج حصر الكميات",
+      "category": "office",
+      "nameEn": "Quantity Takeoff",
+      "descriptionEn": "Measures AutoCAD DXF layers and blocks and image/PDF plans, builds a dimension sheet and BOQ, and sends it to the BOQ Pricer.",
+      "file": "files/qto_1.0.0.bin",
+      "sha256": "6354a55f9d42afa4e7fb01c2322bb256c00d3c06e7a76f223c66ddfd56ee46bb",
+      "size": 320016
+    },
+    {
+      "id": "bids",
+      "bit": 8,
+      "version": "1.0.0",
+      "name": "مقارنة عروض المقاولين والموردين",
+      "platform": "برنامج مستقل + Claude",
+      "tag": "CMP",
+      "color": "#0369A1",
+      "description": "يقارن حتى 8 عروض بنداً ببند من ملفات Excel، ويدقق الحسابات ويكشف الأسعار غير المتوازنة والناقصة، ويقيّم فنياً ومالياً ويكتب توصية الترسية ومحضر فتح المظاريف.",
+      "uninstallKey": "AIMuE_Bids_MostafaAwad",
+      "serverExe": "AIMuE.Bids.McpServer.exe",
+      "hosts": [
+        "AIMuE.Bids"
+      ],
+      "hostName": "برنامج مقارنة العروض",
+      "category": "office",
+      "nameEn": "Bid Comparison",
+      "descriptionEn": "Compares up to 8 offers item by item: arithmetic check, unbalanced rates, weighted scoring and the award recommendation.",
+      "file": "files/bids_1.0.0.bin",
+      "sha256": "5a2f7ee8bfc398d5b486d1add41b96acff056689e288eb0af0306c591361a78a",
+      "size": 297456
     }
   ],
   "announcement": {
