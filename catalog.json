@@ -1,10 +1,10 @@
 {
   "feed": 1,
-  "published": "2026-12-12 13:16 UTC",
+  "published": "2026-12-12 13:48 UTC",
   "portal": {
-    "version": "2.0.4",
-    "file": "files/AI_MuE_Portal_Setup_v2.0.4.exe",
-    "sha256": "830e0d4fdba3c02525a97b0e787d4ce5aca829049b9b8ea250a77693b324e669"
+    "version": "2.0.5",
+    "file": "files/AI_MuE_Portal_Setup_v2.0.5.exe",
+    "sha256": "906e61bd953dfe5e54e23b1b3e34a623b839b6cbcd63692b0b3fe211ad38063d"
   },
   "tools": [
     {
@@ -27,7 +27,7 @@
       "nameEn": "Revit",
       "descriptionEn": "Connects Revit to AI: walls, doors and windows, families, views, sheets, schedules and PDF export.",
       "file": "files/revit_2.4.1.bin",
-      "sha256": "55be3706444081954436ad1104dd094c76dd9ccb56082d6f19600b9af95bbcd6",
+      "sha256": "1f484d9b0a1f288869b2648aaa04029c0bfd9d4dec2488365c785e9dfeb69053",
       "size": 6653120
     },
     {
@@ -50,7 +50,7 @@
       "nameEn": "AutoCAD & Civil 3D",
       "descriptionEn": "Draw and edit in AutoCAD and Civil 3D: surfaces, alignments, profiles and points.",
       "file": "files/civil3d_1.2.1.bin",
-      "sha256": "183db87c24676ecd0c0df58354024d79e7c838c30066c95d0ae1815354c45494",
+      "sha256": "4af9a126224b58fa674a476827008c5c0cd90d6728738915b7bab8878cf34573",
       "size": 276512
     },
     {
@@ -73,7 +73,7 @@
       "nameEn": "3ds Max",
       "descriptionEn": "Create and edit objects, modifiers, materials and renders from chat.",
       "file": "files/max_1.3.1.bin",
-      "sha256": "c393d59a45bd855c61554f5b208044fc79399a1dc28f91c5ead08e94842be0d8",
+      "sha256": "4998f8492a6c474b49d198e161984ae0e8d46e3f06f135dea6db7b96f12668c9",
       "size": 217536
     },
     {
@@ -94,7 +94,7 @@
       "nameEn": "ETABS & SAP2000",
       "descriptionEn": "Read and edit the structural model: members, loads, sections, analysis and results.",
       "file": "files/csi_1.1.1.bin",
-      "sha256": "f958dca2bb24d7ea6925340795d9b386041f6db2e478d03a4e6c8b31ef147509",
+      "sha256": "0c817fb564b5bd37ab848fbae338c786e7c44af9ae4e48876b69906d831b3f20",
       "size": 216224
     },
     {
@@ -117,7 +117,7 @@
       "nameEn": "SketchUp",
       "descriptionEn": "Model in SketchUp: groups, components, materials and V-Ray renders from chat.",
       "file": "files/sketchup_1.3.1.bin",
-      "sha256": "b35c34edbab0d2159923cc05a3422dc44c084e8f79a9ee966c97ab33132a61d6",
+      "sha256": "3f8996593fbd7553970a0d5257a9ab71c3669ee69602bf1efd0d17c5a6f012b4",
       "size": 223712
     },
     {
@@ -140,7 +140,7 @@
       "nameEn": "Unreal Engine",
       "descriptionEn": "Build Unreal scenes: actors, materials, lighting, Blueprints and Python.",
       "file": "files/unreal_1.0.2.bin",
-      "sha256": "480912c3731181d439f37f1c99918d207407501a34ac0e92f9193cff4a65d87c",
+      "sha256": "51cf36834998cbc235c5bcea6287ddfa6943ae6428185b5167346c811fae388a",
       "size": 232576
     },
     {
@@ -163,7 +163,7 @@
       "nameEn": "Primavera P6",
       "descriptionEn": "Read and edit P6 schedules: activities, WBS, relationships, resources and baselines.",
       "file": "files/primavera_1.0.0.bin",
-      "sha256": "d276a6ba9bf6f7c2f4f8a296094d3fdec7e8f3825030539f02fbff97622bc005",
+      "sha256": "aa45a8c31efb55f01a40931db169438a538ae9fc64775a2d259f5b0fe213aaae",
       "size": 4222176
     },
     {
@@ -187,7 +187,7 @@
       "nameEn": "BOQ Pricer",
       "descriptionEn": "Prices bills of quantities automatically with rate analysis, inside Revit or standalone.",
       "file": "files/boq_1.0.0.bin",
-      "sha256": "6c81fe87718de111073a0e946656e6d4cf53a29ec2bb1dbe5973ec2c44621f69",
+      "sha256": "a16f36f3100e5fa1a9f49d5d82b9992971bca1b0f626632b76e336fd55a524cb",
       "size": 313232
     },
     {
@@ -210,7 +210,7 @@
       "nameEn": "Quantity Takeoff",
       "descriptionEn": "Measures AutoCAD DXF layers and blocks and image/PDF plans, builds a dimension sheet and BOQ, and sends it to the BOQ Pricer.",
       "file": "files/qto_1.0.1.bin",
-      "sha256": "f4eb93fd3a747ea1dd65d319e95a887cf36a75ca6275b42782d8a01152589246",
+      "sha256": "c9267ab24d34945261bc3b8571da613838112b50008a590490d29f82725a0af8",
       "size": 320848
     },
     {
@@ -233,7 +233,7 @@
       "nameEn": "Bid Comparison",
       "descriptionEn": "Compares up to 8 offers item by item: arithmetic check, unbalanced rates, weighted scoring and the award recommendation.",
       "file": "files/bids_1.0.1.bin",
-      "sha256": "8f157c7b0f5301eb2227f557ab3b865b1b385ee0405970b45d08b70ed157fdb7",
+      "sha256": "17f452de0a4b3fb754a5558da762047c51eb814a93b188d2eeab90c4daba5f86",
       "size": 298432
     },
     {
@@ -256,7 +256,7 @@
       "nameEn": "Payment Certificates",
       "descriptionEn": "Interim payment certificates: cumulative quantities, variations, retention, advance recovery, VAT and the payment history.",
       "file": "files/ipc_1.0.1.bin",
-      "sha256": "a90dcd401fcd7cc9fe8f349fb0145bc47325d3400368e444dcb4988852ff7e5c",
+      "sha256": "7bac7e6c39b89405694e5583a29ba475058982706bb26356bbafa2b881e4d1bf",
       "size": 293776
     },
     {
@@ -279,7 +279,7 @@
       "nameEn": "Contract Analyzer",
       "descriptionEn": "Reads the contract (Word or PDF), extracts clauses, time bars, penalties and risks against FIDIC, with a notice calendar and ready letters.",
       "file": "files/fidic_1.0.1.bin",
-      "sha256": "3e81e4738ecf646f6a8af1fa6b79eac5af7b02aaaf81d24dfb09908d66e1806f",
+      "sha256": "1beb23f1b63ad0880310da8ace96ceec9381a0c5aa7ace8df2fb5ddf01fba8b5",
       "size": 299472
     },
     {
@@ -302,7 +302,7 @@
       "nameEn": "Variations and Claims",
       "descriptionEn": "Variations and claims register with cost and time impact, delay analysis, claim letters and Primavera links.",
       "file": "files/claims_1.0.1.bin",
-      "sha256": "a4000b40aedd26946c12c28e8fb3121307d3e75f01dccd118b7a1bb94994da4e",
+      "sha256": "639501461d32ff4649894bc4e989007a996e8227c3e1cb2e6c63b052cfed2033",
       "size": 302240
     },
     {
@@ -325,7 +325,7 @@
       "nameEn": "Site Reports",
       "descriptionEn": "Daily and weekly site reports: labour, plant, work done, photos, issues and safety, ready to print and send.",
       "file": "files/site_1.0.1.bin",
-      "sha256": "01e7169c4a36f8ea691a4ce0f8e1f04e3523620262c89bbc1eaf06c5e229bccb",
+      "sha256": "fb06bb301c00cf8aa193639b9671571121de29ac95c8cd3ef49786737126916d",
       "size": 307904
     },
     {
@@ -348,7 +348,7 @@
       "nameEn": "Building Code Checker",
       "descriptionEn": "Checks the project against the Saudi Building Code and Civil Defense rules: exits, travel distances, areas, heights and parking.",
       "file": "files/code_1.0.1.bin",
-      "sha256": "dbc8830526b749a516fdb5c8f0ca5f5f599f93d43902c014a6154b8956e6d4ac",
+      "sha256": "b35ca7844586e0ef0d13842901a6df77e2957ad8c0a9b75246815f083a6e26cb",
       "size": 308512
     },
     {
@@ -371,7 +371,7 @@
       "nameEn": "Clash Detection",
       "descriptionEn": "Finds clashes between structure, architecture and MEP from model elements, groups and ranks them, and reports responsibilities.",
       "file": "files/clash_1.0.1.bin",
-      "sha256": "df36a37a83b9b017a2e67235b49762c9905b740d6353f38685e3b1e42a362f20",
+      "sha256": "c5910ecd0fa6ac64866e7850b2c2dcf306b939da4a1501bbaaf2c8e74aaa1c8d",
       "size": 293104
     },
     {
@@ -394,7 +394,7 @@
       "nameEn": "Sheet Generator",
       "descriptionEn": "Generates the drawing list with numbering and scales, revisions and transmittals, and creates the sheets in Revit.",
       "file": "files/sheets_1.0.1.bin",
-      "sha256": "84e454cc26e9ab267c59b4dcadb2138a5217d03558c8e02e2b1e6cd17253ccf5",
+      "sha256": "ea2878f0e02c9587254fcf3ece02900a367490dc9e49d4a54bf47ba600912b2b",
       "size": 290240
     },
     {
@@ -417,7 +417,7 @@
       "nameEn": "MEP Calculations",
       "descriptionEn": "MEP calculations: cooling loads, duct and pipe sizing, lighting, cables and voltage drop, drainage and water supply, with calc sheets.",
       "file": "files/mep_1.0.1.bin",
-      "sha256": "7c1cb9c7a01bacdc3cfe4319bc023524a032b39f0b83a1786a5d2f135d95762d",
+      "sha256": "873c4aa52733d4fbaadeb91383fc13c2a3b5540039f0ea7fddb759504b94254f",
       "size": 295824
     },
     {
@@ -440,7 +440,7 @@
       "nameEn": "RC Design & BBS",
       "descriptionEn": "Design and reinforcement of beams, slabs, columns and footings to SBC/ACI, with calc sheets and bar bending schedule (BBS).",
       "file": "files/rc_1.0.1.bin",
-      "sha256": "07b26d416a87b0e9e1a04c127ee53acbd7d9d1769545f3f1362fbe05c14522c8",
+      "sha256": "e6af1e28c41d8a0c0e5f157e76515105441f69203ab96c2089f7ec14154eb9c7",
       "size": 299968
     },
     {
@@ -463,7 +463,7 @@
       "nameEn": "Submittals Tracker",
       "descriptionEn": "Tracks submittals, RFIs and NCRs: numbering, due dates, delays, delivery threats and printable forms.",
       "file": "files/submittals_1.0.1.bin",
-      "sha256": "0a9cf1824dc11222202ded48623ee7a4d4b53ed579d01a89288621f129189cdb",
+      "sha256": "687f5ca0985c1a49335a846bd3284d480921ef99f70f6f0e824b9761c4c9a973",
       "size": 292400
     },
     {
@@ -486,7 +486,7 @@
       "nameEn": "QC Photo Inspection",
       "descriptionEn": "Photo QC: AI reviews site photos, logs defects with due dates, inspection requests and photo reports.",
       "file": "files/qc_1.0.1.bin",
-      "sha256": "ab77f55ecead2ce53ead0a2a6ffbc39986040d61ab7754ef45f0ce0b375e2c7f",
+      "sha256": "156768f391e9599a90fb2d267579d765126dd9d702925ae4307e4bcaec9b3845",
       "size": 314720
     },
     {
@@ -509,7 +509,7 @@
       "nameEn": "Real Estate Feasibility",
       "descriptionEn": "Real estate feasibility: costs, revenue, monthly cash flow and financing, with IRR, NPV and sensitivity.",
       "file": "files/feasibility_1.0.1.bin",
-      "sha256": "9455463dd619a53f558042e27f3e4ab0c69cf612fc5ac865606be5c483608c5e",
+      "sha256": "76809d168bc5bd369aea9970016102a1d9eb5e04d908e27eb700b73f9cfbb439",
       "size": 291680
     },
     {
@@ -532,7 +532,7 @@
       "nameEn": "AI Concept Design",
       "descriptionEn": "From the client's brief to a concept plan: space programme for a villa or apartment building, automatic floor layouts, then to Revit or AutoCAD.",
       "file": "files/concept_1.0.1.bin",
-      "sha256": "0914a4479702dde84e21f96990ea40f69bd55aba344f78a263a217ba12c47f2d",
+      "sha256": "a638aab734e2ff49c23373fe6b6c0bc882ab1ed9513070211b32d327f4c58682",
       "size": 290384
     },
     {
@@ -555,7 +555,7 @@
       "nameEn": "Carbon Footprint",
       "descriptionEn": "Carbon footprint from the BOQ (A1-A5) and operation, with lower-carbon alternatives and savings, and a sustainability checklist.",
       "file": "files/carbon_1.0.1.bin",
-      "sha256": "a1a44242c82d191f9f398dd1783501f2eaec30743b42a10d12e7bcb11891e0c6",
+      "sha256": "05d052e1461751aee39dedb20538e7306fa8a22d89a332d9c5ca03bc0974e1d1",
       "size": 302992
     },
     {
@@ -578,7 +578,7 @@
       "nameEn": "Facility Management FM",
       "descriptionEn": "Building operation after handover: asset register from Revit, automatic PM plan, work orders with SLA and replacement plan.",
       "file": "files/fm_1.0.1.bin",
-      "sha256": "a4296016c46e94281ba5882259da2f80b9d036d1419ccdb6fb2277b02d9edef3",
+      "sha256": "4ec42ef186a74791a3e068a086db3774c309414040b62da946e1ad66bcb0589a",
       "size": 295984
     }
   ],
