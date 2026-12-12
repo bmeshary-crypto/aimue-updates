@@ -1,14 +1,15 @@
 {
   "feed": 1,
-  "published": "2026-12-12 10:58 UTC",
+  "published": "2026-12-12 13:05 UTC",
   "portal": {
-    "version": "2.0.2",
-    "file": "files/AI_MuE_Portal_Setup_v2.0.2.exe",
-    "sha256": "27cba639a1315e2069e9a89aa88d1cc431a74fc438099ae8e91613ef18d24b33"
+    "version": "2.0.3",
+    "file": "files/AI_MuE_Portal_Setup_v2.0.3.exe",
+    "sha256": "7d26638116dddf044a8868f6741527f79136ea881f4592016fa6e0e98d9ac4a5"
   },
   "tools": [
     {
       "id": "revit",
+      "video": "https://aimue.aimue-license-server.workers.dev/videos/revit.mp4",
       "bit": 0,
       "version": "2.4.1",
       "name": "Revit",
@@ -26,11 +27,12 @@
       "nameEn": "Revit",
       "descriptionEn": "Connects Revit to AI: walls, doors and windows, families, views, sheets, schedules and PDF export.",
       "file": "files/revit_2.4.1.bin",
-      "sha256": "ba22eec5f5732cbbe66d3e51f2e79d68419aa786a0551089bef58c36782b9eb8",
+      "sha256": "dcf66e7f55743516d9147ccf85aa346c4ac540932b5961987b868dde9c7127ce",
       "size": 6653120
     },
     {
       "id": "civil3d",
+      "video": "https://aimue.aimue-license-server.workers.dev/videos/civil3d.mp4",
       "bit": 1,
       "version": "1.2.1",
       "name": "AutoCAD و Civil 3D",
@@ -48,11 +50,12 @@
       "nameEn": "AutoCAD & Civil 3D",
       "descriptionEn": "Draw and edit in AutoCAD and Civil 3D: surfaces, alignments, profiles and points.",
       "file": "files/civil3d_1.2.1.bin",
-      "sha256": "662b11065cef7451c95fc8206938254129227cdac0bc102099eb13ec6dd4f907",
+      "sha256": "17409bb2c93f77d704eb30aefaa51fa60877e3e3a104affacb90a81225abb780",
       "size": 276512
     },
     {
       "id": "max",
+      "video": "https://aimue.aimue-license-server.workers.dev/videos/max.mp4",
       "bit": 2,
       "version": "1.3.1",
       "name": "3ds Max",
@@ -70,11 +73,12 @@
       "nameEn": "3ds Max",
       "descriptionEn": "Create and edit objects, modifiers, materials and renders from chat.",
       "file": "files/max_1.3.1.bin",
-      "sha256": "8e676c03df87231d59c894095b969df9932d700b256259be9582a6b299a02084",
+      "sha256": "eca56699dbf900653ba64e40b808c40c398d43c032b846309ee4e9860c2cf866",
       "size": 217536
     },
     {
       "id": "csi",
+      "video": "https://aimue.aimue-license-server.workers.dev/videos/csi.mp4",
       "bit": 3,
       "version": "1.1.1",
       "name": "ETABS و SAP2000",
@@ -90,11 +94,12 @@
       "nameEn": "ETABS & SAP2000",
       "descriptionEn": "Read and edit the structural model: members, loads, sections, analysis and results.",
       "file": "files/csi_1.1.1.bin",
-      "sha256": "d39fb027f961dfe78e5142fe5191693ca7a697542f183dcf1867e46e4382c204",
+      "sha256": "1764f772138f07efb0a29e0d7e50590cfea09c67aec2f0383f2c817b2b2335f8",
       "size": 216224
     },
     {
       "id": "sketchup",
+      "video": "https://aimue.aimue-license-server.workers.dev/videos/sketchup.mp4",
       "bit": 4,
       "version": "1.3.1",
       "name": "SketchUp",
@@ -112,11 +117,12 @@
       "nameEn": "SketchUp",
       "descriptionEn": "Model in SketchUp: groups, components, materials and V-Ray renders from chat.",
       "file": "files/sketchup_1.3.1.bin",
-      "sha256": "a21bb401a50ab886c39fba7e2af6754d9eea2775691ae4d404760e82e8c18818",
+      "sha256": "c5dd2dc258197d221ed45f5cc9f8e77d755f32a46d04eac107b4e5a6fc5f6e3d",
       "size": 223712
     },
     {
       "id": "unreal",
+      "video": "https://aimue.aimue-license-server.workers.dev/videos/unreal.mp4",
       "bit": 5,
       "version": "1.0.2",
       "name": "Unreal Engine",
@@ -134,11 +140,12 @@
       "nameEn": "Unreal Engine",
       "descriptionEn": "Build Unreal scenes: actors, materials, lighting, Blueprints and Python.",
       "file": "files/unreal_1.0.2.bin",
-      "sha256": "312e733722c201f7f5e5ae4f486e69785b5ec9877a2ecde9b11e199b23c4df9e",
+      "sha256": "1faf8ade51c5f97416d59e71fa13c939d5250590450ce0c114d2d6d0607087af",
       "size": 232576
     },
     {
       "id": "primavera",
+      "video": "https://aimue.aimue-license-server.workers.dev/videos/primavera.mp4",
       "bit": 6,
       "version": "1.0.0",
       "name": "Primavera P6",
@@ -156,11 +163,12 @@
       "nameEn": "Primavera P6",
       "descriptionEn": "Read and edit P6 schedules: activities, WBS, relationships, resources and baselines.",
       "file": "files/primavera_1.0.0.bin",
-      "sha256": "35d6484c6b3b0f475d5908a6b8fbf953adbd57bae47a762519d03e74d10033de",
+      "sha256": "5a70110913031d0370ffffe38b56ccd5e7606c29d43d121b096e25a929c9f8ac",
       "size": 4222176
     },
     {
       "id": "boq",
+      "video": "https://aimue.aimue-license-server.workers.dev/videos/boq.mp4",
       "bit": 7,
       "version": "1.0.0",
       "name": "مسعّر البنود الذكي",
@@ -179,11 +187,12 @@
       "nameEn": "BOQ Pricer",
       "descriptionEn": "Prices bills of quantities automatically with rate analysis, inside Revit or standalone.",
       "file": "files/boq_1.0.0.bin",
-      "sha256": "d2acc83334344b3331bda3782ca81ed5340f8d36540f4c7618e27821cc8a7478",
+      "sha256": "73409b94842369ac2d3e47532ed4edb6712f98dd10f42f6a8e4cd331c06d4f53",
       "size": 313232
     },
     {
       "id": "qto",
+      "video": "https://aimue.aimue-license-server.workers.dev/videos/qto.mp4",
       "bit": 8,
       "version": "1.0.0",
       "name": "حصر الكميات الآلي",
@@ -201,11 +210,12 @@
       "nameEn": "Quantity Takeoff",
       "descriptionEn": "Measures AutoCAD DXF layers and blocks and image/PDF plans, builds a dimension sheet and BOQ, and sends it to the BOQ Pricer.",
       "file": "files/qto_1.0.0.bin",
-      "sha256": "3c9096f9297e79a9f61441e2ceef248d91d035d1a9269229e9b9f106430dab64",
+      "sha256": "ba30a3f00737b47f21afa9b33effa7b1de6d9172a1c4588583c52f4b4d095ab1",
       "size": 320016
     },
     {
       "id": "bids",
+      "video": "https://aimue.aimue-license-server.workers.dev/videos/bids.mp4",
       "bit": 8,
       "version": "1.0.0",
       "name": "مقارنة عروض المقاولين والموردين",
@@ -223,11 +233,12 @@
       "nameEn": "Bid Comparison",
       "descriptionEn": "Compares up to 8 offers item by item: arithmetic check, unbalanced rates, weighted scoring and the award recommendation.",
       "file": "files/bids_1.0.0.bin",
-      "sha256": "a6624cc3a6795022b8715935f90b58be5a9944f24306c02675ae690d1669648c",
+      "sha256": "0f643e1538e7fdf1b88ca7ffbbb2828f4a5685d7294f32b3b8c1020ae2601640",
       "size": 297456
     },
     {
       "id": "ipc",
+      "video": "https://aimue.aimue-license-server.workers.dev/videos/ipc.mp4",
       "bit": 8,
       "version": "1.0.0",
       "name": "المستخلصات والفواتير",
@@ -245,11 +256,12 @@
       "nameEn": "Payment Certificates",
       "descriptionEn": "Interim payment certificates: cumulative quantities, variations, retention, advance recovery, VAT and the payment history.",
       "file": "files/ipc_1.0.0.bin",
-      "sha256": "d1bdecf9c37b40fa533851268212d101df705ed12b35d98366e0e9456b26bdc6",
+      "sha256": "79c53ad22504daa59c5845a1f644897c309d395a5b995e663736fee2ba72eb69",
       "size": 292864
     },
     {
       "id": "fidic",
+      "video": "https://aimue.aimue-license-server.workers.dev/videos/fidic.mp4",
       "bit": 9,
       "version": "1.0.0",
       "name": "محلل العقود FIDIC",
@@ -267,11 +279,12 @@
       "nameEn": "Contract Analyzer",
       "descriptionEn": "Reads the contract (Word or PDF), extracts clauses, time bars, penalties and risks against FIDIC, with a notice calendar and ready letters.",
       "file": "files/fidic_1.0.0.bin",
-      "sha256": "9b19f92a2b7e15e07c4b017fbe602acb72b723767b5f38f9843e269b6a375ace",
+      "sha256": "b6d9b3b31cbdadad2fccc89ab68a2d950b3dcf5a98bdb73787ec37a30dc0431b",
       "size": 298400
     },
     {
       "id": "claims",
+      "video": "https://aimue.aimue-license-server.workers.dev/videos/claims.mp4",
       "bit": 9,
       "version": "1.0.0",
       "name": "أوامر التغيير والمطالبات",
@@ -289,11 +302,12 @@
       "nameEn": "Variations and Claims",
       "descriptionEn": "Variations and claims register with cost and time impact, delay analysis, claim letters and Primavera links.",
       "file": "files/claims_1.0.0.bin",
-      "sha256": "eadcc3faa6b767e3cb39db512e11969dcefc7b54a87c60194c10046e19860328",
+      "sha256": "fba0da5e58966ba407d5db9d6a9020d799dc6f46ad454306fe8b3118f8a459fa",
       "size": 301376
     },
     {
       "id": "site",
+      "video": "https://aimue.aimue-license-server.workers.dev/videos/site.mp4",
       "bit": 9,
       "version": "1.0.0",
       "name": "تقارير الموقع اليومية والأسبوعية",
@@ -311,11 +325,12 @@
       "nameEn": "Site Reports",
       "descriptionEn": "Daily and weekly site reports: labour, plant, work done, photos, issues and safety, ready to print and send.",
       "file": "files/site_1.0.0.bin",
-      "sha256": "31e6f2361576eb861d0cd3fd43730a88453058807c685c1ca77c4b04a250d69c",
+      "sha256": "0b01fc61159e59ea4b38294722071fbf9cf75d3e540bfc204921fcc6f70c558e",
       "size": 306880
     },
     {
       "id": "code",
+      "video": "https://aimue.aimue-license-server.workers.dev/videos/code.mp4",
       "bit": 10,
       "version": "1.0.0",
       "name": "مدقق كود البناء السعودي",
@@ -333,11 +348,12 @@
       "nameEn": "Building Code Checker",
       "descriptionEn": "Checks the project against the Saudi Building Code and Civil Defense rules: exits, travel distances, areas, heights and parking.",
       "file": "files/code_1.0.0.bin",
-      "sha256": "65e703260887313a65cd1882530a6fdb3ebb8028887c6d55fa8f60ee6b4006a5",
+      "sha256": "923a0911d0e5089cd9a8dab08fbdd72fa6496799dd99cea1607abb2ea08b68e5",
       "size": 307680
     },
     {
       "id": "clash",
+      "video": "https://aimue.aimue-license-server.workers.dev/videos/clash.mp4",
       "bit": 10,
       "version": "1.0.0",
       "name": "كشف التعارضات Clash",
@@ -355,11 +371,12 @@
       "nameEn": "Clash Detection",
       "descriptionEn": "Finds clashes between structure, architecture and MEP from model elements, groups and ranks them, and reports responsibilities.",
       "file": "files/clash_1.0.0.bin",
-      "sha256": "a261a1b1f2af5de4138997c3ea247a8226cdc02f3affc9891d8ec91c522f2de6",
+      "sha256": "9c801546f65636cf7a1eb9290679557238af493356256421894c6b7b0b224129",
       "size": 292368
     },
     {
       "id": "sheets",
+      "video": "https://aimue.aimue-license-server.workers.dev/videos/sheets.mp4",
       "bit": 8,
       "version": "1.0.0",
       "name": "مولّد المخططات التنفيذية",
@@ -377,11 +394,12 @@
       "nameEn": "Sheet Generator",
       "descriptionEn": "Generates the drawing list with numbering and scales, revisions and transmittals, and creates the sheets in Revit.",
       "file": "files/sheets_1.0.0.bin",
-      "sha256": "d6e376f6e19bc3d871d1ca101a52f5419d1d0cff925130c5465390402db4f743",
+      "sha256": "51c6b6333a9fb6475da40a78af70a0b5738596fd027a65ae4d5a5c4e54043036",
       "size": 289520
     },
     {
       "id": "mep",
+      "video": "https://aimue.aimue-license-server.workers.dev/videos/mep.mp4",
       "bit": 10,
       "version": "1.0.0",
       "name": "حسابات MEP",
@@ -399,11 +417,12 @@
       "nameEn": "MEP Calculations",
       "descriptionEn": "MEP calculations: cooling loads, duct and pipe sizing, lighting, cables and voltage drop, drainage and water supply, with calc sheets.",
       "file": "files/mep_1.0.0.bin",
-      "sha256": "037f0dffed9a385e76e8511142d1df6ba680680cf6d7425777cb18caeff7a7ea",
+      "sha256": "a254e226934b24680f5411bd0e8477be8c05645e6d5050cffae001b9b0bd59d7",
       "size": 294992
     },
     {
       "id": "rc",
+      "video": "https://aimue.aimue-license-server.workers.dev/videos/rc.mp4",
       "bit": 10,
       "version": "1.0.0",
       "name": "تصميم وتسليح العناصر و BBS",
@@ -421,11 +440,12 @@
       "nameEn": "RC Design & BBS",
       "descriptionEn": "Design and reinforcement of beams, slabs, columns and footings to SBC/ACI, with calc sheets and bar bending schedule (BBS).",
       "file": "files/rc_1.0.0.bin",
-      "sha256": "79666694be1768e3b6acef1516a54a01e0729222673fce388e5b6503a8fae0cd",
+      "sha256": "e6620e8c358b15b5c2fbaa92af3ccf18640b925a780b9ffd16dfcf649dff1bcc",
       "size": 299184
     },
     {
       "id": "submittals",
+      "video": "https://aimue.aimue-license-server.workers.dev/videos/submittals.mp4",
       "bit": 8,
       "version": "1.0.0",
       "name": "إدارة الاعتمادات RFI / NCR",
@@ -443,11 +463,12 @@
       "nameEn": "Submittals Tracker",
       "descriptionEn": "Tracks submittals, RFIs and NCRs: numbering, due dates, delays, delivery threats and printable forms.",
       "file": "files/submittals_1.0.0.bin",
-      "sha256": "1238b2eb0667720748513df67f950add5829463347bb1d386e50c54863df15aa",
+      "sha256": "fd2143e707ecb508a4f055eec939e15ccb657a8998c5a03aee12138e917c5db4",
       "size": 291536
     },
     {
       "id": "qc",
+      "video": "https://aimue.aimue-license-server.workers.dev/videos/qc.mp4",
       "bit": 9,
       "version": "1.0.0",
       "name": "فحص الجودة بالصور",
@@ -465,11 +486,12 @@
       "nameEn": "QC Photo Inspection",
       "descriptionEn": "Photo QC: AI reviews site photos, logs defects with due dates, inspection requests and photo reports.",
       "file": "files/qc_1.0.0.bin",
-      "sha256": "8a2935e6fe9b55aa85183c8c9312088049e889e0a0cb0583a973682610e8591a",
+      "sha256": "32c7cbefbd4786909c65e5c73bd97ca26ad1dc1bc23b1972f97d75c3df129f72",
       "size": 314208
     },
     {
       "id": "feasibility",
+      "video": "https://aimue.aimue-license-server.workers.dev/videos/feasibility.mp4",
       "bit": 11,
       "version": "1.0.0",
       "name": "دراسة جدوى عقارية سريعة",
@@ -487,11 +509,12 @@
       "nameEn": "Real Estate Feasibility",
       "descriptionEn": "Real estate feasibility: costs, revenue, monthly cash flow and financing, with IRR, NPV and sensitivity.",
       "file": "files/feasibility_1.0.0.bin",
-      "sha256": "55bfefe8c18b4832d96716994bf35183833cdbef93323292c8dfc5d6025cb707",
+      "sha256": "04d686e0d25a775f0e3c02331ca46f333b9795def729f3fc0d76a92faf4e151a",
       "size": 291152
     },
     {
       "id": "concept",
+      "video": "https://aimue.aimue-license-server.workers.dev/videos/concept.mp4",
       "bit": 11,
       "version": "1.0.0",
       "name": "التصميم المبدئي بالذكاء الاصطناعي",
@@ -509,11 +532,12 @@
       "nameEn": "AI Concept Design",
       "descriptionEn": "From the client's brief to a concept plan: space programme for a villa or apartment building, automatic floor layouts, then to Revit or AutoCAD.",
       "file": "files/concept_1.0.0.bin",
-      "sha256": "536d82c2ac2a27c9f1000a9c17b7f3f00a52ff1a44d9317d54b904e77b3ebad4",
+      "sha256": "de5a669ae6acfd259780221f16f7bd8432a4dc5ea440421a406deaffc600c12c",
       "size": 289760
     },
     {
       "id": "carbon",
+      "video": "https://aimue.aimue-license-server.workers.dev/videos/carbon.mp4",
       "bit": 11,
       "version": "1.0.0",
       "name": "حساب الكربون والاستدامة",
@@ -531,11 +555,12 @@
       "nameEn": "Carbon Footprint",
       "descriptionEn": "Carbon footprint from the BOQ (A1-A5) and operation, with lower-carbon alternatives and savings, and a sustainability checklist.",
       "file": "files/carbon_1.0.0.bin",
-      "sha256": "85153df9caf64f35513603c73a066b3a6e929ee929eb5f3a363e4448d20732a5",
+      "sha256": "ae4cd5ed1e4c60d23e41e5c2aa7fd2de07aa0992c837cddf1d7c08d7d3373894",
       "size": 302320
     },
     {
       "id": "fm",
+      "video": "https://aimue.aimue-license-server.workers.dev/videos/fm.mp4",
       "bit": 11,
       "version": "1.0.0",
       "name": "الصيانة وإدارة المرافق FM",
@@ -553,7 +578,7 @@
       "nameEn": "Facility Management FM",
       "descriptionEn": "Building operation after handover: asset register from Revit, automatic PM plan, work orders with SLA and replacement plan.",
       "file": "files/fm_1.0.0.bin",
-      "sha256": "941d304ed1ef8d4ce146d18f0903461b52ce4d1f9ba831ea05f4291cedb4efff",
+      "sha256": "0cb3bdb12a316a2d7c109a973965830dac32d840d6ad9beb5941ccdd869777a9",
       "size": 295456
     }
   ],
