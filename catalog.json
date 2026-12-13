@@ -1,6 +1,6 @@
 {
   "feed": 1,
-  "published": "2026-12-13 14:30 UTC",
+  "published": "2026-12-13 14:59 UTC",
   "portal": {
     "version": "2.0.7",
     "file": "files/AI_MuE_Portal_Setup_v2.0.7.exe",
@@ -11,7 +11,7 @@
       "id": "revit",
       "video": "https://aimue.aimue-license-server.workers.dev/videos/revit.mp4",
       "bit": 0,
-      "version": "2.4.1",
+      "version": "2.5.0",
       "name": "Revit",
       "platform": "Autodesk Revit 2023 – 2027",
       "tag": "Rv",
@@ -26,9 +26,9 @@
       "category": "eng",
       "nameEn": "Revit",
       "descriptionEn": "Connects Revit to AI: walls, doors and windows, families, views, sheets, schedules and PDF export.",
-      "file": "files/revit_2.4.1.bin",
-      "sha256": "2feb407747b05e02cc438f66681d5f09ef561fe17333e520bc9723b704775c50",
-      "size": 6653120
+      "file": "files/revit_2.5.0.bin",
+      "sha256": "94ec8ee950fd1cb9eeac35685ee48bdc1f186c9c55286b935213e92af66eccff",
+      "size": 6658384
     },
     {
       "id": "civil3d",
@@ -50,7 +50,7 @@
       "nameEn": "AutoCAD & Civil 3D",
       "descriptionEn": "Draw and edit in AutoCAD and Civil 3D: surfaces, alignments, profiles and points.",
       "file": "files/civil3d_1.2.1.bin",
-      "sha256": "3b277d3b55165641fe6ee12d5f7a6fb9af3321613e2018cff29c0d94df4bf364",
+      "sha256": "9d51d46e9f3528a77b962dabffb0ddfa92dd934fd202815aa03c67f1138d0085",
       "size": 276512
     },
     {
@@ -73,7 +73,7 @@
       "nameEn": "3ds Max",
       "descriptionEn": "Create and edit objects, modifiers, materials and renders from chat.",
       "file": "files/max_1.3.1.bin",
-      "sha256": "2e2e283a7b49b54c74a70e22d4442f562f038d44bed8e806dbaeea5155358bd0",
+      "sha256": "fea901accd0fc9763acee26645ddfc69c19897967c45e36e0258ac47051a0e91",
       "size": 217536
     },
     {
@@ -94,14 +94,14 @@
       "nameEn": "ETABS & SAP2000",
       "descriptionEn": "Read and edit the structural model: members, loads, sections, analysis and results.",
       "file": "files/csi_1.1.1.bin",
-      "sha256": "ea5a35cae556518622964de74f8590c777c5bd12a56a1f3fb181a22d0d483155",
+      "sha256": "7afbe2510965e8d7cb270a8eb2aff79a975618546667c26580e387ed75980157",
       "size": 216224
     },
     {
       "id": "sketchup",
       "video": "https://aimue.aimue-license-server.workers.dev/videos/sketchup.mp4",
       "bit": 4,
-      "version": "1.3.1",
+      "version": "1.4.0",
       "name": "SketchUp",
       "platform": "SketchUp 2023 – 2027 + V-Ray",
       "tag": "SU",
@@ -116,9 +116,9 @@
       "category": "viz",
       "nameEn": "SketchUp",
       "descriptionEn": "Model in SketchUp: groups, components, materials and V-Ray renders from chat.",
-      "file": "files/sketchup_1.3.1.bin",
-      "sha256": "9e8208b8d068363d5819530b02d8aef419f0a1ad255fe87559802105990d9620",
-      "size": 223712
+      "file": "files/sketchup_1.4.0.bin",
+      "sha256": "371f70f728b38f53d60354b00af15ddb8b24288c2fa56520d58969274b1a89a5",
+      "size": 229328
     },
     {
       "id": "unreal",
@@ -140,7 +140,7 @@
       "nameEn": "Unreal Engine",
       "descriptionEn": "Build Unreal scenes: actors, materials, lighting, Blueprints and Python.",
       "file": "files/unreal_1.0.2.bin",
-      "sha256": "67086c3452ef89e95f8913a3e79131fa7ea754e60a6498f94bc2bba32135c024",
+      "sha256": "92c6e0f9b43c5df25f880b8bf25416702138f3586361fe98e529c3b6deb94e20",
       "size": 232576
     },
     {
@@ -163,7 +163,7 @@
       "nameEn": "Primavera P6",
       "descriptionEn": "Read and edit P6 schedules: activities, WBS, relationships, resources and baselines.",
       "file": "files/primavera_1.0.0.bin",
-      "sha256": "a65b4a4020b566df14c16d4811cb18a1cc434db6271418fc8480250142786fd2",
+      "sha256": "736b8a7e04618074ea939636ce3207b7da1185d3885b768fa6a535a893c25aa0",
       "size": 4222176
     },
     {
@@ -187,16 +187,171 @@
       "nameEn": "BOQ Pricer",
       "descriptionEn": "Prices bills of quantities automatically with rate analysis, inside Revit or standalone.",
       "file": "files/boq_1.0.0.bin",
-      "sha256": "f7acf2bf88022cdf43daf08a5ac0dcb3bc438eadee8ce8dcc359256e569fb82d",
+      "sha256": "4b9c6888e973cc8a483cd0cdfbe982aab00a0f4ebcb069a42d082a67e799dedf",
       "size": 313232
+    },
+    {
+      "id": "navisworks",
+      "bit": 10,
+      "version": "1.0.0",
+      "name": "Navisworks",
+      "platform": "Navisworks Manage / Simulate 2023 – 2027",
+      "tag": "NW",
+      "color": "#2E7D32",
+      "description": "يربط Navisworks بالذكاء الاصطناعي: اختبارات التعارض ونتائجها، البحث والاختيار، المناظر، الخصائص، وتقارير التنسيق.",
+      "uninstallKey": "AIMuE_Navisworks_MostafaAwad",
+      "serverExe": "AIMuE.Navisworks.exe",
+      "hosts": [
+        "Roamer"
+      ],
+      "hostName": "Navisworks",
+      "category": "eng",
+      "nameEn": "Navisworks",
+      "descriptionEn": "Connects Navisworks to AI: clash tests and results, search sets, viewpoints, properties and coordination reports.",
+      "file": "files/navisworks_1.0.0.bin",
+      "sha256": "c06a1eefac738eb2c29e1507bdfedf6a29488cd3a024a3b3f226de0a6cbbab38",
+      "size": 249104
+    },
+    {
+      "id": "tekla",
+      "bit": 10,
+      "version": "1.0.0",
+      "name": "Tekla Structures",
+      "platform": "Tekla Structures 2021 وأحدث",
+      "tag": "TS",
+      "color": "#0D47A1",
+      "description": "يربط Tekla بالذكاء الاصطناعي: الكمرات والأعمدة والألواح والوصلات، الكميات والتقارير، والرسومات.",
+      "uninstallKey": "AIMuE_Tekla_MostafaAwad",
+      "serverExe": "AIMuE.Tekla.exe",
+      "hosts": [
+        "TeklaStructures"
+      ],
+      "hostName": "Tekla Structures",
+      "category": "eng",
+      "nameEn": "Tekla Structures",
+      "descriptionEn": "Connects Tekla Structures to AI: beams, columns, plates, connections, quantities, reports and drawings.",
+      "file": "files/tekla_1.0.0.bin",
+      "sha256": "b09e89dfba321905523fb2db1aad7f00252e071fc5b8e144d2a36cafe0ccb54d",
+      "size": 232128
+    },
+    {
+      "id": "archicad",
+      "bit": 10,
+      "version": "1.0.0",
+      "name": "ArchiCAD",
+      "platform": "ArchiCAD 25 وأحدث + Tapir",
+      "tag": "AC",
+      "color": "#1565C0",
+      "description": "يربط ArchiCAD بالذكاء الاصطناعي: العناصر والخصائص والطوابق والمناطق والجداول والنشر.",
+      "uninstallKey": "AIMuE_Archicad_MostafaAwad",
+      "serverExe": "AIMuE.Archicad.exe",
+      "hosts": [
+        "ARCHICAD",
+        "Archicad"
+      ],
+      "hostName": "ArchiCAD",
+      "category": "eng",
+      "nameEn": "ArchiCAD",
+      "descriptionEn": "Connects ArchiCAD to AI: elements, properties, stories, zones, schedules and publishing.",
+      "file": "files/archicad_1.0.0.bin",
+      "sha256": "55fbfb60c9c7c7df774855a1765634e636a51c9d683299c388cd5b0f94b2aefe",
+      "size": 230480
+    },
+    {
+      "id": "msproject",
+      "bit": 9,
+      "version": "1.0.0",
+      "name": "MS Project",
+      "platform": "Microsoft Project 2016 – 2024",
+      "tag": "MSP",
+      "color": "#2E7D32",
+      "description": "يربط MS Project بالذكاء الاصطناعي: المهام والربط والموارد والتقويم والـ Baseline والمسار الحرج وفحص الجدول.",
+      "uninstallKey": "AIMuE_MSProject_MostafaAwad",
+      "serverExe": "AIMuE.MSProject.exe",
+      "hosts": [
+        "WINPROJ"
+      ],
+      "hostName": "Microsoft Project",
+      "category": "mgmt",
+      "nameEn": "MS Project",
+      "descriptionEn": "Connects MS Project to AI: tasks, links, resources, calendars, baselines, critical path and schedule checks.",
+      "file": "files/msproject_1.0.0.bin",
+      "sha256": "4ced7b4e69e8c7b5ff54f421159f1e8e9285aceb4831a34484bb9cbbe9e3a2bf",
+      "size": 237264
+    },
+    {
+      "id": "bluebeam",
+      "bit": 8,
+      "version": "1.0.0",
+      "name": "Bluebeam Revu",
+      "platform": "Bluebeam Revu 2019 – 2024 + أي ملف PDF",
+      "tag": "BB",
+      "color": "#1E88E5",
+      "description": "يربط Bluebeam Revu بالذكاء الاصطناعي: الملاحظات والسحب والقياسات والكميات والحالات والبحث في المخططات.",
+      "uninstallKey": "AIMuE_Bluebeam_MostafaAwad",
+      "serverExe": "AIMuE.Bluebeam.exe",
+      "hosts": [
+        "Revu"
+      ],
+      "hostName": "Bluebeam Revu",
+      "category": "office",
+      "nameEn": "Bluebeam Revu",
+      "descriptionEn": "Connects Bluebeam Revu to AI: markups, clouds, measurements, quantities, statuses and drawing search.",
+      "file": "files/bluebeam_1.0.0.bin",
+      "sha256": "856e1118f5ca9a9c904e26f0f9a7200637cd8adf0cad9cb7772257eaf54e4511",
+      "size": 1988928
+    },
+    {
+      "id": "blender",
+      "bit": 12,
+      "version": "1.0.0",
+      "name": "Blender",
+      "platform": "Blender 3.6 – 5.x (+ D5 Sync)",
+      "tag": "BL",
+      "color": "#E87D0D",
+      "description": "يربط Blender بالذكاء الاصطناعي: نمذجة، خامات PBR، إضاءة وسماء وHDRI، كاميرات، رندر صور وفيديو، استيراد وتصدير، ومع D5 Sync يتحكم في D5 Render.",
+      "uninstallKey": "AIMuE_Blender_MostafaAwad",
+      "serverExe": "AIMuE.Blender.exe",
+      "hosts": [
+        "blender"
+      ],
+      "hostName": "Blender",
+      "category": "viz",
+      "nameEn": "Blender",
+      "descriptionEn": "Connects Blender to AI: modelling, PBR materials, lights, sky and HDRI, cameras, image and video renders, import/export; with D5 Sync it drives D5 Render.",
+      "file": "files/blender_1.0.0.bin",
+      "sha256": "a8a5255e47d7879c3b9ba7210f852055155d6ce2b89a193de42a3741521357e2",
+      "size": 228992
+    },
+    {
+      "id": "d5studio",
+      "bit": 12,
+      "version": "1.0.0",
+      "name": "D5 Studio",
+      "platform": "D5 Render + Blender (D5 LiveSync)",
+      "tag": "D5",
+      "color": "#1F6FEB",
+      "description": "يبني لك مشهد كامل لـ D5 Render بالكتابة: غرف بأبواب وشبابيك، خامات حقيقية، أثاث ونباتات، شمس حسب المكان والساعة، سماء HDRI، إضاءة داخلية وكاميرات – وكل تعديل يظهر مباشرة في D5.",
+      "uninstallKey": "AIMuE_D5Studio_MostafaAwad",
+      "serverExe": "AIMuE.D5Studio.exe",
+      "hosts": [
+        "blender"
+      ],
+      "hostName": "D5 Render + Blender",
+      "category": "viz",
+      "nameEn": "D5 Studio",
+      "descriptionEn": "Builds complete D5 Render scenes by chat: rooms with doors and windows, real textures, furniture and plants, real sun by place and time, HDRI skies, interior lights and cameras – every change appears live in D5.",
+      "file": "files/d5studio_1.0.0.bin",
+      "sha256": "3a5243ceb12c677d4a433a5619b030367342e5c468ee8ed0c0affcc7548468fe",
+      "size": 237920
     }
   ],
   "announcement": {
     "title": "أدوات جديدة قيد التطوير – 7 أيام متبقية للصدور",
-    "text": "أدوات الربط الأساسية متاحة الآن. ونجهّز لك 37 أداة جديدة: حصر الكميات، المستخلصات، فيديك، Navisworks، Tekla، ArchiCAD، MS Project، Bluebeam والمزيد. تصلك تلقائياً هنا فور صدورها.",
+    "text": "جديد: AI MuE D5 Studio يبني مشهد كامل ويظهر في D5 مباشرة، وربط Blender و Navisworks و Tekla و ArchiCAD و MS Project و Bluebeam، وأزرار ربط D5 و Lumion و Enscape و Twinmotion من داخل Revit و SketchUp. ونجهّز لك 30 أداة أخرى تصلك تلقائياً هنا فور صدورها.",
     "button": "تواصل معنا",
     "titleEn": "New tools in development – 7 days to release",
-    "textEn": "The core connection tools are available now. 37 new tools are coming: quantity takeoff, payment certificates, FIDIC, Navisworks, Tekla, ArchiCAD, MS Project, Bluebeam and more. They arrive here automatically when released.",
+    "textEn": "New: AI MuE D5 Studio builds full scenes that appear live in D5, plus Blender, Navisworks, Tekla, ArchiCAD, MS Project and Bluebeam connectors, and D5 / Lumion / Enscape / Twinmotion links inside Revit and SketchUp. 30 more tools are coming and arrive here automatically.",
     "buttonEn": "Contact us",
     "releaseAt": "2026-12-20"
   },
@@ -423,71 +578,6 @@
       "releaseAt": "2026-12-20"
     },
     {
-      "id": "navisworks",
-      "name": "Navisworks",
-      "nameEn": "Navisworks",
-      "cat": "eng",
-      "tag": "NW",
-      "color": "#2E7D32",
-      "description": "يربط Navisworks بالذكاء الاصطناعي: اختبارات التعارض ونتائجها، البحث والاختيار، المناظر، الخصائص، وتقارير التنسيق.",
-      "descriptionEn": "Connects Navisworks to AI: clash tests and results, search sets, viewpoints, properties and coordination reports.",
-      "eta": "قيد التطوير – 7 أيام متبقية للصدور",
-      "etaEn": "In development – 7 days to release",
-      "releaseAt": "2026-12-20"
-    },
-    {
-      "id": "tekla",
-      "name": "Tekla Structures",
-      "nameEn": "Tekla Structures",
-      "cat": "eng",
-      "tag": "TS",
-      "color": "#0D47A1",
-      "description": "يربط Tekla بالذكاء الاصطناعي: الكمرات والأعمدة والألواح والوصلات، الكميات والتقارير، والرسومات.",
-      "descriptionEn": "Connects Tekla Structures to AI: beams, columns, plates, connections, quantities, reports and drawings.",
-      "eta": "قيد التطوير – 7 أيام متبقية للصدور",
-      "etaEn": "In development – 7 days to release",
-      "releaseAt": "2026-12-20"
-    },
-    {
-      "id": "archicad",
-      "name": "ArchiCAD",
-      "nameEn": "ArchiCAD",
-      "cat": "eng",
-      "tag": "AC",
-      "color": "#1565C0",
-      "description": "يربط ArchiCAD بالذكاء الاصطناعي: العناصر والخصائص والطوابق والمناطق والجداول والنشر.",
-      "descriptionEn": "Connects ArchiCAD to AI: elements, properties, stories, zones, schedules and publishing.",
-      "eta": "قيد التطوير – 7 أيام متبقية للصدور",
-      "etaEn": "In development – 7 days to release",
-      "releaseAt": "2026-12-20"
-    },
-    {
-      "id": "msproject",
-      "name": "MS Project",
-      "nameEn": "MS Project",
-      "cat": "mgmt",
-      "tag": "MSP",
-      "color": "#2E7D32",
-      "description": "يربط MS Project بالذكاء الاصطناعي: المهام والربط والموارد والتقويم والـ Baseline والمسار الحرج وفحص الجدول.",
-      "descriptionEn": "Connects MS Project to AI: tasks, links, resources, calendars, baselines, critical path and schedule checks.",
-      "eta": "قيد التطوير – 7 أيام متبقية للصدور",
-      "etaEn": "In development – 7 days to release",
-      "releaseAt": "2026-12-20"
-    },
-    {
-      "id": "bluebeam",
-      "name": "Bluebeam Revu",
-      "nameEn": "Bluebeam Revu",
-      "cat": "office",
-      "tag": "BB",
-      "color": "#1E88E5",
-      "description": "يربط Bluebeam Revu بالذكاء الاصطناعي: الملاحظات والسحب والقياسات والكميات والحالات والبحث في المخططات.",
-      "descriptionEn": "Connects Bluebeam Revu to AI: markups, clouds, measurements, quantities, statuses and drawing search.",
-      "eta": "قيد التطوير – 7 أيام متبقية للصدور",
-      "etaEn": "In development – 7 days to release",
-      "releaseAt": "2026-12-20"
-    },
-    {
       "id": "rhino",
       "name": "Rhino + Grasshopper",
       "nameEn": "Rhino + Grasshopper",
@@ -496,19 +586,6 @@
       "color": "#455A64",
       "description": "نمذجة حرة وتصميم بارامتري بأوامر المحادثة داخل Rhino و Grasshopper.",
       "descriptionEn": "Free-form modelling and parametric design by chat in Rhino and Grasshopper.",
-      "eta": "قيد التطوير – 7 أيام متبقية للصدور",
-      "etaEn": "In development – 7 days to release",
-      "releaseAt": "2026-12-20"
-    },
-    {
-      "id": "blender",
-      "name": "Blender",
-      "nameEn": "Blender",
-      "cat": "viz",
-      "tag": "BL",
-      "color": "#E87D0D",
-      "description": "نمذجة وخامات وإضاءة ورندر في Blender بأوامر بسيطة.",
-      "descriptionEn": "Modelling, materials, lighting and renders in Blender from simple prompts.",
       "eta": "قيد التطوير – 7 أيام متبقية للصدور",
       "etaEn": "In development – 7 days to release",
       "releaseAt": "2026-12-20"
@@ -600,19 +677,6 @@
       "color": "#F57C00",
       "description": "مشاهد ورندر فوري من Revit و SketchUp عبر Enscape.",
       "descriptionEn": "Real-time scenes and renders from Revit and SketchUp with Enscape.",
-      "eta": "قيد التطوير – 7 أيام متبقية للصدور",
-      "etaEn": "In development – 7 days to release",
-      "releaseAt": "2026-12-20"
-    },
-    {
-      "id": "d5",
-      "name": "D5 Render",
-      "nameEn": "D5 Render",
-      "cat": "viz",
-      "tag": "D5",
-      "color": "#5E35B1",
-      "description": "رندر وإضاءة ومشاهد احترافية في D5 Render.",
-      "descriptionEn": "Professional renders, lighting and scenes in D5 Render.",
       "eta": "قيد التطوير – 7 أيام متبقية للصدور",
       "etaEn": "In development – 7 days to release",
       "releaseAt": "2026-12-20"
