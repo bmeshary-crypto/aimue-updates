@@ -1,10 +1,10 @@
 {
   "feed": 1,
-  "published": "2026-12-15 12:57 UTC",
+  "published": "2026-12-15 13:17 UTC",
   "portal": {
-    "version": "2.1.8",
-    "file": "files/AI_MuE_Portal_Setup_v2.1.8.exe",
-    "sha256": "6faff1c72d24bb4760422324bb915cc3d0b6c7889b3255868f785da8f33ecded"
+    "version": "2.1.9",
+    "file": "files/AI_MuE_Portal_Setup_v2.1.9.exe",
+    "sha256": "02f7cd05deef2f8fdc37f7389475d6cceb82ba54d0cf9a6813a06e1bfe9200b0"
   },
   "tools": [
     {
@@ -194,7 +194,7 @@
       "id": "qto",
       "video": "https://aimue.aimue-license-server.workers.dev/videos/qto.mp4",
       "bit": 8,
-      "version": "2.0.0",
+      "version": "2.0.1",
       "name": "حصر الكميات الآلي",
       "platform": "برنامج مستقل + AutoCAD + Revit + PDF + Claude",
       "tag": "QTO",
@@ -210,15 +210,15 @@
       "category": "office",
       "nameEn": "Quantity Takeoff",
       "descriptionEn": "Take-off from AutoCAD DWG/DXF, PDF plans, Revit and IFC models, with AI for scanned plans, review on the drawing, a missing-items check and floors; exports the dimension sheet to Excel, the BOQ Pricer and Payment Certificates.",
-      "file": "files/qto_2.0.0.bin",
-      "sha256": "7ced6bfd983a5f255b679255977d4089295c1e96f7c7e4126dc6df931c6be82e",
-      "size": 4248080
+      "file": "files/qto_2.0.1.bin",
+      "sha256": "3bf0660630627bd847246512e3fff65b9a160064ab5f072b367413aab74d4a4f",
+      "size": 4243008
     },
     {
       "id": "ipc",
       "video": "https://aimue.aimue-license-server.workers.dev/videos/ipc.mp4",
       "bit": 8,
-      "version": "2.0.0",
+      "version": "2.0.1",
       "name": "المستخلصات والفواتير",
       "platform": "برنامج مستقل + Claude",
       "tag": "IPC",
@@ -233,9 +233,9 @@
       "category": "office",
       "nameEn": "Payment Certificates",
       "descriptionEn": "Interim payment certificates in 3 steps: contract BOQ, period quantities (manual or AI reading of the measurement sheet) and a pre-submission check; submitted vs approved, work in progress by stage, variations, retention, advance and VAT.",
-      "file": "files/ipc_2.0.0.bin",
-      "sha256": "1e40fa68cc88065928cf3bd0334bf6e05e424d595078ac103ff31c8e0fc8c502",
-      "size": 3728480
+      "file": "files/ipc_2.0.1.bin",
+      "sha256": "ac8642c579ba040c6a56cbd9c214ceda28d5ff7de84b798f453daf51589bf07f",
+      "size": 3728096
     },
     {
       "id": "navisworks",
