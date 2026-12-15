@@ -1,6 +1,6 @@
 {
   "feed": 1,
-  "published": "2026-12-15 11:20 UTC",
+  "published": "2026-12-15 12:57 UTC",
   "portal": {
     "version": "2.1.8",
     "file": "files/AI_MuE_Portal_Setup_v2.1.8.exe",
@@ -191,6 +191,53 @@
       "size": 313232
     },
     {
+      "id": "qto",
+      "video": "https://aimue.aimue-license-server.workers.dev/videos/qto.mp4",
+      "bit": 8,
+      "version": "2.0.0",
+      "name": "حصر الكميات الآلي",
+      "platform": "برنامج مستقل + AutoCAD + Revit + PDF + Claude",
+      "tag": "QTO",
+      "color": "#0E7490",
+      "description": "يحصر الكميات من رسومات AutoCAD (DWG/DXF) ومخططات PDF ونماذج Revit وIFC، ويقرأ المخططات الممسوحة بالذكاء الاصطناعي، مع مراجعة كل بند على الرسم وفحص البنود الناقصة وتقسيم الأدوار، ويخرج كشف حصر Excel ويرسله لمسعّر البنود والمستخلصات.",
+      "uninstallKey": "AIMuE_QTO_MostafaAwad",
+      "serverExe": "AIMuE.QTO.McpServer.exe",
+      "hosts": [
+        "AIMuE.QTO",
+        "Revit"
+      ],
+      "hostName": "برنامج حصر الكميات أو Revit",
+      "category": "office",
+      "nameEn": "Quantity Takeoff",
+      "descriptionEn": "Take-off from AutoCAD DWG/DXF, PDF plans, Revit and IFC models, with AI for scanned plans, review on the drawing, a missing-items check and floors; exports the dimension sheet to Excel, the BOQ Pricer and Payment Certificates.",
+      "file": "files/qto_2.0.0.bin",
+      "sha256": "7ced6bfd983a5f255b679255977d4089295c1e96f7c7e4126dc6df931c6be82e",
+      "size": 4248080
+    },
+    {
+      "id": "ipc",
+      "video": "https://aimue.aimue-license-server.workers.dev/videos/ipc.mp4",
+      "bit": 8,
+      "version": "2.0.0",
+      "name": "المستخلصات والفواتير",
+      "platform": "برنامج مستقل + Claude",
+      "tag": "IPC",
+      "color": "#047857",
+      "description": "مستخلصات جارية في 3 خطوات: جدول العقد ثم كميات الفترة (يدوياً أو بقراءة كشف القياس بالذكاء الاصطناعي) ثم فحص المستخلص قبل التقديم، مع المقدّم والمعتمد وأسباب الخصم والأعمال الجارية بالمراحل وأوامر التغيير والمحتجزات والدفعة المقدمة والضريبة وشهادة الدفع.",
+      "uninstallKey": "AIMuE_IPC_MostafaAwad",
+      "serverExe": "AIMuE.IPC.McpServer.exe",
+      "hosts": [
+        "AIMuE.IPC"
+      ],
+      "hostName": "برنامج المستخلصات",
+      "category": "office",
+      "nameEn": "Payment Certificates",
+      "descriptionEn": "Interim payment certificates in 3 steps: contract BOQ, period quantities (manual or AI reading of the measurement sheet) and a pre-submission check; submitted vs approved, work in progress by stage, variations, retention, advance and VAT.",
+      "file": "files/ipc_2.0.0.bin",
+      "sha256": "1e40fa68cc88065928cf3bd0334bf6e05e424d595078ac103ff31c8e0fc8c502",
+      "size": 3728480
+    },
+    {
       "id": "navisworks",
       "bit": 10,
       "version": "1.0.0",
@@ -357,19 +404,6 @@
   },
   "comingSoon": [
     {
-      "id": "qto",
-      "name": "حصر الكميات الآلي",
-      "nameEn": "Quantity Takeoff",
-      "cat": "office",
-      "tag": "QTO",
-      "color": "#0E7490",
-      "description": "يقيس طبقات وبلوكات رسومات AutoCAD (DXF) ومخططات الصور وPDF، ويحوّلها لكشف حصر وجدول كميات، مع حاسبات القواعد والبلوك والتسليح، ويرسلها لمسعّر البنود.",
-      "descriptionEn": "Measures AutoCAD DXF layers and blocks and image/PDF plans, builds a dimension sheet and BOQ, and sends it to the BOQ Pricer.",
-      "eta": "قيد التطوير – 7 أيام متبقية للصدور",
-      "etaEn": "In development – 7 days to release",
-      "releaseAt": "2026-12-20"
-    },
-    {
       "id": "bids",
       "name": "مقارنة عروض المقاولين والموردين",
       "nameEn": "Bid Comparison",
@@ -378,19 +412,6 @@
       "color": "#0369A1",
       "description": "يقارن حتى 8 عروض بنداً ببند من ملفات Excel، ويدقق الحسابات ويكشف الأسعار غير المتوازنة والناقصة، ويقيّم فنياً ومالياً ويكتب توصية الترسية ومحضر فتح المظاريف.",
       "descriptionEn": "Compares up to 8 offers item by item: arithmetic check, unbalanced rates, weighted scoring and the award recommendation.",
-      "eta": "قيد التطوير – 7 أيام متبقية للصدور",
-      "etaEn": "In development – 7 days to release",
-      "releaseAt": "2026-12-20"
-    },
-    {
-      "id": "ipc",
-      "name": "المستخلصات والفواتير",
-      "nameEn": "Payment Certificates",
-      "cat": "office",
-      "tag": "IPC",
-      "color": "#047857",
-      "description": "مستخلصات جارية بالكميات السابقة والحالية والتراكمية، مع أوامر التغيير والمواد بالموقع والمحتجزات واسترداد الدفعة المقدمة والضريبة، وشهادة دفع بالمبلغ كتابةً وسجل الدفعات.",
-      "descriptionEn": "Interim payment certificates: cumulative quantities, variations, retention, advance recovery, VAT and the payment history.",
       "eta": "قيد التطوير – 7 أيام متبقية للصدور",
       "etaEn": "In development – 7 days to release",
       "releaseAt": "2026-12-20"
@@ -751,27 +772,6 @@
     "_comment": "Released tools held back by the owner (2026-12-13) and shown as coming soon. To release one, move its entry back into 'tools' (same id and bit) and drop it from comingSoon.",
     "tools": [
       {
-        "id": "qto",
-        "video": "https://aimue.aimue-license-server.workers.dev/videos/qto.mp4",
-        "bit": 8,
-        "version": "1.0.1",
-        "setup": "aimue-qto/installer-latest/AIMuE_QTO_Setup_v*.exe",
-        "name": "حصر الكميات الآلي",
-        "platform": "برنامج مستقل + AutoCAD DXF + Claude",
-        "tag": "QTO",
-        "color": "#0E7490",
-        "description": "يقيس طبقات وبلوكات رسومات AutoCAD (DXF) ومخططات الصور وPDF، ويحوّلها لكشف حصر وجدول كميات، مع حاسبات القواعد والبلوك والتسليح، ويرسلها لمسعّر البنود.",
-        "uninstallKey": "AIMuE_QTO_MostafaAwad",
-        "serverExe": "AIMuE.QTO.McpServer.exe",
-        "hosts": [
-          "AIMuE.QTO"
-        ],
-        "hostName": "برنامج حصر الكميات",
-        "category": "office",
-        "nameEn": "Quantity Takeoff",
-        "descriptionEn": "Measures AutoCAD DXF layers and blocks and image/PDF plans, builds a dimension sheet and BOQ, and sends it to the BOQ Pricer."
-      },
-      {
         "id": "bids",
         "video": "https://aimue.aimue-license-server.workers.dev/videos/bids.mp4",
         "bit": 8,
@@ -791,27 +791,6 @@
         "category": "office",
         "nameEn": "Bid Comparison",
         "descriptionEn": "Compares up to 8 offers item by item: arithmetic check, unbalanced rates, weighted scoring and the award recommendation."
-      },
-      {
-        "id": "ipc",
-        "video": "https://aimue.aimue-license-server.workers.dev/videos/ipc.mp4",
-        "bit": 8,
-        "version": "1.0.1",
-        "setup": "aimue-ipc/installer-latest/AIMuE_IPC_Setup_v*.exe",
-        "name": "المستخلصات والفواتير",
-        "platform": "برنامج مستقل + Claude",
-        "tag": "IPC",
-        "color": "#047857",
-        "description": "مستخلصات جارية بالكميات السابقة والحالية والتراكمية، مع أوامر التغيير والمواد بالموقع والمحتجزات واسترداد الدفعة المقدمة والضريبة، وشهادة دفع بالمبلغ كتابةً وسجل الدفعات.",
-        "uninstallKey": "AIMuE_IPC_MostafaAwad",
-        "serverExe": "AIMuE.IPC.McpServer.exe",
-        "hosts": [
-          "AIMuE.IPC"
-        ],
-        "hostName": "برنامج المستخلصات",
-        "category": "office",
-        "nameEn": "Payment Certificates",
-        "descriptionEn": "Interim payment certificates: cumulative quantities, variations, retention, advance recovery, VAT and the payment history."
       },
       {
         "id": "fidic",
