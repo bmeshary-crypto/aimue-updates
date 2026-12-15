@@ -1,10 +1,10 @@
 {
   "feed": 1,
-  "published": "2026-12-15 10:54 UTC",
+  "published": "2026-12-15 11:20 UTC",
   "portal": {
-    "version": "2.1.7",
-    "file": "files/AI_MuE_Portal_Setup_v2.1.7.exe",
-    "sha256": "1c0a514b9834ec3dcfad3a8a029be1fd7c66613d3fb1a6c9fd4dc67630e628b7"
+    "version": "2.1.8",
+    "file": "files/AI_MuE_Portal_Setup_v2.1.8.exe",
+    "sha256": "6faff1c72d24bb4760422324bb915cc3d0b6c7889b3255868f785da8f33ecded"
   },
   "tools": [
     {
