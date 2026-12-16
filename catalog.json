@@ -1,6 +1,6 @@
 {
   "feed": 1,
-  "published": "2026-12-16 14:29 UTC",
+  "published": "2026-12-16 16:00 UTC",
   "portal": {
     "version": "2.2.0",
     "file": "files/AI_MuE_Portal_Setup_v2.2.0.exe",
@@ -11,7 +11,7 @@
       "id": "revit",
       "video": "https://aimue.aimue-license-server.workers.dev/videos/revit.mp4",
       "bit": 0,
-      "version": "2.7.2",
+      "version": "2.7.3",
       "name": "Revit",
       "platform": "Autodesk Revit 2023 – 2027",
       "tag": "Rv",
@@ -26,15 +26,15 @@
       "category": "eng",
       "nameEn": "Revit",
       "descriptionEn": "Connects Revit to AI to build the full model with 115 tools: layered walls, sloped floors/ceilings with openings, stairs and railings, shafts, rooms, curtain walls, MEP, foundations, columns and beams, views, filters, dimensions, sheets, schedules and PDF/DWG/IFC export.",
-      "file": "files/revit_2.7.2.bin",
-      "sha256": "c2409a8de7b3f6ddc109f30869ef0f600e78211d3f25bd080ee80792bbffe1a6",
-      "size": 6789472
+      "file": "files/revit_2.7.3.bin",
+      "sha256": "7ac6ad6b27124aea0411f0519d420b99387e817fac6340f9fddac1270747d053",
+      "size": 6786256
     },
     {
       "id": "civil3d",
       "video": "https://aimue.aimue-license-server.workers.dev/videos/civil3d.mp4",
       "bit": 1,
-      "version": "1.2.2",
+      "version": "1.2.3",
       "name": "AutoCAD و Civil 3D",
       "platform": "AutoCAD / Civil 3D 2023 – 2027",
       "tag": "C3D",
@@ -49,15 +49,15 @@
       "category": "eng",
       "nameEn": "AutoCAD & Civil 3D",
       "descriptionEn": "Draw and edit in AutoCAD and Civil 3D: surfaces, alignments, profiles and points.",
-      "file": "files/civil3d_1.2.2.bin",
-      "sha256": "5b2c8e19218adaa412ed677ae8e6f927fe0344d94b4707391f900289992ba003",
-      "size": 276560
+      "file": "files/civil3d_1.2.3.bin",
+      "sha256": "c5ba89d3ba276f44f935233d9ede3a8658275d54b33bbec91e0bfd00f3244394",
+      "size": 277072
     },
     {
       "id": "max",
       "video": "https://aimue.aimue-license-server.workers.dev/videos/max.mp4",
       "bit": 2,
-      "version": "1.3.1",
+      "version": "1.3.2",
       "name": "3ds Max",
       "platform": "Autodesk 3ds Max 2023 – 2027",
       "tag": "Max",
@@ -72,9 +72,9 @@
       "category": "viz",
       "nameEn": "3ds Max",
       "descriptionEn": "Create and edit objects, modifiers, materials and renders from chat.",
-      "file": "files/max_1.3.1.bin",
-      "sha256": "fea901accd0fc9763acee26645ddfc69c19897967c45e36e0258ac47051a0e91",
-      "size": 217536
+      "file": "files/max_1.3.2.bin",
+      "sha256": "6560a17ebffe20de16eb8f8ecba68719f41392e2f04bd985f0c0ab506e2ab3e9",
+      "size": 217728
     },
     {
       "id": "csi",
@@ -124,7 +124,7 @@
       "id": "unreal",
       "video": "https://aimue.aimue-license-server.workers.dev/videos/unreal.mp4",
       "bit": 5,
-      "version": "1.0.2",
+      "version": "1.0.3",
       "name": "Unreal Engine",
       "platform": "Unreal Engine 5.x",
       "tag": "UE",
@@ -139,9 +139,9 @@
       "category": "viz",
       "nameEn": "Unreal Engine",
       "descriptionEn": "Build Unreal scenes: actors, materials, lighting, Blueprints and Python.",
-      "file": "files/unreal_1.0.2.bin",
-      "sha256": "92c6e0f9b43c5df25f880b8bf25416702138f3586361fe98e529c3b6deb94e20",
-      "size": 232576
+      "file": "files/unreal_1.0.3.bin",
+      "sha256": "7d9dd84abe3abc534eacc590d20fb8e76c2159d1d9bbd7eca13e955d246cf8b8",
+      "size": 232880
     },
     {
       "id": "primavera",
