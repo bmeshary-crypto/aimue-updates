@@ -1,6 +1,6 @@
 # Office tools 1.0.2 – ready, waiting for the owner's signature
 
-This branch moves the 15 office tools (all passed the acceptance test) from "under development" into the live tools,
+This branch updates IPC to 2.0.2 (Excel import fix) and moves the 15 office tools (all passed the acceptance test) from "under development" into the live tools,
 with their encrypted packages in `files/*_1.0.2.bin`. `catalog.json` changed, so `catalog.sig` is **not valid yet**:
 do not merge this branch before re-signing, or every portal rejects the feed.
 

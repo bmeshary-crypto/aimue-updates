@@ -1,6 +1,6 @@
 {
   "feed": 1,
-  "published": "2026-12-16 07:33 UTC",
+  "published": "2026-12-16 09:01 UTC",
   "portal": {
     "version": "2.2.0",
     "file": "files/AI_MuE_Portal_Setup_v2.2.0.exe",
@@ -218,7 +218,7 @@
       "id": "ipc",
       "video": "https://aimue.aimue-license-server.workers.dev/videos/ipc.mp4",
       "bit": 8,
-      "version": "2.0.1",
+      "version": "2.0.2",
       "name": "المستخلصات والفواتير",
       "platform": "برنامج مستقل + Claude",
       "tag": "IPC",
@@ -233,9 +233,9 @@
       "category": "office",
       "nameEn": "Payment Certificates",
       "descriptionEn": "Interim payment certificates in 3 steps: contract BOQ, period quantities (manual or AI reading of the measurement sheet) and a pre-submission check; submitted vs approved, work in progress by stage, variations, retention, advance and VAT.",
-      "file": "files/ipc_2.0.1.bin",
-      "sha256": "ac8642c579ba040c6a56cbd9c214ceda28d5ff7de84b798f453daf51589bf07f",
-      "size": 3728096
+      "file": "files/ipc_2.0.2.bin",
+      "sha256": "6bce742a7aea1fc609be324afe24aa9e81b3fc3a12b374c531397b3b325fff09",
+      "size": 3751792
     },
     {
       "id": "navisworks",
