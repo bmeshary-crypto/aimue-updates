@@ -1,6 +1,6 @@
 {
   "feed": 1,
-  "published": "2026-12-16 16:00 UTC",
+  "published": "2026-12-16 20:15 UTC",
   "portal": {
     "version": "2.2.0",
     "file": "files/AI_MuE_Portal_Setup_v2.2.0.exe",
@@ -391,6 +391,28 @@
       "file": "files/d5studio_1.0.0.bin",
       "sha256": "3a5243ceb12c677d4a433a5619b030367342e5c468ee8ed0c0affcc7548468fe",
       "size": 237920
+    },
+    {
+      "id": "print3d",
+      "bit": 12,
+      "version": "1.0.0",
+      "name": "3D Print من ريفيت",
+      "platform": "Revit 2023 – 2027",
+      "tag": "3D",
+      "color": "#0EA5A4",
+      "description": "يحوّل نموذج ريفيت إلى ملفات STL و3MF ملوّنة جاهزة للطابعة ثلاثية الأبعاد بالمقياس الذي تختاره أو بأكبر مقياس يدخل طابعتك (76 طابعة: فلامنت، ريزن، بودرة، ملوّنة، حجم كبير). فلترة العناصر (حوائط وأرضيات، خشب، فلاتر ريفيت)، مبنى خرساني أو تراثي أو أبيض، فحص وتسميك الأجزاء الرفيعة، وفصل الأدوار.",
+      "uninstallKey": "AIMuE_3DPrint_MostafaAwad",
+      "serverExe": "AIMuE.Print3D.exe",
+      "hosts": [
+        "revit"
+      ],
+      "hostName": "Revit",
+      "category": "viz",
+      "nameEn": "3D Print from Revit",
+      "descriptionEn": "Turns a Revit model into print-ready STL and coloured 3MF files at your scale or the largest scale that fits your printer (76 printers: FDM, resin, SLS/MJF, full colour, large format). Element filters (walls+floors, wood, Revit view filters), concrete / heritage / white styles, thin-part check and thickening, split by level.",
+      "file": "files/print3d_1.0.0.bin",
+      "sha256": "2a1a1790619a26b6f9e2518dae3402f7a7e49129228b7e727a0848cfcec99d55",
+      "size": 249120
     }
   ],
   "announcement": {
