@@ -1,6 +1,6 @@
 {
   "feed": 1,
-  "published": "2026-12-15 15:43 UTC",
+  "published": "2026-12-16 13:58 UTC",
   "portal": {
     "version": "2.2.0",
     "file": "files/AI_MuE_Portal_Setup_v2.2.0.exe",
@@ -11,12 +11,12 @@
       "id": "revit",
       "video": "https://aimue.aimue-license-server.workers.dev/videos/revit.mp4",
       "bit": 0,
-      "version": "2.5.0",
+      "version": "2.7.0",
       "name": "Revit",
       "platform": "Autodesk Revit 2023 – 2027",
       "tag": "Rv",
       "color": "#1E6FD9",
-      "description": "يربط Revit بالذكاء الاصطناعي: جدران، أبواب وشبابيك، عائلات، مناظر، لوحات، جداول وتصدير PDF.",
+      "description": "يربط Revit بالذكاء الاصطناعي ليبني النموذج كاملاً بـ 115 أداة: جدران بطبقات، أرضيات وأسقف بميول وفتحات، سلالم ودرابزين، شافتات، غرف، كيرتن وول، MEP، قواعد وأعمدة وكمرات، مناظر وفلاتر وأبعاد، شيتات وجداول، وتصدير PDF و DWG و IFC.",
       "uninstallKey": "AIMuE_MostafaAwad",
       "serverExe": "AIMuE.McpServer.exe",
       "hosts": [
@@ -25,10 +25,10 @@
       "hostName": "Revit",
       "category": "eng",
       "nameEn": "Revit",
-      "descriptionEn": "Connects Revit to AI: walls, doors and windows, families, views, sheets, schedules and PDF export.",
-      "file": "files/revit_2.5.0.bin",
-      "sha256": "94ec8ee950fd1cb9eeac35685ee48bdc1f186c9c55286b935213e92af66eccff",
-      "size": 6658384
+      "descriptionEn": "Connects Revit to AI to build the full model with 115 tools: layered walls, sloped floors/ceilings with openings, stairs and railings, shafts, rooms, curtain walls, MEP, foundations, columns and beams, views, filters, dimensions, sheets, schedules and PDF/DWG/IFC export.",
+      "file": "files/revit_2.7.0.bin",
+      "sha256": "28acb449816463080a167894288e05a096ccd886f4b680fef6344dbd33c0d33d",
+      "size": 6788912
     },
     {
       "id": "civil3d",
