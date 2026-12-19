@@ -1,6 +1,6 @@
 {
   "feed": 1,
-  "published": "2026-12-19 12:55 UTC",
+  "published": "2026-12-19 15:30 UTC",
   "portal": {
     "version": "2.2.4",
     "file": "files/AI_MuE_Portal_Setup_v2.2.4.exe",
@@ -280,6 +280,28 @@
       "file": "files/render_1.2.1.bin",
       "sha256": "86a6c5369c47946e3ce2fb011ef5d10ccfd342aa794018d7e86529ad16ab9629",
       "size": 748992
+    },
+    {
+      "id": "enscape",
+      "bit": 12,
+      "version": "1.0.0",
+      "name": "Enscape",
+      "platform": "Enscape 4.x داخل Revit 2023 – 2027",
+      "tag": "EN",
+      "color": "#F57C00",
+      "description": "يربط Enscape داخل ريفيت بالذكاء الاصطناعي ويبني مشهداً احترافياً بنقرة: خامات واجهة بأنماط جاهزة، موقع كامل (عشب، بلاط، شارع بخطوط، مواقف)، ناس ونخيل وأشجار وسيارات مجانية بدون مكتبة Enscape، كاميرات تلقائية، شمس حسب المدينة والوقت، رندر وحفظ، وزر «تحسين بالذكاء الاصطناعي» يحوّل الرندر إلى صورة فوتوغرافية مع الحفاظ على المبنى والكاميرا. أزرار جاهزة في تبويب AI MuE داخل ريفيت.",
+      "uninstallKey": "AIMuE_Enscape_MostafaAwad",
+      "serverExe": "AIMuE.Enscape.exe",
+      "hosts": [
+        "revit"
+      ],
+      "hostName": "Enscape for Revit",
+      "category": "viz",
+      "nameEn": "Enscape",
+      "descriptionEn": "Connects Enscape inside Revit to AI and builds a professional scene in one click: facade material styles, a full site (grass, paving, road with markings, parking), free people, palms, trees and cars without the Enscape asset library, auto cameras, sun by city and time, render and save, and an 'AI enhance' button that turns the render into a photoreal image while keeping the building and camera. Buttons on the AI MuE tab in Revit.",
+      "file": "files/enscape_1.0.0.bin",
+      "sha256": "f31e87e499d6c979a5ab9b9f0023ca4c74376b040d5a2d12754e24711faa2a89",
+      "size": 329152
     }
   ],
   "comingSoon": [],
@@ -1040,19 +1062,6 @@
         "color": "#00897B",
         "description": "إعداد المشاهد والخامات والفيديو في Lumion بالمحادثة.",
         "descriptionEn": "Scenes, materials and videos in Lumion by chat.",
-        "eta": "قيد التطوير – 7 أيام متبقية للصدور",
-        "etaEn": "In development – 7 days to release",
-        "releaseAt": "2026-12-20"
-      },
-      {
-        "id": "enscape",
-        "name": "Enscape",
-        "nameEn": "Enscape",
-        "cat": "viz",
-        "tag": "EN",
-        "color": "#F57C00",
-        "description": "مشاهد ورندر فوري من Revit و SketchUp عبر Enscape.",
-        "descriptionEn": "Real-time scenes and renders from Revit and SketchUp with Enscape.",
         "eta": "قيد التطوير – 7 أيام متبقية للصدور",
         "etaEn": "In development – 7 days to release",
         "releaseAt": "2026-12-20"
