@@ -1,6 +1,6 @@
 {
   "feed": 1,
-  "published": "2026-12-18 19:40 UTC",
+  "published": "2026-12-19 09:41 UTC",
   "portal": {
     "version": "2.2.2",
     "file": "files/AI_MuE_Portal_Setup_v2.2.2.exe",
@@ -258,6 +258,28 @@
       "file": "files/print3d_1.0.0.bin",
       "sha256": "2a1a1790619a26b6f9e2518dae3402f7a7e49129228b7e727a0848cfcec99d55",
       "size": 249120
+    },
+    {
+      "id": "render",
+      "bit": 12,
+      "version": "1.1.0",
+      "name": "AI ريندر إلى الشيت",
+      "platform": "Revit 2023 – 2027",
+      "tag": "AI",
+      "color": "#7C3AED",
+      "description": "يصدّر مناظير ريفيت ويحوّلها بالذكاء الاصطناعي إلى ريندر واقعي مع الحفاظ على شكل المبنى وزاوية الكاميرا، ثم يضعها مباشرة على شيتات مع عنوان، ويحدّثها بضغطة عند تعديل التصميم. 12 نمطاً (حديث، نجدي، حجازي، سلماني، كلاسيكي، ليلي...)، بدائل لكل منظر، مراجعة قبل/بعد، ومعرض للريندرات. يعمل بمفتاح Gemini الخاص بك (حوالي 0.03$ إلى 0.05$ للصورة).",
+      "uninstallKey": "AIMuE_Render_MostafaAwad",
+      "serverExe": "AIMuE.Render.exe",
+      "hosts": [
+        "revit"
+      ],
+      "hostName": "Revit",
+      "category": "viz",
+      "nameEn": "AI Render to Sheets",
+      "descriptionEn": "Exports Revit views and turns them into photoreal AI renders that keep the building and the camera, places them straight onto sheets with captions, and refreshes them in one click after design changes. 12 styles (modern, Najdi, Hejazi, Salmani, classic, night...), variations, before/after review and a render gallery. Uses your own Gemini API key (about $0.03-0.05 per image).",
+      "file": "files/render_1.1.0.bin",
+      "sha256": "37a587519aed4b44b5cdd1b2507e1d8f457a5d961c863f52d95ba2a08ffe08ae",
+      "size": 265840
     }
   ],
   "comingSoon": [],
