@@ -1,6 +1,6 @@
 {
   "feed": 1,
-  "published": "2026-12-19 11:22 UTC",
+  "published": "2026-12-19 11:42 UTC",
   "portal": {
     "version": "2.2.3",
     "file": "files/AI_MuE_Portal_Setup_v2.2.3.exe",
@@ -262,7 +262,7 @@
     {
       "id": "render",
       "bit": 12,
-      "version": "1.2.0",
+      "version": "1.2.1",
       "name": "AI ريندر إلى الشيت",
       "platform": "Revit 2023 – 2027",
       "tag": "AI",
@@ -277,9 +277,9 @@
       "category": "viz",
       "nameEn": "AI Render to Sheets",
       "descriptionEn": "Exports Revit views and turns them into photoreal AI renders that keep the building and the camera, places them straight onto sheets with captions, and refreshes them in one click after design changes. New: 'As modelled' style, automatic exterior and interior pro shots, a reference photo for the background and scene elements, 13 styles with real previews. Runs on AI MuE platform credits or your own Gemini key.",
-      "file": "files/render_1.2.0.bin",
-      "sha256": "f60e208200ebcf5c9aa1298635630b35fe27399e53fb8cd362a3acc03418848f",
-      "size": 745648
+      "file": "files/render_1.2.1.bin",
+      "sha256": "86a6c5369c47946e3ce2fb011ef5d10ccfd342aa794018d7e86529ad16ab9629",
+      "size": 748992
     }
   ],
   "comingSoon": [],
