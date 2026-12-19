@@ -1,6 +1,6 @@
 {
   "feed": 1,
-  "published": "2026-12-19 09:41 UTC",
+  "published": "2026-12-19 11:19 UTC",
   "portal": {
     "version": "2.2.3",
     "file": "files/AI_MuE_Portal_Setup_v2.2.3.exe",
@@ -240,12 +240,12 @@
     {
       "id": "print3d",
       "bit": 12,
-      "version": "1.0.0",
+      "version": "1.4.0",
       "name": "3D Print من ريفيت",
       "platform": "Revit 2023 – 2027",
       "tag": "3D",
       "color": "#0EA5A4",
-      "description": "يحوّل نموذج ريفيت إلى ملفات STL و3MF ملوّنة جاهزة للطابعة ثلاثية الأبعاد بالمقياس الذي تختاره أو بأكبر مقياس يدخل طابعتك (76 طابعة: فلامنت، ريزن، بودرة، ملوّنة، حجم كبير). فلترة العناصر (حوائط وأرضيات، خشب، فلاتر ريفيت)، مبنى خرساني أو تراثي أو أبيض، فحص وتسميك الأجزاء الرفيعة، وفصل الأدوار.",
+      "description": "يحوّل نموذج ريفيت إلى مجسم جاهز للطباعة ثلاثية الأبعاد بالمقياس الذي تختاره أو بأكبر مقياس يدخل طابعتك (76 طابعة). فلترة دقيقة للعناصر والزجاج، مبنى تراثي أو خرساني أو أبيض، الأبواب والنوافذ والرواشين الرقيقة تُطبع ككتل، سلايسر مدمج بطبقة متغيّرة وتوجيه تلقائي، مجسم عرض بقاعدة ومسامير بين الأدوار، مشروع Bambu Studio أصلي جاهز (A1، P1S، X1C، H2D...) وعرض سعر للعميل.",
       "uninstallKey": "AIMuE_3DPrint_MostafaAwad",
       "serverExe": "AIMuE.Print3D.exe",
       "hosts": [
@@ -254,10 +254,10 @@
       "hostName": "Revit",
       "category": "viz",
       "nameEn": "3D Print from Revit",
-      "descriptionEn": "Turns a Revit model into print-ready STL and coloured 3MF files at your scale or the largest scale that fits your printer (76 printers: FDM, resin, SLS/MJF, full colour, large format). Element filters (walls+floors, wood, Revit view filters), concrete / heritage / white styles, thin-part check and thickening, split by level.",
-      "file": "files/print3d_1.0.0.bin",
-      "sha256": "2a1a1790619a26b6f9e2518dae3402f7a7e49129228b7e727a0848cfcec99d55",
-      "size": 249120
+      "descriptionEn": "Turns a Revit model into a print-ready model at your scale or the largest that fits your printer (76 printers). Precise element and glass filters, heritage / concrete / white styles, thin doors, windows and rawashin printed as blocks, built-in slicer with adaptive layers and auto-orient, presentation base and floor pins, native Bambu Studio projects (A1, P1S, X1C, H2D...) and a client quote.",
+      "file": "files/print3d_1.4.0.bin",
+      "sha256": "4a7466db093826733106ef301d57b28b012c8d83b9f5ccd999541511a43532e5",
+      "size": 1748592
     },
     {
       "id": "render",
