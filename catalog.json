@@ -11,7 +11,7 @@
       "id": "revit",
       "video": "https://aimue.aimue-license-server.workers.dev/videos/revit.mp4",
       "bit": 0,
-      "version": "2.7.3",
+      "version": "2.8.1",
       "name": "Revit",
       "platform": "Autodesk Revit 2023 – 2027",
       "tag": "Rv",
@@ -26,9 +26,9 @@
       "category": "eng",
       "nameEn": "Revit",
       "descriptionEn": "Connects Revit to AI to build the full model with 115 tools: layered walls, sloped floors/ceilings with openings, stairs and railings, shafts, rooms, curtain walls, MEP, foundations, columns and beams, views, filters, dimensions, sheets, schedules and PDF/DWG/IFC export.",
-      "file": "files/revit_2.7.3.bin",
-      "sha256": "7ac6ad6b27124aea0411f0519d420b99387e817fac6340f9fddac1270747d053",
-      "size": 6786256
+      "file": "files/revit_2.8.1.bin",
+      "sha256": "60a0e645e797b81d4baccba65737c94db16acf2159f8f57cd1a1ce49fde8b244",
+      "size": 6805568
     },
     {
       "id": "civil3d",
