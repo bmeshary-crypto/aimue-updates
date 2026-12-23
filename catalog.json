@@ -1,17 +1,17 @@
 {
   "feed": 1,
-  "published": "2026-12-21 21:48 UTC",
+  "published": "2026-12-23 10:30 UTC",
   "portal": {
-    "version": "2.2.6",
-    "file": "files/AI_MuE_Portal_Setup_v2.2.6.exe",
-    "sha256": "bfae684ab5b9e1d6124b884855f732992fb5161e73d29f933cf3d0a8661ce9b8"
+    "version": "2.4.0",
+    "file": "files/AI_MuE_Portal_Setup_v2.4.0.exe",
+    "sha256": "67fdf334b33f82b7c276049a6252078ac9924ee6b56dc23c180c9cc8937e5349"
   },
   "tools": [
     {
       "id": "revit",
       "video": "https://aimue.aimue-license-server.workers.dev/videos/revit.mp4",
       "bit": 0,
-      "version": "2.8.1",
+      "version": "2.8.2",
       "name": "Revit",
       "platform": "Autodesk Revit 2023 – 2027",
       "tag": "Rv",
@@ -26,9 +26,9 @@
       "category": "eng",
       "nameEn": "Revit",
       "descriptionEn": "Connects Revit to AI to build the full model with 115 tools: layered walls, sloped floors/ceilings with openings, stairs and railings, shafts, rooms, curtain walls, MEP, foundations, columns and beams, views, filters, dimensions, sheets, schedules and PDF/DWG/IFC export.",
-      "file": "files/revit_2.8.1.bin",
-      "sha256": "60a0e645e797b81d4baccba65737c94db16acf2159f8f57cd1a1ce49fde8b244",
-      "size": 6805568
+      "file": "files/revit_2.8.2.bin",
+      "sha256": "e5771d8d3bc21887f19135321c8b1c57bb8c99fb77bc18e537cc21a2f355a8fa",
+      "size": 6813328
     },
     {
       "id": "civil3d",
@@ -57,7 +57,7 @@
       "id": "max",
       "video": "https://aimue.aimue-license-server.workers.dev/videos/max.mp4",
       "bit": 2,
-      "version": "1.3.2",
+      "version": "1.3.3",
       "name": "3ds Max",
       "platform": "Autodesk 3ds Max 2023 – 2027",
       "tag": "Max",
@@ -72,9 +72,9 @@
       "category": "viz",
       "nameEn": "3ds Max",
       "descriptionEn": "Create and edit objects, modifiers, materials and renders from chat.",
-      "file": "files/max_1.3.2.bin",
-      "sha256": "6560a17ebffe20de16eb8f8ecba68719f41392e2f04bd985f0c0ab506e2ab3e9",
-      "size": 217728
+      "file": "files/max_1.3.3.bin",
+      "sha256": "8ffbd6b9507d781997ad92b2405bfa7a3bef6771096f731d9a852d37cb121cd1",
+      "size": 218288
     },
     {
       "id": "csi",
