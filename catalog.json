@@ -1,6 +1,6 @@
 {
   "feed": 1,
-  "published": "2026-12-23 11:41 UTC",
+  "published": "2026-12-23 11:58 UTC",
   "portal": {
     "version": "2.4.1",
     "file": "files/AI_MuE_Portal_Setup_v2.4.1.exe",
@@ -382,6 +382,42 @@
         "Ready games: platformer and maze levels with an animated player, coins and enemies, exported as a browser game or a Godot / Unity / Unreal project",
         "All textures and models are free for commercial use (CC0) and download only once"
       ]
+    },
+    {
+      "id": "rc",
+      "bit": 10,
+      "version": "1.1.0",
+      "name": "تصميم وتسليح العناصر و BBS",
+      "platform": "برنامج مستقل + Claude",
+      "tag": "RC",
+      "color": "#475569",
+      "description": "تصميم وتسليح الكمرات والبلاطات والأعمدة والقواعد حسب الكود السعودي/ACI، مع مذكرة حسابية وجدول BBS ولوحات تسليح A1 وعرض ثلاثي الأبعاد وإرسال الحديد إلى Revit و AutoCAD.",
+      "uninstallKey": "AIMuE_RC_MostafaAwad",
+      "serverExe": "AIMuE.RC.McpServer.exe",
+      "hosts": [
+        "AIMuE.RC"
+      ],
+      "hostName": "برنامج تصميم وتسليح العناصر و BBS",
+      "category": "eng",
+      "nameEn": "RC Design & BBS",
+      "descriptionEn": "Design and reinforcement of beams, slabs, columns and footings to SBC/ACI, with calc sheets, BBS, A1 rebar detail sheets, a 3D view and rebar export to Revit and AutoCAD.",
+      "file": "files/rc_1.1.0.bin",
+      "sha256": "768aab1a54c61fc9866be9f86b03211663fea7a6590f6e134e42b903dbd744f0",
+      "size": 567488,
+      "whatsNew": [
+        "واجهة جديدة بالكامل: لوحة معلومات برسوم وأرقام المشروع، وجداول تعدّل فيها مباشرة فيُعاد التصميم فوراً، ووضع ليلي",
+        "لوحات تسليح A1 جاهزة للتسليم: الكمرات والبلاطات والأعمدة والقواعد بالأبعاد والعلامات وجدول التفريد، طباعة PDF وملف DXF لـ AutoCAD",
+        "شاهد التسليح ثلاثي الأبعاد: كل قضيب وكانة وأشاير بقطرها الحقيقي داخل الخرسانة، تدوير وتكبير لكل عنصر",
+        "إرسال إلى Revit بضغطة: يبني الكمرات والأعمدة والقواعد والبلاطات وكل الحديد كقضبان Revit حقيقية ويفتح العرض ثلاثي الأبعاد",
+        "تصدير CAD ثلاثي الأبعاد: نموذج DXF كامل لـ AutoCAD و Civil 3D، كل نوع حديد على طبقة مستقلة"
+      ],
+      "whatsNewEn": [
+        "All-new window: a dashboard with project charts and figures, tables you edit in place with instant redesign, and dark mode",
+        "A1 rebar detail sheets ready to issue: beams, slabs, columns and footings with dimensions, marks and the bending schedule, print to PDF plus a DXF for AutoCAD",
+        "See the reinforcement in 3D: every bar, stirrup and starter at its real diameter inside the concrete, orbit and zoom per element",
+        "Send to Revit in one click: builds the beams, columns, footings and slabs with all bars as real Revit Rebar and opens the 3D view",
+        "3D CAD export: a full DXF model for AutoCAD and Civil 3D, one layer per bar type"
+      ]
     }
   ],
   "comingSoon": [],
@@ -555,27 +591,6 @@
         "category": "eng",
         "nameEn": "MEP Calculations",
         "descriptionEn": "MEP calculations: cooling loads, duct and pipe sizing, lighting, cables and voltage drop, drainage and water supply, with calc sheets."
-      },
-      {
-        "id": "rc",
-        "video": "https://aimue.aimue-license-server.workers.dev/videos/rc.mp4",
-        "bit": 10,
-        "version": "1.0.2",
-        "setup": "aimue-rc/installer-latest/AIMuE_RC_Setup_v*.exe",
-        "name": "تصميم وتسليح العناصر و BBS",
-        "platform": "برنامج مستقل + Claude",
-        "tag": "RC",
-        "color": "#475569",
-        "description": "تصميم وتسليح الكمرات والبلاطات والأعمدة والقواعد حسب الكود السعودي/ACI، مع مذكرة حسابية وجدول ثني الحديد BBS.",
-        "uninstallKey": "AIMuE_RC_MostafaAwad",
-        "serverExe": "AIMuE.RC.McpServer.exe",
-        "hosts": [
-          "AIMuE.RC"
-        ],
-        "hostName": "برنامج تصميم وتسليح العناصر و BBS",
-        "category": "eng",
-        "nameEn": "RC Design & BBS",
-        "descriptionEn": "Design and reinforcement of beams, slabs, columns and footings to SBC/ACI, with calc sheets and bar bending schedule (BBS)."
       },
       {
         "id": "submittals",
