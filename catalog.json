@@ -2,9 +2,25 @@
   "feed": 1,
   "published": "2026-12-23 10:30 UTC",
   "portal": {
-    "version": "2.4.0",
-    "file": "files/AI_MuE_Portal_Setup_v2.4.0.exe",
-    "sha256": "67fdf334b33f82b7c276049a6252078ac9924ee6b56dc23c180c9cc8937e5349"
+    "version": "2.4.1",
+    "file": "files/AI_MuE_Portal_Setup_v2.4.1.exe",
+    "sha256": "721c6361eaa8b66c971b6aa98707c90850dfc78cf799560de1acdbc147c6a279",
+    "whatsNew": [
+      "معالج البدء الذكي: يكتشف برامجك الهندسية تلقائياً، ويقترح الأدوات المناسبة لك، ويثبّتها ويربطها بالذكاء الاصطناعي بضغطة واحدة",
+      "فحص الربط مع الإصلاح التلقائي: صفحة جديدة تتأكد أن كل أداة متصلة فعلاً بالذكاء الاصطناعي، وتصلح أي خلل بنفسها بدل ما تضيع وقتك",
+      "13 وصفة جاهزة في المساعد الذكي: تقرير كميات، جدول غرف، لوحات PDF وغيرها، تكتب الأرقام فقط ويبدأ العمل",
+      "أدوات أقوى معه: Revit 2.8.2 يبني سلالم في أي دور وقواعد منفصلة حتى بدون عائلة، و 3ds Max 1.3.3 يبقى مربوطاً دائماً",
+      "واجهة أوضح: خطوط عربية أجمل وأيقونة لكل تخصص لتصل لأداتك أسرع",
+      "اعرف الجديد قبل أن تحدّث: كل تحديث لبرنامج أو أداة يعرض لك الآن مزاياه في نقاط واضحة، وزر «ما الجديد» على كل أداة لها تحديث"
+    ],
+    "whatsNewEn": [
+      "Smart setup wizard: finds your engineering software, suggests the right tools, installs them and links them to AI in one click",
+      "Link check with auto-fix: a new page that makes sure every tool is really connected to AI and fixes problems by itself",
+      "13 ready recipes in the AI assistant: quantity report, room schedule, PDF sheets and more; type the numbers and it starts",
+      "Stronger tools with it: Revit 2.8.2 builds stairs on any level and isolated footings even without a family, 3ds Max 1.3.3 stays linked",
+      "Clearer interface: nicer Arabic fonts and an icon per discipline so you reach your tool faster",
+      "Know what's new before you update: every portal or tool update now lists its benefits in clear points, with a \"What's new\" button on each tool that has one"
+    ]
   },
   "tools": [
     {
@@ -28,7 +44,17 @@
       "descriptionEn": "Connects Revit to AI to build the full model with 115 tools: layered walls, sloped floors/ceilings with openings, stairs and railings, shafts, rooms, curtain walls, MEP, foundations, columns and beams, views, filters, dimensions, sheets, schedules and PDF/DWG/IFC export.",
       "file": "files/revit_2.8.2.bin",
       "sha256": "e5771d8d3bc21887f19135321c8b1c57bb8c99fb77bc18e537cc21a2f355a8fa",
-      "size": 6813328
+      "size": 6813328,
+      "whatsNew": [
+        "سلالم في أي دور: اطلب درج مستقيم أو على شكل U من الدور الثاني أو أعلى ويُبنى في مكانه الصحيح",
+        "قواعد منفصلة بدون عائلة: إذا لم توجد عائلة قواعد في مشروعك يبنيها كقواعد صلبة بالمقاسات المطلوبة بدل ما يتوقف",
+        "115 أداة جاهزة: جدران، أرضيات، أسقف، MEP، شيتات وجداول وتصدير PDF و DWG و IFC من المحادثة"
+      ],
+      "whatsNewEn": [
+        "Stairs on any level: ask for a straight or U stair from level 2 or higher and it is built in the right place",
+        "Isolated footings without a family: if your project has no footing family, it builds solid pads at the sizes you asked for instead of stopping",
+        "115 ready tools: walls, floors, roofs, MEP, sheets, schedules and PDF/DWG/IFC export from the chat"
+      ]
     },
     {
       "id": "civil3d",
@@ -74,7 +100,15 @@
       "descriptionEn": "Create and edit objects, modifiers, materials and renders from chat.",
       "file": "files/max_1.3.3.bin",
       "sha256": "8ffbd6b9507d781997ad92b2405bfa7a3bef6771096f731d9a852d37cb121cd1",
-      "size": 218288
+      "size": 218288,
+      "whatsNew": [
+        "ربط لا ينقطع: يراقب إعدادات Claude وهو يعمل ويعيد ربط 3ds Max تلقائياً لو انحذف، فلا تحتاج إعادة الربط يدوياً",
+        "تشغيل أهدأ: لا رسائل خطأ مفاجئة بعد تحديث Claude Desktop"
+      ],
+      "whatsNewEn": [
+        "A link that stays: it watches Claude's settings while running and relinks 3ds Max automatically if it was removed",
+        "Quieter running: no surprise errors after Claude Desktop updates"
+      ]
     },
     {
       "id": "csi",
