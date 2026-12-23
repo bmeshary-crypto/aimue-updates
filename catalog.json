@@ -1,6 +1,6 @@
 {
   "feed": 1,
-  "published": "2026-12-23 11:21 UTC",
+  "published": "2026-12-23 11:41 UTC",
   "portal": {
     "version": "2.4.1",
     "file": "files/AI_MuE_Portal_Setup_v2.4.1.exe",
@@ -336,6 +336,52 @@
       "file": "files/enscape_1.0.0.bin",
       "sha256": "f31e87e499d6c979a5ab9b9f0023ca4c74376b040d5a2d12754e24711faa2a89",
       "size": 329152
+    },
+    {
+      "id": "blender",
+      "bit": 12,
+      "version": "2.1.0",
+      "name": "Blender",
+      "platform": "Blender 3.6 – 5.x",
+      "tag": "BL",
+      "color": "#E87D0D",
+      "description": "استوديو كامل داخل Blender بالكتابة أو بالأزرار: مبانٍ وأحياء كاملة، مناظر طبيعية (صحراء، واحة، غابات، جبال، جزر)، فيديو سينمائي بعناوين عربية وموسيقى، وألعاب تُلعب في المتصفح أو Godot / Unity / Unreal. وبضغطة واحدة يصبح المشهد واقعيًا: خامات وسماء وأشجار حقيقية وأشخاص بالثوب والعباية.",
+      "uninstallKey": "AIMuE_Blender_MostafaAwad",
+      "serverExe": "AIMuE.Blender.exe",
+      "hosts": [
+        "blender"
+      ],
+      "hostName": "Blender",
+      "category": "viz",
+      "nameEn": "Blender",
+      "descriptionEn": "A full studio inside Blender by chat or buttons: buildings and whole districts, landscapes (desert, oasis, forest, mountains, islands), cinematic videos with Arabic titles and music, and games playable in the browser or Godot / Unity / Unreal. One click makes any scene photo-real: real textures, skies, trees and people in thobe and abaya.",
+      "file": "files/blender_2.1.0.bin",
+      "sha256": "79120f403753e3c603c6d2430c44344b2abfa6b5dd9171689f55ca0be7ee7ef7",
+      "size": 509760,
+      "whatsNew": [
+        "الوضع الواقعي بضغطة واحدة: أي مشهد يتحول لصورة واقعية بخامات حقيقية بمقاسها الصحيح (جص، طين نجدي، خرسانة، قرميد، خشب، أسفلت، رمل، صخر) مع الحفاظ على ألوانك",
+        "سماء حقيقية مصوّرة حسب وقت اليوم: الشمس تأتي تلقائيًا من خلف الكاميرا فتظهر الواجهات مضيئة بظلال واضحة",
+        "أشجار ونخيل حقيقية: نخيل بسعف وعذوق تمر، وأشجار وشجيرات وصخور وعشب حقيقية بدل الأشكال البسيطة",
+        "أشخاص واقعيون: رجال بالثوب والشماغ والعقال، نساء بالعباءة والشيلة، وملابس عادية، واقفين وماشيين حول المبنى",
+        "زجاج حقيقي: انعكاسات السماء وستائر خلف النوافذ، ونوافذ مضاءة تلقائيًا وقت المغرب والليل",
+        "ابنِ أي شيء بجملة: فيلا، بيت نجدي بالشرفات والمشربيات، برج زجاجي، أو حي كامل بشوارعه وإنارته وأشجاره",
+        "مناظر طبيعية كاملة بأمر واحد: صحراء، واحة، غابة، جبال وبحيرة، جزيرة، شاطئ، وادٍ",
+        "فيديو احترافي: لقطات درون ودوران وعبور، عناوين بالعربي، موسيقى وشعار، وجودة realistic للفيديو الواقعي",
+        "ألعاب جاهزة: مراحل منصات ومتاهات بشخصية متحركة وعملات وأعداء، تُصدّر لعبة تفتح في المتصفح أو مشروع Godot / Unity / Unreal",
+        "كل الخامات والنماذج مجانية للاستخدام التجاري (CC0) وتُحمّل مرة واحدة فقط"
+      ],
+      "whatsNewEn": [
+        "One-click realistic mode: any scene becomes photo-real with real textures at true scale (plaster, Najdi clay, concrete, roof tiles, wood, asphalt, sand, rock) while keeping your colours",
+        "Real photographed skies for every time of day: the sun comes over the camera's shoulder so facades are lit with crisp shadows",
+        "Real trees and palms: date palms with fronds and dates, plus real trees, shrubs, rocks and grass instead of simple shapes",
+        "Realistic people: men in thobe, shemagh and agal, women in abaya and shayla, and casual clothes, standing and walking around the building",
+        "Real glass: sky reflections and curtains behind the windows, with windows lit automatically at dusk and night",
+        "Build anything in one sentence: a villa, a Najdi house with crenellations and mashrabiya, a glass tower, or a whole district with streets, lights and trees",
+        "Complete landscapes in one call: desert, oasis, forest, mountains and lake, island, beach, canyon",
+        "Professional videos: drone, orbit and fly-through shots, Arabic titles, music and logo, plus a realistic video quality",
+        "Ready games: platformer and maze levels with an animated player, coins and enemies, exported as a browser game or a Godot / Unity / Unreal project",
+        "All textures and models are free for commercial use (CC0) and download only once"
+      ]
     }
   ],
   "comingSoon": [],
@@ -767,28 +813,6 @@
         "file": "files/bluebeam_1.0.0.bin",
         "sha256": "856e1118f5ca9a9c904e26f0f9a7200637cd8adf0cad9cb7772257eaf54e4511",
         "size": 1988928
-      },
-      {
-        "id": "blender",
-        "bit": 12,
-        "version": "1.0.0",
-        "name": "Blender",
-        "platform": "Blender 3.6 – 5.x (+ D5 Sync)",
-        "tag": "BL",
-        "color": "#E87D0D",
-        "description": "يربط Blender بالذكاء الاصطناعي: نمذجة، خامات PBR، إضاءة وسماء وHDRI، كاميرات، رندر صور وفيديو، استيراد وتصدير، ومع D5 Sync يتحكم في D5 Render.",
-        "uninstallKey": "AIMuE_Blender_MostafaAwad",
-        "serverExe": "AIMuE.Blender.exe",
-        "hosts": [
-          "blender"
-        ],
-        "hostName": "Blender",
-        "category": "viz",
-        "nameEn": "Blender",
-        "descriptionEn": "Connects Blender to AI: modelling, PBR materials, lights, sky and HDRI, cameras, image and video renders, import/export; with D5 Sync it drives D5 Render.",
-        "file": "files/blender_1.0.0.bin",
-        "sha256": "a8a5255e47d7879c3b9ba7210f852055155d6ce2b89a193de42a3741521357e2",
-        "size": 228992
       },
       {
         "id": "d5studio",
