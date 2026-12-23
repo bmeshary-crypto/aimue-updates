@@ -468,7 +468,7 @@
       "id": "mep",
       "video": "https://aimue.aimue-license-server.workers.dev/videos/mep.mp4",
       "bit": 10,
-      "version": "1.0.3",
+      "version": "1.0.4",
       "name": "حسابات MEP",
       "platform": "برنامج مستقل + Claude",
       "tag": "MEP",
@@ -483,15 +483,15 @@
       "category": "eng",
       "nameEn": "MEP Calculations",
       "descriptionEn": "MEP calculations: cooling loads, duct and pipe sizing, lighting, cables and voltage drop, drainage and water supply, with calc sheets.",
-      "file": "files/mep_1.0.3.bin",
-      "sha256": "c6a17d54f737e149592197390ce704bd263b0959dd78a42551e36eb165132ecc",
-      "size": 300112
+      "file": "files/mep_1.0.4.bin",
+      "sha256": "848f139bfbc11f141bd5b4e89cc9dfb895068ee5420d84cefb46c6769048fc92",
+      "size": 300208
     },
     {
       "id": "rc",
       "video": "https://aimue.aimue-license-server.workers.dev/videos/rc.mp4",
       "bit": 10,
-      "version": "1.0.3",
+      "version": "1.0.4",
       "name": "تصميم وتسليح العناصر و BBS",
       "platform": "برنامج مستقل + Claude",
       "tag": "RC",
@@ -506,9 +506,9 @@
       "category": "eng",
       "nameEn": "RC Design & BBS",
       "descriptionEn": "Design and reinforcement of beams, slabs, columns and footings to SBC/ACI, with calc sheets and bar bending schedule (BBS).",
-      "file": "files/rc_1.0.3.bin",
-      "sha256": "f792b3d5ced9cdbead5b2487f3bbb91fc305a644663d7e5200ff305561cc822a",
-      "size": 304256
+      "file": "files/rc_1.0.4.bin",
+      "sha256": "935e1a080f81974c772d6103cd9ebb86bb0790489e2504b77644c87c4327889f",
+      "size": 304496
     },
     {
       "id": "submittals",
