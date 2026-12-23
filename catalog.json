@@ -2,10 +2,11 @@
   "feed": 1,
   "published": "2026-12-23 16:13 UTC",
   "portal": {
-    "version": "2.4.1",
-    "file": "files/AI_MuE_Portal_Setup_v2.4.1.exe",
-    "sha256": "721c6361eaa8b66c971b6aa98707c90850dfc78cf799560de1acdbc147c6a279",
+    "version": "2.4.2",
+    "file": "files/AI_MuE_Portal_Setup_v2.4.2.exe",
+    "sha256": "992a8414e00bea91a7938b7b575da948ff4345c85a888445d169a38dc5631638",
     "whatsNew": [
+      "تواصل أسرع مع فريق AI MuE: أزرار الاشتراك والتجديد والدعم تفتح الآن واتساب الأعمال الرسمي للمنصة، فيصلك رد فوري",
       "معالج البدء الذكي: يكتشف برامجك الهندسية تلقائياً، ويقترح الأدوات المناسبة لك، ويثبّتها ويربطها بالذكاء الاصطناعي بضغطة واحدة",
       "فحص الربط مع الإصلاح التلقائي: صفحة جديدة تتأكد أن كل أداة متصلة فعلاً بالذكاء الاصطناعي، وتصلح أي خلل بنفسها بدل ما تضيع وقتك",
       "13 وصفة جاهزة في المساعد الذكي: تقرير كميات، جدول غرف، لوحات PDF وغيرها، تكتب الأرقام فقط ويبدأ العمل",
@@ -14,6 +15,7 @@
       "اعرف الجديد قبل أن تحدّث: كل تحديث لبرنامج أو أداة يعرض لك الآن مزاياه في نقاط واضحة، وزر «ما الجديد» على كل أداة لها تحديث"
     ],
     "whatsNewEn": [
+      "Faster replies from the AI MuE team: subscribe, renew and support buttons now open the platform's official WhatsApp Business line with instant replies",
       "Smart setup wizard: finds your engineering software, suggests the right tools, installs them and links them to AI in one click",
       "Link check with auto-fix: a new page that makes sure every tool is really connected to AI and fixes problems by itself",
       "13 ready recipes in the AI assistant: quantity report, room schedule, PDF sheets and more; type the numbers and it starts",
@@ -1269,5 +1271,6 @@
       "image": ""
     }
   ],
-  "licenseServer": "https://aimue-license.aimue-license-server.workers.dev"
+  "licenseServer": "https://aimue-license.aimue-license-server.workers.dev",
+  "whatsapp": "966572155148"
 }
