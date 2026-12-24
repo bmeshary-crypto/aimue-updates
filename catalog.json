@@ -354,12 +354,12 @@
     {
       "id": "render",
       "bit": 12,
-      "version": "1.2.1",
+      "version": "1.3.0",
       "name": "AI ريندر إلى الشيت",
       "platform": "Revit 2023 – 2027",
       "tag": "AI",
       "color": "#7C3AED",
-      "description": "يصدّر مناظير ريفيت ويحوّلها بالذكاء الاصطناعي إلى ريندر واقعي مع الحفاظ على شكل المبنى وزاوية الكاميرا، ثم يضعها مباشرة على شيتات مع عنوان، ويحدّثها بضغطة عند تعديل التصميم. جديد: نمط «كما في الموديل» بدون تغيير الطابع، لقطات احترافية تلقائية خارجية وداخلية، صورة مرجعية لخلفية وعناصر المشهد، و13 نمطاً بصور معاينة احترافية. يعمل برصيد منصة AI MuE أو بمفتاح Gemini الخاص بك.",
+      "description": "يصدّر مناظير ريفيت ويحوّلها بالذكاء الاصطناعي إلى ريندر واقعي مع الحفاظ على شكل المبنى وزاوية الكاميرا، ثم يضعها مباشرة على شيتات مع عنوان، ويحدّثها بضغطة عند تعديل التصميم. جديد: مدقق جودة ذكي يقارن كل صورة بالموديل ويعيدها مجاناً إذا تغيّرت الكاميرا أو التصميم، مواد ريفيت بدقة، ونمط موحّد لكل لقطات المشروع. يعمل برصيد منصة AI MuE أو بمفتاح Gemini الخاص بك.",
       "uninstallKey": "AIMuE_Render_MostafaAwad",
       "serverExe": "AIMuE.Render.exe",
       "hosts": [
@@ -368,10 +368,32 @@
       "hostName": "Revit",
       "category": "viz",
       "nameEn": "AI Render to Sheets",
-      "descriptionEn": "Exports Revit views and turns them into photoreal AI renders that keep the building and the camera, places them straight onto sheets with captions, and refreshes them in one click after design changes. New: 'As modelled' style, automatic exterior and interior pro shots, a reference photo for the background and scene elements, 13 styles with real previews. Runs on AI MuE platform credits or your own Gemini key.",
-      "file": "files/render_1.2.1.bin",
-      "sha256": "86a6c5369c47946e3ce2fb011ef5d10ccfd342aa794018d7e86529ad16ab9629",
-      "size": 748992
+      "descriptionEn": "Exports Revit views and turns them into photoreal AI renders that keep the building and the camera, places them straight onto sheets with captions, and refreshes them in one click after design changes. New: an AI quality check compares every render with the model and redoes it for free if the camera or design changed, true Revit materials, and one look across all the project's shots. Runs on AI MuE platform credits or your own Gemini key.",
+      "file": "files/render_1.3.0.bin",
+      "sha256": "45981e8cdbe834942834d804fbf687764ab4d75e9f6b6b0867ac16531c0b9423",
+      "size": 764032,
+      "whatsNew": [
+        "مدقق جودة ذكي: بعد كل ريندر يقارن الذكاء الاصطناعي الصورة بمنظر ريفيت، ويكشف إن تحرّكت الكاميرا أو تغيّر التصميم أو اختفى عنصر",
+        "إعادة تلقائية: إذا فشلت الصورة في الفحص تُعاد مرة واحدة مع ذكر الخطأ بالتحديد، وتبقى الأفضل، والإعادة مجانية على محرك المنصة",
+        "مواد ريفيت بدقة: الأداة ترسل خريطة ألوان لمواد الموديل مع أسمائها، فيوضع الزجاج والحجر والمسبح في أماكنها الصحيحة حتى لو كان العرض رمادياً",
+        "نمط موحّد للمشروع: أول صورة تصبح مرجع الأجواء لباقي الكاميرات، فتخرج كل اللقطات بنفس المواد والسماء والإضاءة والتنسيق كمجموعة واحدة",
+        "نسبة المطابقة ظاهرة: كل صورة تعرض نسبة مطابقتها للموديل في شاشة المراجعة قبل وضعها في الشيت",
+        "لغة التثبيت: اختر العربية أو الإنجليزية أو الفرنسية أو الإسبانية أو التركية عند التثبيت، وتُحفظ لكل أدوات AI MuE"
+      ],
+      "whatsNewEn": [
+        "Smart QA check: after every render an AI compares it with the Revit view and flags a moved camera, a changed design or a missing element",
+        "Automatic retry: a render that fails the check is redone once with the exact problems named, the better one is kept, and the retry is free on the platform engine",
+        "True Revit materials: a colour map of the model's materials with their names is sent along, so glass, stone and pools land in the right places even when the view is grey",
+        "One look for the whole set: the first render becomes the mood reference for the other cameras, so every shot shares materials, sky, light and landscaping",
+        "Match score on screen: each render shows how closely it matches the model in the review window before it goes on the sheet",
+        "Install language: pick Arabic, English, French, Spanish or Turkish in setup, and it is kept for every AI MuE tool"
+      ],
+      "nameFr": "Rendu IA vers feuilles",
+      "nameEs": "Render IA a planos",
+      "nameTr": "Paftaya YZ Render",
+      "descriptionFr": "Exporte les vues Revit et les transforme en rendus IA photoréalistes qui conservent le bâtiment et la caméra, les place directement sur des feuilles avec légende et les met à jour en un clic après une modification. Nouveau : un contrôle qualité IA compare chaque rendu au modèle et le refait gratuitement si la caméra ou le projet a changé, matériaux Revit fidèles et un même style pour toutes les vues du projet.",
+      "descriptionEs": "Exporta vistas de Revit y las convierte en renders fotorrealistas con IA que mantienen el edificio y la cámara, los coloca directamente en planos con título y los actualiza con un clic tras un cambio de diseño. Nuevo: un control de calidad con IA compara cada render con el modelo y lo repite gratis si cambió la cámara o el diseño, materiales fieles de Revit y un mismo estilo para todas las vistas del proyecto.",
+      "descriptionTr": "Revit görünümlerini dışa aktarır, binayı ve kamerayı koruyan fotogerçekçi YZ render'larına dönüştürür, başlıklarıyla doğrudan paftalara yerleştirir ve tasarım değişince tek tıkla yeniler. Yeni: YZ kalite kontrolü her render'ı modelle karşılaştırır, kamera veya tasarım değiştiyse ücretsiz yeniden üretir; gerçek Revit malzemeleri ve projenin tüm çekimleri için tek görünüm."
     },
     {
       "id": "enscape",
