@@ -332,12 +332,12 @@
     {
       "id": "print3d",
       "bit": 12,
-      "version": "1.4.0",
+      "version": "1.4.1",
       "name": "3D Print من ريفيت",
       "platform": "Revit 2023 – 2027",
       "tag": "3D",
-      "color": "#0EA5A4",
-      "description": "يحوّل نموذج ريفيت إلى مجسم جاهز للطباعة ثلاثية الأبعاد بالمقياس الذي تختاره أو بأكبر مقياس يدخل طابعتك (76 طابعة). فلترة دقيقة للعناصر والزجاج، مبنى تراثي أو خرساني أو أبيض، الأبواب والنوافذ والرواشين الرقيقة تُطبع ككتل، سلايسر مدمج بطبقة متغيّرة وتوجيه تلقائي، مجسم عرض بقاعدة ومسامير بين الأدوار، مشروع Bambu Studio أصلي جاهز (A1، P1S، X1C، H2D...) وعرض سعر للعميل.",
+      "color": "#5B3FD9",
+      "description": "يحوّل نموذج ريفيت إلى مجسم جاهز للطباعة ثلاثية الأبعاد بالمقياس الذي تختاره أو بأكبر مقياس يدخل طابعتك (82 طابعة). فلترة دقيقة للعناصر والزجاج، مبنى تراثي أو خرساني أو أبيض، الأبواب والنوافذ والرواشين الرقيقة تُطبع ككتل، سلايسر مدمج بطبقة متغيّرة وتوجيه تلقائي، مجسم عرض بقاعدة ومسامير بين الأدوار، مشروع Bambu Studio أصلي جاهز (A1، P1S، X1C، H2D...) وعرض سعر للعميل.",
       "uninstallKey": "AIMuE_3DPrint_MostafaAwad",
       "serverExe": "AIMuE.Print3D.exe",
       "hosts": [
@@ -346,10 +346,46 @@
       "hostName": "Revit",
       "category": "viz",
       "nameEn": "3D Print from Revit",
-      "descriptionEn": "Turns a Revit model into a print-ready model at your scale or the largest that fits your printer (76 printers). Precise element and glass filters, heritage / concrete / white styles, thin doors, windows and rawashin printed as blocks, built-in slicer with adaptive layers and auto-orient, presentation base and floor pins, native Bambu Studio projects (A1, P1S, X1C, H2D...) and a client quote.",
-      "file": "files/print3d_1.4.0.bin",
-      "sha256": "4a7466db093826733106ef301d57b28b012c8d83b9f5ccd999541511a43532e5",
-      "size": 1748592
+      "descriptionEn": "Turns a Revit model into a print-ready model at your scale or the largest that fits your printer (82 printers). Precise element and glass filters, heritage / concrete / white styles, thin doors, windows and rawashin printed as blocks, built-in slicer with adaptive layers and auto-orient, presentation base and floor pins, native Bambu Studio projects (A1, P1S, X1C, H2D...) and a client quote.",
+      "file": "files/print3d_1.4.1.bin",
+      "sha256": "96ebc3002cd449c85fcba2ba114f0e29d1657fb9fcfdb5f2cc322b0f78c72fd0",
+      "size": 1791056,
+      "nameFr": "Impression 3D depuis Revit",
+      "nameEs": "Impresión 3D desde Revit",
+      "nameTr": "Revit'ten 3D Baskı",
+      "descriptionFr": "Transforme un modèle Revit en maquette prête à imprimer, à votre échelle ou à la plus grande qui tient dans votre imprimante (82 imprimantes). Filtres précis des éléments et du verre, styles patrimonial / béton / blanc, portes et fenêtres fines imprimées en blocs, trancheur intégré avec couches variables et orientation automatique, socle de présentation et goujons entre niveaux, projets Bambu Studio natifs (A1, P1S, X1C, H2D...) et devis client.",
+      "descriptionEs": "Convierte un modelo de Revit en una maqueta lista para imprimir, a su escala o a la mayor que cabe en su impresora (82 impresoras). Filtros precisos de elementos y vidrio, estilos patrimonial / hormigón / blanco, puertas y ventanas finas impresas como bloques, laminador integrado con capas variables y orientación automática, base de exposición y pasadores entre plantas, proyectos nativos de Bambu Studio (A1, P1S, X1C, H2D...) y presupuesto para el cliente.",
+      "descriptionTr": "Bir Revit modelini seçtiğiniz ölçekte veya yazıcınıza sığan en büyük ölçekte baskıya hazır bir makete dönüştürür (82 yazıcı). Hassas eleman ve cam filtreleri, tarihi / beton / beyaz stiller, blok olarak basılan ince kapı ve pencereler, değişken katmanlı ve otomatik yönlendirmeli yerleşik dilimleyici, sunum kaidesi ve katlar arası pimler, yerel Bambu Studio projeleri (A1, P1S, X1C, H2D...) ve müşteri teklifi.",
+      "whatsNew": [
+        "الأداة بلغتك: عربي أو إنجليزي أو فرنسي أو إسباني أو تركي، تختارها عند التثبيت وتتبع لغة منصة AI MuE",
+        "نوافذ من اليسار لليمين لغير العربية، وعرض السعر للعميل بلغتك",
+        "افتح مشروع Bambu Studio الذي حفظته الأداة مرة أخرى في نافذة التقطيع بكل ألوانه وأدواره",
+        "رسالة واضحة إذا كان الملف لا يحتوي مجسمًا، ورسائل الترخيص بالعربية تظهر صحيحة"
+      ],
+      "whatsNewEn": [
+        "Your language: Arabic, English, French, Spanish or Turkish, chosen at install and shared with the AI MuE portal",
+        "Left-to-right windows for non-Arabic languages, and the client quote in your language",
+        "Reopen a Bambu Studio project saved by the tool in the slicer with all its colours and floors",
+        "A clear message when a file has no model, and Arabic licence messages now show correctly"
+      ],
+      "whatsNewFr": [
+        "Votre langue : arabe, anglais, français, espagnol ou turc, choisie à l'installation et partagée avec le portail AI MuE",
+        "Fenêtres de gauche à droite et devis client dans votre langue",
+        "Rouvrez dans le trancheur un projet Bambu Studio enregistré par l'outil, avec ses couleurs et ses niveaux",
+        "Message clair si un fichier ne contient pas de maquette"
+      ],
+      "whatsNewEs": [
+        "Su idioma: árabe, inglés, francés, español o turco, elegido al instalar y compartido con el portal AI MuE",
+        "Ventanas de izquierda a derecha y presupuesto para el cliente en su idioma",
+        "Vuelva a abrir en el laminador un proyecto de Bambu Studio guardado por la herramienta, con sus colores y plantas",
+        "Mensaje claro si un archivo no contiene ninguna maqueta"
+      ],
+      "whatsNewTr": [
+        "Diliniz: Arapça, İngilizce, Fransızca, İspanyolca veya Türkçe; kurulumda seçilir ve AI MuE portalıyla paylaşılır",
+        "Soldan sağa pencereler ve kendi dilinizde müşteri teklifi",
+        "Aracın kaydettiği Bambu Studio projesini tüm renkleri ve katlarıyla dilimleyicide yeniden açın",
+        "Dosyada model yoksa açık bir mesaj"
+      ]
     },
     {
       "id": "render",
