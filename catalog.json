@@ -1,6 +1,6 @@
 {
   "feed": 1,
-  "published": "2026-12-24T04:28:44Z",
+  "published": "2026-12-24T10:51:46Z",
   "portal": {
     "version": "2.5.0",
     "file": "files/AI_MuE_Portal_Setup_v2.5.0.exe",
@@ -274,12 +274,12 @@
       "id": "qto",
       "video": "https://aimue.aimue-license-server.workers.dev/videos/qto.mp4",
       "bit": 8,
-      "version": "2.0.2",
+      "version": "2.3.0",
       "name": "حصر الكميات الآلي",
       "platform": "برنامج مستقل + AutoCAD + Revit + PDF + Claude",
       "tag": "QTO",
       "color": "#0E7490",
-      "description": "يحصر الكميات من رسومات AutoCAD (DWG/DXF) ومخططات PDF ونماذج Revit وIFC، ويقرأ المخططات الممسوحة بالذكاء الاصطناعي، مع مراجعة كل بند على الرسم وفحص البنود الناقصة وتقسيم الأدوار، ويخرج كشف حصر Excel ويرسله لمسعّر البنود والمستخلصات.",
+      "description": "يحصر الكميات من رسومات AutoCAD (DWG/DXF) ومخططات PDF ونماذج Revit وIFC، ويقرأ المخططات الممسوحة بالذكاء الاصطناعي، مع مراجعة كل بند على الرسم وفحص البنود الناقصة وتقسيم الأدوار، ويحصر تشطيبات كل غرفة من Revit حسب جداول التشطيب مع مسقط Revit الحقيقي وثلاثي الأبعاد، ويخرج كشف حصر Excel ويرسله لمسعّر البنود والمستخلصات.",
       "uninstallKey": "AIMuE_QTO_MostafaAwad",
       "serverExe": "AIMuE.QTO.McpServer.exe",
       "hosts": [
@@ -289,16 +289,66 @@
       "hostName": "برنامج حصر الكميات أو Revit",
       "category": "office",
       "nameEn": "Quantity Takeoff",
-      "descriptionEn": "Take-off from AutoCAD DWG/DXF, PDF plans, Revit and IFC models, with AI for scanned plans, review on the drawing, a missing-items check and floors; exports the dimension sheet to Excel, the BOQ Pricer and Payment Certificates.",
-      "file": "files/qto_2.0.2.bin",
-      "sha256": "fa131a02ee5a58338eac53659fbc74f51b25a0ce29efbe1dc0ded4fc12adbc1e",
-      "size": 4175504,
+      "descriptionEn": "Take-off from AutoCAD DWG/DXF, PDF plans, Revit and IFC models, with AI for scanned plans, review on the drawing, a missing-items check and floors, room finish take-off from Revit rooms and finish schedules over the real Revit plan and 3D view; exports the dimension sheet to Excel, the BOQ Pricer and Payment Certificates.",
+      "file": "files/qto_2.3.0.bin",
+      "sha256": "71a152397d0e035d469acaf1809baeda41e2a74264086854d7012b7c24c12df4",
+      "size": 4462144,
       "nameFr": "Métré automatique",
       "descriptionFr": "Mesure les calques et blocs DXF d'AutoCAD et les plans image/PDF, établit l'avant-métré et le devis quantitatif et l'envoie au chiffrage.",
       "nameEs": "Mediciones automáticas",
       "descriptionEs": "Mide capas y bloques DXF de AutoCAD y planos en imagen/PDF, genera la hoja de mediciones y el presupuesto y lo envía al presupuestador.",
       "nameTr": "Otomatik metraj",
-      "descriptionTr": "AutoCAD DXF katman ve bloklarını, görsel/PDF planları ölçer; metraj cetveli ve keşfi hazırlar ve fiyatlandırıcıya gönderir."
+      "descriptionTr": "AutoCAD DXF katman ve bloklarını, görsel/PDF planları ölçer; metraj cetveli ve keşfi hazırlar ve fiyatlandırıcıya gönderir.",
+      "whatsNew": [
+        "مسقط Revit الحقيقي داخل الأداة: الدور كما يرسمه Revit نفسه بخامات الحوائط والأبواب ووسوم الغرف، والغرف ملوّنة فوقه حسب التشطيب مع كمية كل غرفة",
+        "عرض ثلاثي الأبعاد للدور من Revit: لقطة مجسمة مقطوعة فوق الأبواب، تتنقل بينها وبين المسقط بضغطة",
+        "تقرير تسليم احترافي: مساقط تشطيب الأرضيات والحوائط والأسقف لكل دور فوق مسقط Revit، بكمية كل غرفة ومفتاح ألوان، ثم جداول الغرف والمواد",
+        "حصر التشطيبات من غرف Revit حسب جداول التشطيب: أرضيات وحوائط صافية وأسقف ووزرات لكل غرفة، مع البنود المصاحبة من لياسة وسكريد وعزل وعتبات",
+        "دقة لا تفوتها: جوانب النوافذ من سماكة الحائط الحقيقية، وتكسية الأعمدة الحرة، وخصم الفتحات داخل ارتفاع التكسية فقط، ومادة النموذج للغرف بلا كود",
+        "كميات المواد جاهزة للطلب: البلاط والكراتين، أكياس اللاصق، لترات الدهان، ألواح الجبس، ورولات ورق الحائط",
+        "الكميات ترجع إلى Revit: تُكتب كميات كل غرفة في معاملات الغرفة لتظهر في جداولك ووسوم الغرف",
+        "تكبير بعجلة الماوس وتحريك بالسحب، والمحاور الإنشائية بأسمائها، وحفظ المسقط صورة عالية الدقة، ومثبّت بخمس لغات"
+      ],
+      "whatsNewEn": [
+        "The real Revit plan inside the tool: each level exactly as Revit draws it (Realistic wall materials, doors, room tags) with rooms tinted by finish and their quantities",
+        "3D view of the level from Revit: a doll-house shot cut above the doors, one click away from the plan",
+        "A hand-over report: floor, wall and ceiling finish plans per level over the Revit plan, with each room's quantity and a colour key, followed by room and material tables",
+        "Room finish take-off from Revit rooms and your finish schedules: floors, net walls, ceilings and skirting per room, with plaster, screed, waterproofing and thresholds",
+        "Precision you won't miss: window reveals from the real wall thickness, free-column cladding, openings deducted only within the tile height, model materials for rooms without a code",
+        "Material quantities ready to order: tiles and boxes, adhesive bags, paint litres, gypsum boards and wallpaper rolls",
+        "Quantities go back to Revit: each room's quantities are written to room parameters for your schedules and tags",
+        "Mouse-wheel zoom and drag to pan, named structural grids, save the plan as a high-resolution image, and a 5-language installer"
+      ],
+      "whatsNewFr": [
+        "Le vrai plan Revit dans l'outil : chaque niveau tel que Revit le dessine (matériaux réalistes, portes, étiquettes de pièces), pièces colorées par finition avec leurs quantités",
+        "Vue 3D du niveau depuis Revit : maquette coupée au-dessus des portes, à un clic du plan",
+        "Rapport de remise : plans de finitions sols, murs et plafonds par niveau sur le plan Revit, avec la quantité de chaque pièce et une légende",
+        "Métré des finitions depuis les pièces Revit et vos nomenclatures : sols, murs nets, plafonds et plinthes par pièce, avec enduit, chape, étanchéité et seuils",
+        "Précision : tableaux de fenêtres selon l'épaisseur réelle du mur, habillage des poteaux isolés, ouvertures déduites dans la hauteur du carrelage",
+        "Quantités de matériaux prêtes à commander : carreaux et cartons, sacs de colle, litres de peinture, plaques de plâtre, rouleaux de papier peint",
+        "Les quantités retournent dans Revit : écrites dans les paramètres de chaque pièce pour vos nomenclatures et étiquettes",
+        "Zoom à la molette, déplacement par glisser, axes nommés, export du plan en image haute résolution et installateur en 5 langues"
+      ],
+      "whatsNewEs": [
+        "El plano real de Revit en la herramienta: cada nivel tal como lo dibuja Revit (materiales realistas, puertas, etiquetas de habitación), con las habitaciones coloreadas por acabado y sus cantidades",
+        "Vista 3D del nivel desde Revit: maqueta cortada sobre las puertas, a un clic del plano",
+        "Informe de entrega: planos de acabados de suelos, paredes y techos por nivel sobre el plano de Revit, con la cantidad de cada habitación y leyenda",
+        "Medición de acabados desde las habitaciones de Revit y sus tablas: suelos, paredes netas, techos y rodapiés por habitación, con enlucido, solera, impermeabilización y umbrales",
+        "Precisión: mochetas de ventanas según el espesor real del muro, revestimiento de pilares exentos y huecos descontados dentro de la altura del alicatado",
+        "Cantidades de materiales listas para pedir: baldosas y cajas, sacos de adhesivo, litros de pintura, placas de yeso y rollos de papel pintado",
+        "Las cantidades vuelven a Revit: se escriben en los parámetros de cada habitación para sus tablas y etiquetas",
+        "Zoom con la rueda, desplazamiento arrastrando, ejes con nombre, guardar el plano como imagen de alta resolución e instalador en 5 idiomas"
+      ],
+      "whatsNewTr": [
+        "Gerçek Revit planı araçta: her kat Revit'in çizdiği gibi (gerçekçi duvar malzemeleri, kapılar, oda etiketleri), odalar kaplamaya göre renkli ve miktarlarıyla",
+        "Revit'ten katın 3B görünümü: kapıların üstünden kesilmiş maket, plandan tek tıkla",
+        "Teslim raporu: her kat için Revit planı üzerinde zemin, duvar ve tavan kaplama planları, oda miktarları ve renk açıklamasıyla",
+        "Revit odalarından ve kaplama tablolarınızdan kaplama metrajı: oda başına zemin, net duvar, tavan ve süpürgelik; sıva, şap, su yalıtımı ve eşiklerle",
+        "Hassasiyet: gerçek duvar kalınlığından pencere kenarları, serbest kolon kaplaması, boşluklar yalnızca kaplama yüksekliği içinde düşülür",
+        "Sipariş için malzeme miktarları: karo ve kutu, yapıştırıcı torbası, boya litresi, alçı levha ve duvar kâğıdı rulosu",
+        "Miktarlar Revit'e döner: her odanın miktarları oda parametrelerine yazılır, tablolarınızda ve etiketlerde görünür",
+        "Fare tekerleğiyle yakınlaştırma, sürükleyerek kaydırma, isimli akslar, planı yüksek çözünürlüklü görüntü olarak kaydetme ve 5 dilli kurulum"
+      ]
     },
     {
       "id": "ipc",
