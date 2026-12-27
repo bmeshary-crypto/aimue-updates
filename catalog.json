@@ -2,38 +2,28 @@
   "feed": 1,
   "published": "2026-12-27T12:28:43Z",
   "portal": {
-    "version": "2.5.2",
-    "file": "files/AI_MuE_Portal_Setup_v2.5.2.exe",
-    "sha256": "8a5c30f177b7d46977b97ef62feac3ccd45f4d371b64a44273850d227b1ee307",
+    "version": "2.5.3",
+    "file": "files/AI_MuE_Portal_Setup_v2.5.3.exe",
+    "sha256": "6d539efa0447151ea55e56fa71045c5fcf96b8c3ca6bea2bf9c80b6463cc2220",
     "whatsNew": [
-      "محادثات طويلة بلا توقف: المحادثات المليئة بلقطات 3ds Max و Revit لم تعد تتوقف برسالة «الخدمة مزدحمة»، فالمساعد يرسل أحدث الصور فقط ويحتفظ بالباقي ظاهراً لك",
-      "ردود أسرع وأخف: لقطات البرامج الكبيرة تُضغط تلقائياً قبل إرسالها، بنفس الوضوح الذي يحتاجه المساعد",
-      "رسائل خطأ واضحة: إذا تعذّر الرد ترى السبب الحقيقي ورقمه وما تفعله، بدل رسالة «مزدحمة» العامة",
-      "كل مزايا 2.5.1 باقية: صورك والريندر على الجوال، و5 لغات، وأكواد البناء لـ 47 دولة"
+      "تحديث لتسريع البرنامج وإصلاح جميع ملاحظات المستخدمين",
+      "كل مزايا الإصدارات السابقة باقية: صورك والريندر على الجوال، ومحادثات طويلة بلا توقف، و5 لغات، وأكواد البناء لـ 47 دولة"
     ],
     "whatsNewEn": [
-      "Long chats keep going: chats full of 3ds Max and Revit snapshots no longer stop with \"service busy\"; the assistant sends only the newest pictures and you still see all of them",
-      "Faster, lighter replies: large program snapshots are compressed automatically before sending, as sharp as the assistant needs",
-      "Clear error messages: if a reply fails you see the real reason, its code and what to do, instead of a generic \"busy\" message",
-      "Everything from 2.5.1 stays: pictures and renders on your phone, 5 languages, and building codes for 47 countries"
+      "An update that speeds up the program and fixes all user feedback",
+      "Everything from earlier releases stays: your pictures and renders on the phone, long chats without stopping, 5 languages and building codes for 47 countries"
     ],
     "whatsNewFr": [
-      "Les longues conversations continuent : les conversations remplies de vues 3ds Max et Revit ne s'arrêtent plus sur « service occupé » ; l'assistant n'envoie que les images les plus récentes et vous les voyez toutes",
-      "Réponses plus rapides et plus légères : les grandes captures des logiciels sont compressées automatiquement avant l'envoi, aussi nettes que nécessaire",
-      "Messages d'erreur clairs : si une réponse échoue, vous voyez la vraie raison, son code et quoi faire, au lieu d'un « occupé » générique",
-      "Tout ce qu'apportait la 2.5.1 reste : images et rendus sur le téléphone, 5 langues et les codes du bâtiment de 47 pays"
+      "Une mise à jour qui accélère le programme et corrige tous les retours des utilisateurs",
+      "Tout ce qu'apportaient les versions précédentes reste : vos images et rendus sur le téléphone, longues conversations sans arrêt, 5 langues et codes du bâtiment de 47 pays"
     ],
     "whatsNewEs": [
-      "Las conversaciones largas siguen: las conversaciones llenas de capturas de 3ds Max y Revit ya no se detienen con «servicio ocupado»; el asistente envía solo las imágenes más recientes y usted sigue viéndolas todas",
-      "Respuestas más rápidas y ligeras: las capturas grandes de los programas se comprimen automáticamente antes de enviarse, con la nitidez que el asistente necesita",
-      "Mensajes de error claros: si una respuesta falla, verá la causa real, su código y qué hacer, en lugar de un «ocupado» genérico",
-      "Todo lo de la 2.5.1 sigue: imágenes y renders en el teléfono, 5 idiomas y códigos de construcción de 47 países"
+      "Una actualización que acelera el programa y corrige todos los comentarios de los usuarios",
+      "Todo lo de las versiones anteriores sigue: tus imágenes y renders en el teléfono, chats largos sin cortes, 5 idiomas y códigos de construcción de 47 países"
     ],
     "whatsNewTr": [
-      "Uzun sohbetler devam eder: 3ds Max ve Revit görüntüleriyle dolu sohbetler artık «hizmet meşgul» ile durmuyor; asistan yalnızca en yeni görselleri gönderir, siz hepsini görmeye devam edersiniz",
-      "Daha hızlı ve hafif yanıtlar: programların büyük görüntüleri gönderilmeden önce otomatik sıkıştırılır, asistanın ihtiyaç duyduğu netlikte",
-      "Açık hata mesajları: bir yanıt başarısız olursa genel «meşgul» yerine gerçek nedeni, kodunu ve ne yapacağınızı görürsünüz",
-      "2.5.1'in tüm özellikleri kalır: telefonda görseller ve render, 5 dil ve 47 ülkenin yapı yönetmelikleri"
+      "Programı hızlandıran ve tüm kullanıcı geri bildirimlerini düzelten bir güncelleme",
+      "Önceki sürümlerdeki her şey yerinde: telefonda görselleriniz ve renderlarınız, kesintisiz uzun sohbetler, 5 dil ve 47 ülkenin yapı yönetmelikleri"
     ]
   },
   "tools": [
