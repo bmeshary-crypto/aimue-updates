@@ -2,27 +2,32 @@
   "feed": 1,
   "published": "2026-12-27T12:28:43Z",
   "portal": {
-    "version": "2.5.3",
-    "file": "files/AI_MuE_Portal_Setup_v2.5.3.exe",
-    "sha256": "6d539efa0447151ea55e56fa71045c5fcf96b8c3ca6bea2bf9c80b6463cc2220",
+    "version": "2.5.4",
+    "file": "files/AI_MuE_Portal_Setup_v2.5.4.exe",
+    "sha256": "ac37b959a3fdc40c8ed614cbdee418099bafdc417f9426673ea9a93d0daa14fb",
     "whatsNew": [
-      "تحديث لتسريع البرنامج وإصلاح جميع ملاحظات المستخدمين",
+      "اختيار أدواتك أوضح وأأمن: تنبيه قبل الحفظ، وأدواتك المحفوظة تظهر بعلامة قفل حتى لا تضيع بالخطأ",
+      "زر جديد «تواصل مع الدعم للتغيير»: يفتح واتساب برسالة جاهزة فيها كود اشتراكك ليغيّر لك فريق الدعم أدواتك",
       "كل مزايا الإصدارات السابقة باقية: صورك والريندر على الجوال، ومحادثات طويلة بلا توقف، و5 لغات، وأكواد البناء لـ 47 دولة"
     ],
     "whatsNewEn": [
-      "An update that speeds up the program and fixes all user feedback",
+      "Clearer, safer tool choice: a reminder before saving, and your saved tools show a lock so they are never lost by mistake",
+      "New \"Contact support to change\" button: opens WhatsApp with your subscription key ready, so support changes your tools for you",
       "Everything from earlier releases stays: your pictures and renders on the phone, long chats without stopping, 5 languages and building codes for 47 countries"
     ],
     "whatsNewFr": [
-      "Une mise à jour qui accélère le programme et corrige tous les retours des utilisateurs",
+      "Choix des outils plus clair et plus sûr : un rappel avant l'enregistrement, et vos outils enregistrés portent un cadenas pour ne jamais les perdre par erreur",
+      "Nouveau bouton « Contacter le support pour changer » : ouvre WhatsApp avec votre clé d'abonnement prête, et le support change vos outils pour vous",
       "Tout ce qu'apportaient les versions précédentes reste : vos images et rendus sur le téléphone, longues conversations sans arrêt, 5 langues et codes du bâtiment de 47 pays"
     ],
     "whatsNewEs": [
-      "Una actualización que acelera el programa y corrige todos los comentarios de los usuarios",
+      "Elección de herramientas más clara y segura: un aviso antes de guardar, y sus herramientas guardadas muestran un candado para no perderlas por error",
+      "Nuevo botón «Contactar soporte para cambiar»: abre WhatsApp con su clave de suscripción lista, y soporte cambia sus herramientas por usted",
       "Todo lo de las versiones anteriores sigue: tus imágenes y renders en el teléfono, chats largos sin cortes, 5 idiomas y códigos de construcción de 47 países"
     ],
     "whatsNewTr": [
-      "Programı hızlandıran ve tüm kullanıcı geri bildirimlerini düzelten bir güncelleme",
+      "Daha net ve güvenli araç seçimi: kaydetmeden önce hatırlatma, kayıtlı araçlarınız yanlışlıkla kaybolmasın diye kilit işaretiyle görünür",
+      "Yeni «Değiştirmek için destekle iletişime geçin» düğmesi: abonelik anahtarınız hazır şekilde WhatsApp'ı açar, destek araçlarınızı sizin için değiştirir",
       "Önceki sürümlerdeki her şey yerinde: telefonda görselleriniz ve renderlarınız, kesintisiz uzun sohbetler, 5 dil ve 47 ülkenin yapı yönetmelikleri"
     ]
   },
