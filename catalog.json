@@ -2,43 +2,38 @@
   "feed": 1,
   "published": "2026-12-27T12:28:43Z",
   "portal": {
-    "version": "2.5.1",
-    "file": "files/AI_MuE_Portal_Setup_v2.5.1.exe",
-    "sha256": "c7cf7386a40469c0566ea49b702c07d357386e0df0a47d73f1f27d080e70900d",
+    "version": "2.5.2",
+    "file": "files/AI_MuE_Portal_Setup_v2.5.2.exe",
+    "sha256": "8a5c30f177b7d46977b97ef62feac3ccd45f4d371b64a44273850d227b1ee307",
     "whatsNew": [
-      "صورك على الجوال مباشرة: لقطات Revit وأي صورة يصدّرها المساعد تظهر الآن كصورة في «المساعد على جوالك» بدل نص المسار، اضغطها لتكبّرها وتحفظها",
-      "ريندر واقعي وأنت بعيد: اطلب من جوالك «اعمل ريندر لهذه اللقطة» فيصدّر المساعد اللقطة من Revit ويحوّلها لصورة واقعية بمحرك AI MuE Render ويرسلها لك على الجوال",
-      "نفس الكاميرا ونفس التصميم: الريندر يحافظ على زاوية اللقطة وشكل المبنى، ويضيف مواد وإضاءة نهار حقيقية، ويمكنك طلب نمط مثل «وقت الغروب» أو «حديث بخشب وحجر»",
-      "بدون متصفح وبدون حساب إضافي: الريندر من رصيد الريندر الشهري في اشتراكك، والكمبيوتر يكمل العمل حتى لو لم يكن أحد أمامه",
-      "كل مزايا 2.5.0 باقية: 5 لغات للواجهة والمساعد، وأكواد البناء لـ 47 دولة"
+      "محادثات طويلة بلا توقف: المحادثات المليئة بلقطات 3ds Max و Revit لم تعد تتوقف برسالة «الخدمة مزدحمة»، فالمساعد يرسل أحدث الصور فقط ويحتفظ بالباقي ظاهراً لك",
+      "ردود أسرع وأخف: لقطات البرامج الكبيرة تُضغط تلقائياً قبل إرسالها، بنفس الوضوح الذي يحتاجه المساعد",
+      "رسائل خطأ واضحة: إذا تعذّر الرد ترى السبب الحقيقي ورقمه وما تفعله، بدل رسالة «مزدحمة» العامة",
+      "كل مزايا 2.5.1 باقية: صورك والريندر على الجوال، و5 لغات، وأكواد البناء لـ 47 دولة"
     ],
     "whatsNewEn": [
-      "Your pictures on the phone: Revit snapshots and any image the assistant exports now show as pictures in \"Assistant on your phone\" instead of a file path; tap to enlarge and save",
-      "Realistic renders while you're away: ask from your phone \"render this view\" and the assistant exports it from Revit, turns it into a photo-real image with the AI MuE Render engine and sends it to your phone",
-      "Same camera, same design: the render keeps the view angle and the building's shape, adds real materials and daylight, and takes a style such as \"golden hour\" or \"modern wood and stone\"",
-      "No browser, no extra account: renders use your plan's monthly render credits, and the PC finishes the job with nobody in front of it",
-      "Everything from 2.5.0 stays: 5 interface languages and building codes for 47 countries"
+      "Long chats keep going: chats full of 3ds Max and Revit snapshots no longer stop with \"service busy\"; the assistant sends only the newest pictures and you still see all of them",
+      "Faster, lighter replies: large program snapshots are compressed automatically before sending, as sharp as the assistant needs",
+      "Clear error messages: if a reply fails you see the real reason, its code and what to do, instead of a generic \"busy\" message",
+      "Everything from 2.5.1 stays: pictures and renders on your phone, 5 languages, and building codes for 47 countries"
     ],
     "whatsNewFr": [
-      "Vos images sur le téléphone : les vues Revit et toute image exportée par l'assistant s'affichent désormais en image dans « L'assistant sur votre téléphone » au lieu d'un chemin de fichier ; touchez pour agrandir et enregistrer",
-      "Rendus réalistes à distance : demandez depuis votre téléphone « fais un rendu de cette vue » ; l'assistant l'exporte de Revit, la transforme en image photoréaliste avec le moteur AI MuE Render et vous l'envoie",
-      "Même caméra, même projet : le rendu garde l'angle de vue et la forme du bâtiment, ajoute de vrais matériaux et la lumière du jour, et accepte un style comme « heure dorée » ou « moderne bois et pierre »",
-      "Sans navigateur ni compte supplémentaire : les rendus utilisent les crédits de rendu mensuels de votre abonnement, et le PC termine le travail même sans personne devant",
-      "Tout ce qu'apportait la 2.5.0 reste : 5 langues d'interface et les codes du bâtiment de 47 pays"
+      "Les longues conversations continuent : les conversations remplies de vues 3ds Max et Revit ne s'arrêtent plus sur « service occupé » ; l'assistant n'envoie que les images les plus récentes et vous les voyez toutes",
+      "Réponses plus rapides et plus légères : les grandes captures des logiciels sont compressées automatiquement avant l'envoi, aussi nettes que nécessaire",
+      "Messages d'erreur clairs : si une réponse échoue, vous voyez la vraie raison, son code et quoi faire, au lieu d'un « occupé » générique",
+      "Tout ce qu'apportait la 2.5.1 reste : images et rendus sur le téléphone, 5 langues et les codes du bâtiment de 47 pays"
     ],
     "whatsNewEs": [
-      "Tus imágenes en el teléfono: las vistas de Revit y cualquier imagen que exporte el asistente ahora se ven como imagen en «El asistente en tu teléfono» en lugar de una ruta de archivo; tócala para ampliarla y guardarla",
-      "Renders realistas a distancia: pide desde tu teléfono «haz un render de esta vista» y el asistente la exporta de Revit, la convierte en imagen fotorrealista con el motor AI MuE Render y te la envía",
-      "Misma cámara, mismo diseño: el render mantiene el ángulo y la forma del edificio, añade materiales reales y luz de día, y acepta un estilo como «hora dorada» o «moderno con madera y piedra»",
-      "Sin navegador ni cuenta extra: los renders usan los créditos de render mensuales de tu plan, y el PC termina el trabajo aunque no haya nadie delante",
-      "Todo lo de la 2.5.0 sigue: 5 idiomas de interfaz y códigos de construcción de 47 países"
+      "Las conversaciones largas siguen: las conversaciones llenas de capturas de 3ds Max y Revit ya no se detienen con «servicio ocupado»; el asistente envía solo las imágenes más recientes y usted sigue viéndolas todas",
+      "Respuestas más rápidas y ligeras: las capturas grandes de los programas se comprimen automáticamente antes de enviarse, con la nitidez que el asistente necesita",
+      "Mensajes de error claros: si una respuesta falla, verá la causa real, su código y qué hacer, en lugar de un «ocupado» genérico",
+      "Todo lo de la 2.5.1 sigue: imágenes y renders en el teléfono, 5 idiomas y códigos de construcción de 47 países"
     ],
     "whatsNewTr": [
-      "Görselleriniz telefonda: Revit görünümleri ve asistanın dışa aktardığı her görsel artık «Telefonunuzdaki asistan» içinde dosya yolu yerine resim olarak görünür; büyütmek ve kaydetmek için dokunun",
-      "Uzaktayken gerçekçi render: telefonunuzdan «bu görünümün renderını yap» deyin; asistan görünümü Revit'ten dışa aktarır, AI MuE Render motoruyla fotogerçekçi bir görsele dönüştürür ve telefonunuza gönderir",
-      "Aynı kamera, aynı tasarım: render görüş açısını ve binanın biçimini korur, gerçek malzemeler ve gün ışığı ekler, «altın saat» veya «ahşap ve taşla modern» gibi bir stil alır",
-      "Tarayıcı ve ek hesap gerekmez: renderlar planınızın aylık render kredisini kullanır ve bilgisayar başında kimse olmasa da işi bitirir",
-      "2.5.0'daki her şey yerinde: 5 arayüz dili ve 47 ülkenin yapı yönetmelikleri"
+      "Uzun sohbetler devam eder: 3ds Max ve Revit görüntüleriyle dolu sohbetler artık «hizmet meşgul» ile durmuyor; asistan yalnızca en yeni görselleri gönderir, siz hepsini görmeye devam edersiniz",
+      "Daha hızlı ve hafif yanıtlar: programların büyük görüntüleri gönderilmeden önce otomatik sıkıştırılır, asistanın ihtiyaç duyduğu netlikte",
+      "Açık hata mesajları: bir yanıt başarısız olursa genel «meşgul» yerine gerçek nedeni, kodunu ve ne yapacağınızı görürsünüz",
+      "2.5.1'in tüm özellikleri kalır: telefonda görseller ve render, 5 dil ve 47 ülkenin yapı yönetmelikleri"
     ]
   },
   "tools": [
