@@ -2,43 +2,43 @@
   "feed": 1,
   "published": "2026-12-26T12:01:43Z",
   "portal": {
-    "version": "2.5.0",
-    "file": "files/AI_MuE_Portal_Setup_v2.5.0.exe",
-    "sha256": "d66fa53320a678932481c994170c4ebe7f2198b02c187887c98acfb9dab8f621",
+    "version": "2.5.1",
+    "file": "files/AI_MuE_Portal_Setup_v2.5.1.exe",
+    "sha256": "c7cf7386a40469c0566ea49b702c07d357386e0df0a47d73f1f27d080e70900d",
     "whatsNew": [
-      "AI MuE بلغتك: الواجهة والمساعد الذكي متاحان الآن بالعربية والإنجليزية والفرنسية والإسبانية والتركية، وتغيّر اللغة بضغطة من زر اللغة",
-      "اختر بلدك فيعمل المساعد بأكواده: 47 دولة بأكواد البناء والأحمال والخرسانة والحديد والأساسات والحريق والكهرباء والتكييف، مع الوحدات والعملة الصحيحة",
-      "المساعد يرد بلغة سؤالك ويكتب الخطابات والتقارير بها، ويستشهد ببنود كود بلدك بدل الكود السعودي فقط",
-      "يناسب فريقك متعدد الجنسيات: كل مهندس في المكتب يختار لغته وبلده على جهازه",
-      "صفحة باقات أوضح: اشترك في أداة واحدة أو قسم كامل أو باقة تخصصك أو الشاملة، مع تبديل شهري/سنوي، فتدفع فقط لما تحتاجه"
+      "صورك على الجوال مباشرة: لقطات Revit وأي صورة يصدّرها المساعد تظهر الآن كصورة في «المساعد على جوالك» بدل نص المسار، اضغطها لتكبّرها وتحفظها",
+      "ريندر واقعي وأنت بعيد: اطلب من جوالك «اعمل ريندر لهذه اللقطة» فيصدّر المساعد اللقطة من Revit ويحوّلها لصورة واقعية بمحرك AI MuE Render ويرسلها لك على الجوال",
+      "نفس الكاميرا ونفس التصميم: الريندر يحافظ على زاوية اللقطة وشكل المبنى، ويضيف مواد وإضاءة نهار حقيقية، ويمكنك طلب نمط مثل «وقت الغروب» أو «حديث بخشب وحجر»",
+      "بدون متصفح وبدون حساب إضافي: الريندر من رصيد الريندر الشهري في اشتراكك، والكمبيوتر يكمل العمل حتى لو لم يكن أحد أمامه",
+      "كل مزايا 2.5.0 باقية: 5 لغات للواجهة والمساعد، وأكواد البناء لـ 47 دولة"
     ],
     "whatsNewEn": [
-      "AI MuE in your language: the interface and the AI assistant now speak Arabic, English, French, Spanish and Turkish; switch with one click",
-      "Pick your country and the assistant works to its codes: 47 countries with building, loads, concrete, steel, foundations, fire, electrical and HVAC codes, plus the right units and currency",
-      "The assistant answers in the language you write in, writes letters and reports in it, and cites your country's code clauses",
-      "Fits multinational teams: every engineer picks their own language and country on their PC",
-      "Clearer plans page: subscribe to one tool, a whole section, your specialty package or everything, with a monthly/yearly switch, so you pay only for what you need"
+      "Your pictures on the phone: Revit snapshots and any image the assistant exports now show as pictures in \"Assistant on your phone\" instead of a file path; tap to enlarge and save",
+      "Realistic renders while you're away: ask from your phone \"render this view\" and the assistant exports it from Revit, turns it into a photo-real image with the AI MuE Render engine and sends it to your phone",
+      "Same camera, same design: the render keeps the view angle and the building's shape, adds real materials and daylight, and takes a style such as \"golden hour\" or \"modern wood and stone\"",
+      "No browser, no extra account: renders use your plan's monthly render credits, and the PC finishes the job with nobody in front of it",
+      "Everything from 2.5.0 stays: 5 interface languages and building codes for 47 countries"
     ],
     "whatsNewFr": [
-      "AI MuE dans votre langue : l'interface et l'assistant IA parlent désormais arabe, anglais, français, espagnol et turc ; changez de langue en un clic",
-      "Choisissez votre pays et l'assistant applique ses codes : 47 pays avec codes du bâtiment, charges, béton, acier, fondations, incendie, électricité et CVC, avec les bonnes unités et la bonne devise",
-      "L'assistant répond dans la langue de votre question, y rédige lettres et rapports, et cite les articles du code de votre pays",
-      "Adapté aux équipes multinationales : chaque ingénieur choisit sa langue et son pays sur son PC",
-      "Page des offres plus claire : abonnez-vous à un outil, une rubrique entière, votre pack de spécialité ou à tout, avec bascule mensuel/annuel, pour ne payer que ce dont vous avez besoin"
+      "Vos images sur le téléphone : les vues Revit et toute image exportée par l'assistant s'affichent désormais en image dans « L'assistant sur votre téléphone » au lieu d'un chemin de fichier ; touchez pour agrandir et enregistrer",
+      "Rendus réalistes à distance : demandez depuis votre téléphone « fais un rendu de cette vue » ; l'assistant l'exporte de Revit, la transforme en image photoréaliste avec le moteur AI MuE Render et vous l'envoie",
+      "Même caméra, même projet : le rendu garde l'angle de vue et la forme du bâtiment, ajoute de vrais matériaux et la lumière du jour, et accepte un style comme « heure dorée » ou « moderne bois et pierre »",
+      "Sans navigateur ni compte supplémentaire : les rendus utilisent les crédits de rendu mensuels de votre abonnement, et le PC termine le travail même sans personne devant",
+      "Tout ce qu'apportait la 2.5.0 reste : 5 langues d'interface et les codes du bâtiment de 47 pays"
     ],
     "whatsNewEs": [
-      "AI MuE en su idioma: la interfaz y el asistente de IA ya hablan árabe, inglés, francés, español y turco; cambie de idioma con un clic",
-      "Elija su país y el asistente trabaja con sus códigos: 47 países con códigos de edificación, cargas, hormigón, acero, cimentaciones, incendios, electricidad y climatización, con las unidades y la moneda correctas",
-      "El asistente responde en el idioma de su pregunta, redacta cartas e informes en él y cita los artículos del código de su país",
-      "Ideal para equipos multinacionales: cada ingeniero elige su idioma y su país en su PC",
-      "Página de planes más clara: suscríbase a una herramienta, una sección completa, su paquete de especialidad o a todo, con cambio mensual/anual, y pague solo lo que necesita"
+      "Tus imágenes en el teléfono: las vistas de Revit y cualquier imagen que exporte el asistente ahora se ven como imagen en «El asistente en tu teléfono» en lugar de una ruta de archivo; tócala para ampliarla y guardarla",
+      "Renders realistas a distancia: pide desde tu teléfono «haz un render de esta vista» y el asistente la exporta de Revit, la convierte en imagen fotorrealista con el motor AI MuE Render y te la envía",
+      "Misma cámara, mismo diseño: el render mantiene el ángulo y la forma del edificio, añade materiales reales y luz de día, y acepta un estilo como «hora dorada» o «moderno con madera y piedra»",
+      "Sin navegador ni cuenta extra: los renders usan los créditos de render mensuales de tu plan, y el PC termina el trabajo aunque no haya nadie delante",
+      "Todo lo de la 2.5.0 sigue: 5 idiomas de interfaz y códigos de construcción de 47 países"
     ],
     "whatsNewTr": [
-      "AI MuE sizin dilinizde: arayüz ve yapay zekâ asistanı artık Arapça, İngilizce, Fransızca, İspanyolca ve Türkçe; dili tek tıkla değiştirin",
-      "Ülkenizi seçin, asistan onun yönetmelikleriyle çalışsın: 47 ülke için bina, yük, beton, çelik, temel, yangın, elektrik ve iklimlendirme yönetmelikleri, doğru birim ve para birimiyle",
-      "Asistan sorunuzun dilinde yanıt verir, yazıları ve raporları o dilde hazırlar ve ülkenizin yönetmelik maddelerine atıf yapar",
-      "Çok uluslu ekiplere uygun: her mühendis kendi bilgisayarında dilini ve ülkesini seçer",
-      "Daha net paket sayfası: tek araca, tüm bölüme, uzmanlık paketinize veya hepsine abone olun; aylık/yıllık geçişle yalnızca ihtiyacınız olana ödeyin"
+      "Görselleriniz telefonda: Revit görünümleri ve asistanın dışa aktardığı her görsel artık «Telefonunuzdaki asistan» içinde dosya yolu yerine resim olarak görünür; büyütmek ve kaydetmek için dokunun",
+      "Uzaktayken gerçekçi render: telefonunuzdan «bu görünümün renderını yap» deyin; asistan görünümü Revit'ten dışa aktarır, AI MuE Render motoruyla fotogerçekçi bir görsele dönüştürür ve telefonunuza gönderir",
+      "Aynı kamera, aynı tasarım: render görüş açısını ve binanın biçimini korur, gerçek malzemeler ve gün ışığı ekler, «altın saat» veya «ahşap ve taşla modern» gibi bir stil alır",
+      "Tarayıcı ve ek hesap gerekmez: renderlar planınızın aylık render kredisini kullanır ve bilgisayar başında kimse olmasa da işi bitirir",
+      "2.5.0'daki her şey yerinde: 5 arayüz dili ve 47 ülkenin yapı yönetmelikleri"
     ]
   },
   "tools": [
