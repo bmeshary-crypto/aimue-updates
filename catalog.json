@@ -1,6 +1,6 @@
 {
   "feed": 1,
-  "published": "2026-12-26T12:01:43Z",
+  "published": "2026-12-27T12:27:38Z",
   "portal": {
     "version": "2.5.1",
     "file": "files/AI_MuE_Portal_Setup_v2.5.1.exe",
@@ -46,12 +46,12 @@
       "id": "revit",
       "video": "https://aimue.aimue-license-server.workers.dev/videos/revit.mp4",
       "bit": 0,
-      "version": "2.8.2",
+      "version": "2.9.0",
       "name": "Revit",
       "platform": "Autodesk Revit 2023 – 2027",
       "tag": "Rv",
       "color": "#1E6FD9",
-      "description": "يربط Revit بالذكاء الاصطناعي ليبني النموذج كاملاً بـ 115 أداة: جدران بطبقات، أرضيات وأسقف بميول وفتحات، سلالم ودرابزين، شافتات، غرف، كيرتن وول، MEP، قواعد وأعمدة وكمرات، مناظر وفلاتر وأبعاد، شيتات وجداول، وتصدير PDF و DWG و IFC.",
+      "description": "يربط Revit بالذكاء الاصطناعي ليبني النموذج كاملاً بـ 120 أداة: جدران بطبقات، أبواب ونوافذ طبيعية بالمقاس الصحيح من مكتبتك أو مكتبات Autodesk أو قرابة 900 فاميلي مجانية، أرضيات وأسقف بميول وفتحات، سلالم ودرابزين، غرف، كيرتن وول، MEP، قواعد وأعمدة وكمرات، مناظر وأبعاد، شيتات وجداول، وتصدير PDF و DWG و IFC.",
       "uninstallKey": "AIMuE_MostafaAwad",
       "serverExe": "AIMuE.McpServer.exe",
       "hosts": [
@@ -60,23 +60,50 @@
       "hostName": "Revit",
       "category": "eng",
       "nameEn": "Revit",
-      "descriptionEn": "Connects Revit to AI to build the full model with 115 tools: layered walls, sloped floors/ceilings with openings, stairs and railings, shafts, rooms, curtain walls, MEP, foundations, columns and beams, views, filters, dimensions, sheets, schedules and PDF/DWG/IFC export.",
-      "file": "files/revit_2.8.2.bin",
-      "sha256": "e5771d8d3bc21887f19135321c8b1c57bb8c99fb77bc18e537cc21a2f355a8fa",
-      "size": 6813328,
+      "descriptionEn": "Connects Revit to AI to build the full model with 120 tools: layered walls, normal right-sized doors and windows from your library, the Autodesk libraries or ~900 free families, sloped floors/ceilings with openings, stairs and railings, rooms, curtain walls, MEP, foundations, columns and beams, views, dimensions, sheets, schedules and PDF/DWG/IFC export.",
+      "file": "files/revit_2.9.0.bin",
+      "sha256": "2fb9ade9a863435dc358d9071b25919907a6f4c43977e808bf80172b79cfaa8a",
+      "size": 6921424,
       "whatsNew": [
-        "سلالم في أي دور: اطلب درج مستقيم أو على شكل U من الدور الثاني أو أعلى ويُبنى في مكانه الصحيح",
-        "قواعد منفصلة بدون عائلة: إذا لم توجد عائلة قواعد في مشروعك يبنيها كقواعد صلبة بالمقاسات المطلوبة بدل ما يتوقف",
-        "115 أداة جاهزة: جدران، أرضيات، أسقف، MEP، شيتات وجداول وتصدير PDF و DWG و IFC من المحادثة"
+        "أبواب ونوافذ طبيعية بدل الأشكال الغريبة: المساعد يختار الأنسب حسب النوع (مفرد، مزدوج، سحاب، ثابت، زجاج، رئيسي...) والمقاس، ويصنع نوعًا بالمقاس الدقيق",
+        "اربط مكتبة الفاميلي الكاملة الخاصة بك: زر Family Library جديد، والمساعد يختار منها تلقائيًا",
+        "مكتبات Autodesk كاملة: المثبتة على جهازك + زر يفتح مكتبة Autodesk السحابية بكل الفاميلي",
+        "قرابة 900 فاميلي مجانية من الإنترنت: بحث وتحميل تلقائي، تُحفظ على جهازك للمرة القادمة، ومسموحة للمشاريع التجارية",
+        "أي فاميلي تحمّلها من أي موقع (BIMobject، ARCAT، المصنّعين) تنضم لمكتبتك تلقائيًا من مجلد التنزيلات",
+        "لا أخطاء إصدارات: يتخطّى تلقائيًا الفاميلي المحفوظة بإصدار Revit أحدث من إصدارك"
       ],
       "whatsNewEn": [
-        "Stairs on any level: ask for a straight or U stair from level 2 or higher and it is built in the right place",
-        "Isolated footings without a family: if your project has no footing family, it builds solid pads at the sizes you asked for instead of stopping",
-        "115 ready tools: walls, floors, roofs, MEP, sheets, schedules and PDF/DWG/IFC export from the chat"
+        "Normal doors and windows instead of odd shapes: the AI picks the best match for the style (single, double, sliding, fixed, glass, entrance...) and size, and makes a type of the exact size",
+        "Link your full family library: new Family Library button, and the AI picks from it automatically",
+        "Full Autodesk libraries: the ones installed on your PC + a button that opens the whole Autodesk cloud library",
+        "About 900 free online families: searched and downloaded automatically, kept on your PC for next time, allowed in commercial projects",
+        "Any family you download from any site (BIMobject, ARCAT, manufacturers) joins your library automatically from your Downloads folder",
+        "No version errors: families saved in a newer Revit than yours are skipped automatically"
       ],
       "descriptionFr": "Relie Revit à l'IA : murs, portes et fenêtres, familles, vues, feuilles, nomenclatures et export PDF.",
       "descriptionEs": "Conecta Revit con la IA: muros, puertas y ventanas, familias, vistas, planos, tablas y exportación a PDF.",
-      "descriptionTr": "Revit'i yapay zekâya bağlar: duvarlar, kapı ve pencereler, aileler, görünüşler, paftalar, tablolar ve PDF çıktısı."
+      "descriptionTr": "Revit'i yapay zekâya bağlar: duvarlar, kapı ve pencereler, aileler, görünüşler, paftalar, tablolar ve PDF çıktısı.",
+      "whatsNewFr": [
+        "Portes et fenêtres normales au lieu de formes étranges : l'IA choisit le meilleur modèle selon le style et la taille, et crée un type à la taille exacte",
+        "Reliez votre bibliothèque de familles complète : nouveau bouton Family Library",
+        "Bibliothèques Autodesk complètes : installées + bibliothèque cloud Autodesk en un clic",
+        "Environ 900 familles gratuites en ligne, téléchargées automatiquement et gardées pour la prochaine fois",
+        "Toute famille téléchargée depuis n'importe quel site rejoint votre bibliothèque automatiquement"
+      ],
+      "whatsNewEs": [
+        "Puertas y ventanas normales en lugar de formas raras: la IA elige la mejor según estilo y tamaño, y crea un tipo a la medida exacta",
+        "Vincula tu biblioteca completa de familias: nuevo botón Family Library",
+        "Bibliotecas Autodesk completas: las instaladas + la biblioteca en la nube de Autodesk con un clic",
+        "Unas 900 familias gratuitas en línea, descargadas automáticamente y guardadas para la próxima vez",
+        "Cualquier familia que descargues de cualquier sitio se une a tu biblioteca automáticamente"
+      ],
+      "whatsNewTr": [
+        "Garip şekiller yerine normal kapı ve pencereler: yapay zekâ stil ve ölçüye göre en uygununu seçer, tam ölçüde tip oluşturur",
+        "Tüm aile kütüphanenizi bağlayın: yeni Family Library düğmesi",
+        "Tam Autodesk kütüphaneleri: yüklü olanlar + tek tıkla Autodesk bulut kütüphanesi",
+        "Yaklaşık 900 ücretsiz çevrimiçi aile, otomatik indirilir ve bir dahaki sefere saklanır",
+        "Herhangi bir siteden indirdiğiniz her aile kütüphanenize otomatik olarak eklenir"
+      ]
     },
     {
       "id": "civil3d",
