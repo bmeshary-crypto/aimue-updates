@@ -1,6 +1,6 @@
 {
   "feed": 1,
-  "published": "2026-12-27T12:27:38Z",
+  "published": "2026-12-27T12:28:43Z",
   "portal": {
     "version": "2.5.1",
     "file": "files/AI_MuE_Portal_Setup_v2.5.1.exe",
@@ -67,16 +67,16 @@
       "whatsNew": [
         "أبواب ونوافذ طبيعية بدل الأشكال الغريبة: المساعد يختار الأنسب حسب النوع (مفرد، مزدوج، سحاب، ثابت، زجاج، رئيسي...) والمقاس، ويصنع نوعًا بالمقاس الدقيق",
         "اربط مكتبة الفاميلي الكاملة الخاصة بك: زر Family Library جديد، والمساعد يختار منها تلقائيًا",
-        "مكتبات Autodesk كاملة: المثبتة على جهازك + زر يفتح مكتبة Autodesk السحابية بكل الفاميلي",
-        "قرابة 900 فاميلي مجانية من الإنترنت: بحث وتحميل تلقائي، تُحفظ على جهازك للمرة القادمة، ومسموحة للمشاريع التجارية",
+        "مكتبات Autodesk كاملة: المثبتة على جهازك تُستخدم تلقائيًا، وزر يفتح مكتبة Autodesk السحابية لتختار منها وتضغط Load",
+        "قرابة 900 فاميلي مجانية من الإنترنت: 242 تُحمَّل تلقائيًا، والباقي يقترحه المساعد برابط تحمّله بنفسك؛ كلها تُحفظ على جهازك ومسموحة للمشاريع التجارية",
         "أي فاميلي تحمّلها من أي موقع (BIMobject، ARCAT، المصنّعين) تنضم لمكتبتك تلقائيًا من مجلد التنزيلات",
         "لا أخطاء إصدارات: يتخطّى تلقائيًا الفاميلي المحفوظة بإصدار Revit أحدث من إصدارك"
       ],
       "whatsNewEn": [
         "Normal doors and windows instead of odd shapes: the AI picks the best match for the style (single, double, sliding, fixed, glass, entrance...) and size, and makes a type of the exact size",
         "Link your full family library: new Family Library button, and the AI picks from it automatically",
-        "Full Autodesk libraries: the ones installed on your PC + a button that opens the whole Autodesk cloud library",
-        "About 900 free online families: searched and downloaded automatically, kept on your PC for next time, allowed in commercial projects",
+        "Full Autodesk libraries: the ones installed on your PC are used automatically, and a button opens the Autodesk cloud library where you tick families and press Load",
+        "About 900 free online families: 242 download automatically, the rest are suggested with a link you download yourself; all are kept on your PC and allowed in commercial projects",
         "Any family you download from any site (BIMobject, ARCAT, manufacturers) joins your library automatically from your Downloads folder",
         "No version errors: families saved in a newer Revit than yours are skipped automatically"
       ],
@@ -86,22 +86,22 @@
       "whatsNewFr": [
         "Portes et fenêtres normales au lieu de formes étranges : l'IA choisit le meilleur modèle selon le style et la taille, et crée un type à la taille exacte",
         "Reliez votre bibliothèque de familles complète : nouveau bouton Family Library",
-        "Bibliothèques Autodesk complètes : installées + bibliothèque cloud Autodesk en un clic",
-        "Environ 900 familles gratuites en ligne, téléchargées automatiquement et gardées pour la prochaine fois",
+        "Bibliothèques Autodesk complètes : celles installées sont utilisées automatiquement, et un bouton ouvre la bibliothèque cloud Autodesk où vous cochez les familles puis cliquez sur Load",
+        "Environ 900 familles gratuites en ligne : 242 téléchargées automatiquement, les autres proposées avec un lien à télécharger vous-même ; toutes gardées sur votre PC",
         "Toute famille téléchargée depuis n'importe quel site rejoint votre bibliothèque automatiquement"
       ],
       "whatsNewEs": [
         "Puertas y ventanas normales en lugar de formas raras: la IA elige la mejor según estilo y tamaño, y crea un tipo a la medida exacta",
         "Vincula tu biblioteca completa de familias: nuevo botón Family Library",
-        "Bibliotecas Autodesk completas: las instaladas + la biblioteca en la nube de Autodesk con un clic",
-        "Unas 900 familias gratuitas en línea, descargadas automáticamente y guardadas para la próxima vez",
+        "Bibliotecas Autodesk completas: las instaladas se usan automáticamente, y un botón abre la biblioteca en la nube de Autodesk donde marcas las familias y pulsas Load",
+        "Unas 900 familias gratuitas en línea: 242 se descargan automáticamente, las demás se sugieren con un enlace para descargarlas tú; todas se guardan en tu PC",
         "Cualquier familia que descargues de cualquier sitio se une a tu biblioteca automáticamente"
       ],
       "whatsNewTr": [
         "Garip şekiller yerine normal kapı ve pencereler: yapay zekâ stil ve ölçüye göre en uygununu seçer, tam ölçüde tip oluşturur",
         "Tüm aile kütüphanenizi bağlayın: yeni Family Library düğmesi",
-        "Tam Autodesk kütüphaneleri: yüklü olanlar + tek tıkla Autodesk bulut kütüphanesi",
-        "Yaklaşık 900 ücretsiz çevrimiçi aile, otomatik indirilir ve bir dahaki sefere saklanır",
+        "Tam Autodesk kütüphaneleri: yüklü olanlar otomatik kullanılır, bir düğme Autodesk bulut kütüphanesini açar; aileleri işaretleyip Load'a basarsınız",
+        "Yaklaşık 900 ücretsiz çevrimiçi aile: 242'si otomatik indirilir, diğerleri kendiniz indirmeniz için bağlantıyla önerilir; hepsi bilgisayarınızda saklanır",
         "Herhangi bir siteden indirdiğiniz her aile kütüphanenize otomatik olarak eklenir"
       ]
     },
