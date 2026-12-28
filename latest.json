@@ -1,0 +1,24 @@
+{
+ "version": "1.1.0",
+ "notes": {
+  "ar": [
+   "فتح أسرع لكل البرامج، خصوصًا في أول مرة",
+   "أيقونات جديدة، وأيقونة على سطح المكتب لكل برنامج",
+   "مثبّت خفيف ينزّل ما تختاره فقط",
+   "زر التحديثات في النافذة الرئيسية",
+   "أزرار أنماط أوضح في Writer"
+  ],
+  "en": [
+   "Every program opens faster, above all the first time",
+   "New icons, and a desktop icon for every program",
+   "A small installer that downloads only what you choose",
+   "An Updates button in the start window",
+   "Clearer style buttons in Writer"
+  ]
+ },
+ "setup": {
+  "file": "AIMUESOFT-Setup-1.1.0.exe",
+  "size": 1267946,
+  "sha256": "45fdb39844aab13f614b6fbd6a0181b59f2c381676d9f9bc0771bdbd8b20824d"
+ }
+}
