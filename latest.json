@@ -1,24 +1,22 @@
 {
- "version": "1.1.0",
+ "version": "1.2.0",
  "notes": {
   "ar": [
-   "فتح أسرع لكل البرامج، خصوصًا في أول مرة",
-   "أيقونات جديدة، وأيقونة على سطح المكتب لكل برنامج",
-   "مثبّت خفيف ينزّل ما تختاره فقط",
-   "زر التحديثات في النافذة الرئيسية",
-   "أزرار أنماط أوضح في Writer"
+   "مساعد ذكاء اصطناعي داخل Writer وSheets وSlides وPDF: صياغة وتصحيح وترجمة وتلخيص وصيغ جاهزة",
+   "اكتب وصفًا في النافذة الرئيسية لتحصل على مستند أو جدول أو عرض كامل",
+   "نموذج مجاني يعمل على جهازك بلا إنترنت، أو Claude أو أي خدمة أخرى بمفتاحك",
+   "إصلاح: حماية ملف محفوظ بكلمة مرور في Writer وSheets وSlides"
   ],
   "en": [
-   "Every program opens faster, above all the first time",
-   "New icons, and a desktop icon for every program",
-   "A small installer that downloads only what you choose",
-   "An Updates button in the start window",
-   "Clearer style buttons in Writer"
+   "An assistant in Writer, Sheets, Slides and PDF: improve, correct, translate, summarise, and ready formulas",
+   "Describe a document, spreadsheet or presentation in the start window and get the whole file",
+   "A free model that runs offline on your computer, or Claude or another service with your key",
+   "Fixed: protecting a saved file with a password in Writer, Sheets and Slides"
   ]
  },
  "setup": {
-  "file": "AIMUESOFT-Setup-1.1.0.exe",
-  "size": 1267946,
-  "sha256": "45fdb39844aab13f614b6fbd6a0181b59f2c381676d9f9bc0771bdbd8b20824d"
+  "file": "AIMUESOFT-Setup-1.2.0.exe",
+  "size": 1268389,
+  "sha256": "6983a5cdc79f4f38a1e8d7b0a99f52b3692d413bb957f7b8cce85f411edcc4fd"
  }
 }
