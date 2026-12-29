@@ -1,22 +1,28 @@
 {
- "version": "1.2.0",
+ "version": "1.2.1",
  "notes": {
   "ar": [
-   "مساعد ذكاء اصطناعي داخل Writer وSheets وSlides وPDF: صياغة وتصحيح وترجمة وتلخيص وصيغ جاهزة",
-   "اكتب وصفًا في النافذة الرئيسية لتحصل على مستند أو جدول أو عرض كامل",
-   "نموذج مجاني يعمل على جهازك بلا إنترنت، أو Claude أو أي خدمة أخرى بمفتاحك",
-   "إصلاح: حماية ملف محفوظ بكلمة مرور في Writer وSheets وSlides"
+   "خيار جديد في الإعدادات: فتح ملفات Word وExcel وPowerPoint وPDF والملفات المضغوطة بـ AIMUESOFT، ويمكن إيقافه في أي وقت"
   ],
   "en": [
-   "An assistant in Writer, Sheets, Slides and PDF: improve, correct, translate, summarise, and ready formulas",
-   "Describe a document, spreadsheet or presentation in the start window and get the whole file",
-   "A free model that runs offline on your computer, or Claude or another service with your key",
-   "Fixed: protecting a saved file with a password in Writer, Sheets and Slides"
+   "New in the settings: open Word, Excel, PowerPoint, PDF and archive files with AIMUESOFT, and switch it off at any time"
   ]
  },
  "setup": {
-  "file": "AIMUESOFT-Setup-1.2.0.exe",
-  "size": 1268258,
-  "sha256": "4cc9ba8209c5840233173e7d463690e7a6ea46894b2f395e491430322a5269d3"
- }
+  "file": "AIMUESOFT-Setup-1.2.1.exe",
+  "size": 1268810,
+  "sha256": "0e960a474ea94471acc3f6163f79cfd86d7a01382ef47efa1fb4797f06a89149"
+ },
+ "packages": [
+  "ai-8957aa4a803f.7z.001",
+  "app-3c66b391ce4c.7z.001",
+  "engine-f700363d7909.7z.001",
+  "engine-f700363d7909.7z.002",
+  "media-7c8b72697209.7z.001",
+  "office-3b1bdc4426df.7z.001",
+  "office-3b1bdc4426df.7z.002",
+  "office-3b1bdc4426df.7z.003",
+  "pandoc-e88dd95a37f7.7z.001",
+  "ui-188628ca5c2e.7z.001"
+ ]
 }
